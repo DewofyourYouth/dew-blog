@@ -28,7 +28,7 @@ draft: false
 
 ## The Ghostwriter Problem
 
-If you go to an LLM and ask it to make you a post about something in a dialect you're learning, it'll just make you a full post. You can put in a few words you're trying to learn, so it feels like you're doing the work, like you're making the effort.
+If you go to an LLM and ask it to make you a post about something in an Arabic dialect you're learning, it'll just make you a full post. You can put in a few words you're trying to learn, so it feels like you're doing the work, like you're making the effort.
 
 Then it makes you a post. It won't be perfect. It's a dialect, and LLMs are not perfect on dialects. But it'll likely be better than what you could do, especially if you're a beginner. I'm somewhere around a high A2, low B1 in Shami. It's better than what I could do. But of course, it's not really my post, and I've learnt nothing from writing it.
 

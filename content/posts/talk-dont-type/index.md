@@ -38,8 +38,6 @@ That's the problem I kept running into with [Daily Derja](https://dailyderja.com
 
 <!-- MEDIA: Screenshot of a finished Daily Derja post as it appears on the site, so readers know what the output looks like before the workflow. -->
 
-<!--more-->
-
 ## Two Traps
 
 There were basically two ways a post could get written, and both were bad.

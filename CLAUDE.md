@@ -46,7 +46,7 @@ This is a Hugo static site using the **DoIt** theme (git submodule at `themes/Do
 - Posts use front matter fields: `title`, `date`, `description`, `categories`, `tags`, `featuredImage`, `draft`
 - The archetype at `archetypes/default.md` is the template for `hugo new`
 - Arabic/Hebrew content uses the `arabic-styles` and `arabic-title` shortcodes
-- Summary length is configured to 40 words; use `<!--more-->` to set a manual break
+- Every post needs a `summary` (the one-line teaser on the homepage card and social previews) and a `description` (SEO) before it's published. Don't use `<!--more-->`: it overrides `summary` and the homepage card shows the opening paragraphs instead. Before publishing, check the post's card in the built `public/index.html`.
 - For image imports use the `image` shortcode with `src`, `alt`, and optional `caption` parameters
 - Grouped images can use the `img-gallery` shortcode with nested `image` shortcodes inside
 - Admonitions use the `admonition` shortcode with `type` (note, warning, etc.) and `title` parameters - don't just put a bold **NOTE** or alike in the text. Custom local types: `reflection` (contemplative aside), `joke` (a told joke, set off from the argument; keep the author's reaction to it outside the box), `announcement` (news of an upcoming post or series), `digression` (ONLY in Tzidkat HaTzaddik posts, where the post is a live conversation with my father; signpost icon. Everywhere else a tangent gets a straightforward type: `note`, `info` for research, `tip` for an insight, etc.), and `mashal` (a parable told to make a point; keep the nimshal and reactions outside the box).

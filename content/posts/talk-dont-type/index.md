@@ -1,5 +1,5 @@
 ---
-title: "Talk, Don't Type: A Bot That Makes My Arabic Harder"
+title: "Talk, Don't Type: A Bot That Won't Let Me Type My Arabic"
 slug: talk-dont-type
 date: 2026-11-26T16:30:00+02:00
 summary: "An LLM writes better Shami than I do, so I built a Telegram bot that makes me say every Daily Derja post out loud."

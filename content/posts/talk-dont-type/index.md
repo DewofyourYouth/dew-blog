@@ -90,7 +90,15 @@ I don't want to publish all the mistakes, because there's no point. But I also d
 - If something's unclear, flag it instead of guessing.
 - Don't add ideas
 
-<!-- MEDIA: Audio + text: one of your original voice clips (audio shortcode) next to the raw transcript and the cleaned-up line, so readers can hear what "fix the blatant stuff" means in practice. -->
+Here's one clip, from a post about autumn in [Beit Shemesh](https://dailyderja.com/blog/autumn-beit-shemesh/):
+
+{{< audio src="autumn-clip.m4a" >}}
+
+<p dir="rtl" lang="ar">لون الورق بتغيّر عالشجر.</p>
+
+"The color of the leaves is changing on the trees."
+
+<!-- MEDIA: CHECK that clip 2 is this line (inferred from clip order and length). Optional: add the raw Whisper transcript above the published line if you still have it. -->
 
 {{< join-channels >}}
 

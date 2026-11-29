@@ -135,7 +135,7 @@ A few more pieces turn a draft into a post:
 
 ## The Engineering Choices
 
-**Tools, not an agent.** I don't generally run my own command-line tools. Sometimes I do, but usually I have Claude run the CLI for me. The idea is that I can see what Claude ran and know more or less what will happen, because I wrote the tool. I don't need any self-reported chain of thought about what it did. I didn't want to set up an agent, and I don't want to burn a ton of tokens on something that should just be done.
+**Tools, not an agent.** I don't generally run my own command-line tools. Sometimes I do, but usually I have Claude run the CLI for me. The idea is that I can see what Claude ran and know more or less what will happen, because I wrote the tool. I don't need any self-reported chain of thought about what it did. I didn't want to set up an agent, and I don't want to burn a ton of tokens on things that should be deterministically done. I don't need a agent to figure out how to do the same thing every time.
 
 **Elixir, because I wanted to use Elixir.** That's the short answer. It's a personal project, and I wanted to get some chops in Elixir. It's fun. It has a nice Ruby feel to it, but you don't have to build all these object-oriented constructs. I know its main idea is concurrency, and I don't think a bot with one user is that use case. That's fine. (I've written about Elixir [before](/post/elixir-cheatsheet/), including [two](/post/pairing-elixir-with-cheese/) [posts](/post/pairing-elixir-with-cheese-ii/) involving cheese.)
 

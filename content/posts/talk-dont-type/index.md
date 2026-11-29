@@ -36,11 +36,11 @@ That's the problem I kept running into with [Daily Derja](https://dailyderja.com
 
 Here's what one looks like when it's done: [Watching Barakah Meets Barakah](https://dailyderja.com/blog/baraka/), about a Saudi rom-com I watched when I couldn't sleep.
 
-{{< img-gallery >}}
-{{< image src="barakah-header.png" alt="Header of the Daily Derja post Watching Barakah Meets Barakah: an illustrated cover in a Levantine tile frame with the Arabic title بركة يقابل بركة, then the title, date, word count, an Easy difficulty badge and tags" caption="The cover, title and tags" optimise="true" >}}
-{{< image src="barakah-khatira.png" alt="The خاطرة section of the post: four short paragraphs in Shami Arabic about staying up to watch the film and getting under four hours of sleep" caption="The خاطرة: the part I said out loud" optimise="true" >}}
-{{< image src="barakah-kalam.png" alt="The كلام table: five phrases from the post, such as ما قدرت أنام and اتفرّجت على, with IPA and English meanings" caption="The كلام table: a few phrases from the post, with IPA and meanings" optimise="true" >}}
-{{</ img-gallery >}}
+{{< image src="barakah-header.png" class="screenshot" alt="Header of the Daily Derja post Watching Barakah Meets Barakah: an illustrated cover in a Levantine tile frame with the Arabic title بركة يقابل بركة, then the title, date, word count, an Easy difficulty badge and tags" caption="The cover, title and tags" optimise="true" >}}
+
+{{< image src="barakah-khatira.png" class="screenshot" alt="The خاطرة section of the post: four short paragraphs in Shami Arabic about staying up to watch the film and getting under four hours of sleep" caption="The <bdi>خاطرة</bdi>, the part I said out loud" optimise="true" >}}
+
+{{< image src="barakah-kalam.png" class="screenshot" alt="The كلام table: five phrases from the post, such as ما قدرت أنام and اتفرّجت على, with IPA and English meanings" caption="The <bdi>كلام</bdi> table, a few phrases from the post with IPA and meanings" optimise="true" >}}
 
 ## Two Traps
 

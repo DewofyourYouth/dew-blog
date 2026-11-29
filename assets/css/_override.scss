@@ -17,3 +17,11 @@
 @import "overrides/story-share";
 @import "overrides/intelligibility";
 @import "overrides/artifacts";
+
+// Screenshots of other pages: a frame so they don't read as this page's content.
+// Use with {{< image ... class="screenshot" >}}.
+.single .content figure.screenshot img {
+  border: 1px solid rgba(127, 127, 127, 0.35);
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}

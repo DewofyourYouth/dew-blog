@@ -98,8 +98,6 @@ Here's one clip, from a post about autumn in [Beit Shemesh](https://dailyderja.c
 
 "The color of the leaves is changing on the trees."
 
-<!-- MEDIA: CHECK that clip 2 is this line (inferred from clip order and length). Optional: add the raw Whisper transcript above the published line if you still have it. -->
-
 {{< join-channels >}}
 
 ## Picking the Series

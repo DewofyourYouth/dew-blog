@@ -28,15 +28,19 @@ draft: false
 
 ## The Ghostwriter Problem
 
-If you go to an LLM and ask it to make you a post about something in a dialect you're learning, it'll just make you a full post. You can put in a few words you're trying to learn, so it feels like you're doing the work, like you're making the effort. Then it makes you a post, and it'll probably be better than anything you could do.
-
-It won't be perfect. It's a dialect, and LLMs are not perfect on dialects. But it'll likely be better than what you could do, especially if you're a beginner. I'm somewhere around a high A2, low B1 in Shami. It's better than what I could do.
+If you go to an LLM and ask it to make you a post about something in a dialect you're learning, it'll just make you a full post. You can put in a few words you're trying to learn, so it feels like you're doing the work, like you're making the effort. Then it makes you a post. It won't be perfect. It's a dialect, and LLMs are not perfect on dialects. But it'll likely be better than what you could do, especially if you're a beginner. I'm somewhere around a high A2, low B1 in Shami. It's better than what I could do.
 
 But you become good at what you practice. If you practice prompting, you'll get better at prompting.
 
 That's the problem I kept running into with [Daily Derja](https://dailyderja.com), my short daily posts in Shami Arabic.
 
-<!-- MEDIA: Screenshot of a finished Daily Derja post as it appears on the site, so readers know what the output looks like before the workflow. -->
+Here's what one looks like when it's done: [Watching Barakah Meets Barakah](https://dailyderja.com/blog/baraka/), about a Saudi rom-com I watched when I couldn't sleep.
+
+{{< img-gallery >}}
+{{< image src="barakah-header.png" alt="Header of the Daily Derja post Watching Barakah Meets Barakah: an illustrated cover in a Levantine tile frame with the Arabic title بركة يقابل بركة, then the title, date, word count, an Easy difficulty badge and tags" caption="The cover, title and tags" optimise="true" >}}
+{{< image src="barakah-khatira.png" alt="The خاطرة section of the post: four short paragraphs in Shami Arabic about staying up to watch the film and getting under four hours of sleep" caption="The خاطرة: the part I said out loud" optimise="true" >}}
+{{< image src="barakah-kalam.png" alt="The كلام table: five phrases from the post, such as ما قدرت أنام and اتفرّجت على, with IPA and English meanings" caption="The كلام table: a few phrases from the post, with IPA and meanings" optimise="true" >}}
+{{</ img-gallery >}}
 
 ## Two Traps
 

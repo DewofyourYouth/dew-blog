@@ -68,14 +68,14 @@ So no, dictation isn't a convenience thing for me. Dictating in Arabic is harder
 
 I send voice notes to a Telegram bot. That's the whole interface.
 
+{{< image src="bot-chat.jpeg" alt="Telegram chat: a six-second voice note, and the bot's reply with the transcript in Arabic, تخطيط آخر بوست علي, the English translation underneath, and the options to finish, discard or re-record" caption="A six-second voice note, transcribed, with the translation under it" optimise="true" width="360" height="197" linked="false" >}}
+
 <!-- MEDIA: Short screen recording (30–60s, phone) of one full run: a couple of voice clips, `done`, the preview, `ok`. If only one piece of media goes in, it's this one. -->
 
 1. **Record in clips.** A sentence or two at a time. Each clip comes back transcribed (Whisper) with an English translation under it, and that translation turned out to be a sneaky learning check. If the English is wrong, either I said it wrong or it heard me wrong.
 2. **Say `done`.** Or خلص, or يلا, or بس, whatever comes out. The bot glues the clips together and a small model picks the series, title, summary and tags.
 3. **Preview.** I get the transcript back with four options: `ok`, `edit`, `rewrite`, `discard`. Or I just tell it what to change, like I'd tell a person.
 4. **Save.** On `ok` it fixes the blatant stuff, writes the post as Markdown with Hugo frontmatter, and opens a pull request on the site's repo. Nothing's live till I merge. A copy lands in my Obsidian vault too, voice clips next to it, raw transcript tucked in as a comment.
-
-{{< image src="bot-chat.jpeg" alt="Telegram chat with the Daily Derja Post Maker bot: the end of a post preview with its ok, edit, rewrite and discard options, an OK reply, a confirmation that the post was saved and pushed to the Mac, then a new six-second voice clip transcribed in Arabic with an English translation underneath" caption="The end of one post, and the first clip of the next. Its transcript reads “Planning another post about me.”" optimise="true" width="360" height="475" linked="false" >}}
 
 {{< image src="bot-pr.jpg" alt="Telegram chat with the Daily Derja Post Maker bot: an OK reply, then 'Saving and opening pull request…', then 'PR opened, merge it to publish' with a note about three unclear phrases, 'Saved to vault · pushed to Mac', and a link preview of GitHub pull request #31, Add post: Learning Arabic Takes Time" caption="What <code>ok</code> does now: a pull request on the site's repo, plus a copy in the vault" optimise="true" width="360" height="536" linked="false" >}}
 

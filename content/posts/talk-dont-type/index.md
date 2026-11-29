@@ -152,10 +152,14 @@ The number was never really the argument, though. The posts are mine, and I keep
 
 I put a lot of thought into this, and I think I should share it.
 
-{{< admonition type="announcement" title="Coming soon: the tools, minus me" >}}
-I'm putting up generic versions of the three tools (the voice-to-post bot, the batch text-to-speech tool, and the cover generator), rebuilt from scratch without the git history. Nothing that's specific to me or Daily Derja is in them: no series, no frames, no fonts, no audio, no photos, no infrastructure. Just config, with placeholder examples to show you how to write it.
+{{< admonition type="note" title="The tools, minus me" >}}
+I've put up generic versions of the three tools, rebuilt from scratch without the git history:
 
-Links go here when they're up.
+- [voice-post-bot](https://github.com/DewofyourYouth/voice-post-bot): the Telegram bot that turns voice notes into posts
+- [batch-tts](https://github.com/DewofyourYouth/batch-tts): the batch text-to-speech tool
+- [cover-frames](https://github.com/DewofyourYouth/cover-frames): the cover generator
+
+Nothing that's specific to me or Daily Derja is in them: no series, no frames, no fonts, no audio, no photos, no infrastructure. Just config, with placeholder examples to show you how to write it.
 {{< /admonition >}}
 
 I don't want everybody making things that look like Daily Derja. Come up with your own branding. The thing worth copying is the workflow: practice the part you actually want to get good at, and let the machine do the rest.

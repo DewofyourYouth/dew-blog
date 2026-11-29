@@ -18,7 +18,7 @@ tags:
   - whisper
   - text-to-speech
 featuredImage: "talk-dont-type.jpg"
-featuredImageAlt: "A smartphone showing a voice-message waveform lies on an open notebook filled with handwriting, a fountain pen beside it, on a dark desk among old books, a coffee cup and a lamp"
+featuredImageAlt: "A phone in dark mode shows a Telegram chat, a purple voice-message bubble above a grey reply in Arabic, lying on an open notebook filled with handwritten Arabic, a fountain pen beside it, on a dark desk among old books, a coffee cup and a lamp"
 seo:
   images:
     - talk-dont-type.jpg
@@ -88,11 +88,7 @@ I don't want to publish all the mistakes, because there's no point. But I also d
 - Don't make it fancy or literary.
 - Keep my voice, including the English words I actually use mid-sentence: *bot*, *Telegram*, *post*.
 - If something's unclear, flag it instead of guessing.
-- Don't add ideas.
-
-{{< admonition type="reflection" title="Qere and ketiv" >}}
-The cleanup prompt has a short list of things Whisper keeps mishearing, and what they should be: البات should be البوت ("the bot"), بيدي should be بدي ("I want"). What's written, and what you read. That's *qere* and *ketiv*. It amuses me that I ended up rebuilding a Masoretic convention for a speech-to-text model.
-{{< /admonition >}}
+- Don't add ideas
 
 <!-- MEDIA: Audio + text: one of your original voice clips (audio shortcode) next to the raw transcript and the cleaned-up line, so readers can hear what "fix the blatant stuff" means in practice. -->
 
@@ -137,10 +133,10 @@ A few more pieces turn a draft into a post:
 
 I was sure the posts had gotten significantly shorter since I started using the bot. LLMs are verbose, so shorter posts would mean less LLM. Then I counted. Median length of the main section of my Shami posts since March:
 
-| | Posts | Median words |
-| --- | --- | --- |
-| Spoken through the bot | 11 | 62 |
-| Everything else | 32 | 73 |
+|                        | Posts | Median words |
+| ---------------------- | ----- | ------------ |
+| Spoken through the bot | 11    | 62           |
+| Everything else        | 32    | 73           |
 
 Shorter, but not significantly. I guess I'd made assumptions about what the numbers would be. Part of it is that "everything else" mixes posts an LLM helped with and posts I typed myself, and those pull in opposite directions. (That's also why it's the median. The mean says something much more dramatic, which is exactly why I don't trust it here.)
 

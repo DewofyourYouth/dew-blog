@@ -2,10 +2,27 @@
 title: "Talk, Don't Type: A Bot That Makes My Arabic Harder"
 slug: talk-dont-type
 date: 2026-11-26T16:30:00+02:00
-description: "If you ask an LLM for a Shami post, it'll probably be better than anything you could write. So I built a Telegram bot that makes me actually say every Daily Derja post instead. The workflow, the decisions behind it, and the numbers I'd made assumptions about."
-summary: "If you ask an LLM for a Shami post, it'll probably be better than anything you could write. So I built a Telegram bot that makes me actually say every Daily Derja post instead. The workflow, the decisions behind it, and the numbers I'd made assumptions about."
+summary: "An LLM writes better Shami than I do, so I built a Telegram bot that makes me say every Daily Derja post out loud."
+description: "How I built an Elixir Telegram bot that turns my spoken Shami Arabic into Daily Derja posts: Whisper transcription, light LLM cleanup, and the numbers on whether it worked."
 categories: ["Tech & Tools"]
-tags: ["Arabic", "Shami", "Telegram", "Elixir", "LLM", "speech-to-text", "language learning", "Daily Derja", "automation"]
+tags:
+  - daily-derja
+  - arabic
+  - shami
+  - speaking
+  - language-learning
+  - telegram
+  - elixir
+  - llm
+  - speech-to-text
+  - whisper
+  - text-to-speech
+featuredImage: "talk-dont-type.jpg"
+featuredImageAlt: "A smartphone showing a voice-message waveform lies on an open notebook filled with handwriting, a fountain pen beside it, on a dark desk among old books, a coffee cup and a lamp"
+seo:
+  images:
+    - talk-dont-type.jpg
+storyShare: true
 draft: true
 ---
 
@@ -18,6 +35,8 @@ It won't be perfect. It's a dialect, and LLMs are not perfect on dialects. But i
 But you become good at what you practice. If you practice prompting, you'll get better at prompting.
 
 That's the problem I kept running into with [Daily Derja](https://dailyderja.com), my short daily posts in Shami Arabic.
+
+<!-- MEDIA: Screenshot of a finished Daily Derja post as it appears on the site, so readers know what the output looks like before the workflow. -->
 
 <!--more-->
 
@@ -33,7 +52,7 @@ There were basically two ways a post could get written, and both were bad.
 
 You become good at what you practice. If you practice writing, you'll get better at writing. My intent was to get better at speaking, and reading. That's mostly what I'm practicing. Typing Arabic isn't something I'm trying to get good at, and when I do want to practice writing, it's by hand.
 
-{{< admonition type="digression" title="Why by hand?" >}}
+{{< admonition type="info" title="Why by hand?" >}}
 I'd read research that writing with your hand helps with memory, and that typing maybe has some gains, but not much. When I went back to check, it was narrower than I remembered. The strongest study I know of happens to be about Arabic: [Wiley & Rapp (2021)](https://doi.org/10.1177/0956797621993111) taught 42 adults twenty Arabic letters by handwriting, typing, or watching videos, and the handwriting group learned faster and did best on every task. But the famous "pen beats laptop" note-taking result [didn't hold up when people tried to replicate it](https://doi.org/10.1007/s10648-019-09468-2). So it's strong for learning a script, weaker for "memory in general." I still do it, and I wrote down why.
 
 There's also a dialect reason to care about spelling. In Arabic you kind of need to know how words are spelled, because differences in accent correspond directly to spelling. ق can be a *q*, a *g*, a *k*, or a glottal stop, depending on who's talking. You need to know the difference between how "I said" (قلت) and "I ate" (كلت) are spelled, because in some accents *kult* and *kilt* are almost the same word.
@@ -45,12 +64,20 @@ So dictation wasn't a convenience feature. It's not easier for me to dictate in 
 
 I send voice notes to a Telegram bot. That's the whole interface.
 
+<!-- MEDIA: Short screen recording (30–60s, phone) of one full run: a couple of voice clips, `done`, the preview, `ok`. If only one piece of media goes in, it's this one. -->
+
 1. **Record in clips.** I record a sentence or two at a time. Each clip comes back transcribed (by Whisper) with an English translation underneath. That translation turns out to be a learning check: if the English is wrong, either I said it wrong or it heard me wrong.
 2. **Say `done`.** Or خلص, or يلا, or بس. The bot joins the clips, and a small model picks a series, a title, a summary and tags.
 3. **Preview.** I get the transcript and four options: `ok`, `edit`, `rewrite`, `discard`. Or I just tell it what to change.
 4. **Save.** On `ok`, it gives the text a look over and fixes the blatant stuff, then writes the post as Markdown with Hugo frontmatter. The raw transcript stays in the file as a comment, and my voice clips get saved next to it.
 
+{{< image src="bot-chat.jpeg" alt="Telegram chat with the Daily Derja Post Maker bot: the end of a post preview with its ok, edit, rewrite and discard options, an OK reply, a confirmation that the post was saved and pushed to the Mac, then a new six-second voice clip transcribed in Arabic with an English translation underneath" caption="The end of one post, and the first clip of the next. Its transcript reads “Planning another post about me.”" optimise="true" width="360" linked="false" >}}
+
+<!-- MEDIA: Screenshot: the saved Markdown file, showing the frontmatter the bot filled in and the raw transcript comment (step 4). -->
+
 Sometimes you just can't say it. You don't know how a word is pronounced, so you pronounce it wrong, and you pronounce it wrong ten times. That's happened to me. And transcription in dialects isn't perfect even if you say it right. Even native speakers have issues with it. So there had to be a way to fix things by hand in the bot: `edit 3` re-records clip three, or lets me paste in corrected text. But I didn't optimize for that. The point is saying the posts instead of writing them.
+
+<!-- MEDIA: Optional screenshot: an `edit 3` exchange, ideally one where a word was mispronounced or misheard. -->
 
 ## How Much to Fix
 
@@ -67,6 +94,8 @@ I don't want to publish all the mistakes, because there's no point. But I also d
 The cleanup prompt has a short list of things Whisper keeps mishearing, and what they should be: البات should be البوت ("the bot"), بيدي should be بدي ("I want"). What's written, and what you read. That's *qere* and *ketiv*. It amuses me that I ended up rebuilding a Masoretic convention for a speech-to-text model.
 {{< /admonition >}}
 
+<!-- MEDIA: Audio + text: one of your original voice clips (audio shortcode) next to the raw transcript and the cleaned-up line, so readers can hear what "fix the blatant stuff" means in practice. -->
+
 {{< join-channels >}}
 
 ## Picking the Series
@@ -77,6 +106,8 @@ The first post the bot ever made was about the bot, and it got filed under "Meta
 
 Then, because I was actually using it, it broke. The model picked a series I'd since retired, the save step went looking for a folder that didn't exist, and the whole thing crashed. Now anything that isn't a real series falls back to the diary. That never comes up in a demo.
 
+<!-- MEDIA: Optional screenshot: the bot's first post filed under "Meta", or the crash message in Telegram. -->
+
 ## After the Bot
 
 A few more pieces turn a draft into a post:
@@ -85,6 +116,10 @@ A few more pieces turn a draft into a post:
 - **Text-to-speech audio** for the vocabulary, generated in batch from a CSV, skipping anything that's already there.
 - **Cover images** from fixed frames, where only the picture and the Arabic title change.
 - **Hugo**, with a pull request per post, deployed to GitHub Pages. Hosting costs nothing.
+
+<!-- MEDIA: Image: one cover frame before and after (blank frame vs. finished cover with picture and Arabic title). -->
+
+<!-- MEDIA: Audio: a vocab clip from the text-to-speech batch tool. -->
 
 ## The Engineering Choices
 

@@ -55,7 +55,7 @@ I realized that the difference between reading Aramaic and understanding spoken 
 Even though my vocabulary is much smaller in Arabic, I can understand more spoken Arabic than I can spoken Aramaic. Now, it could just be a question of dialect: my Aramaic vocabulary is good in an extinct form of the language. I've also spent much more time consciously trying to learn Arabic. Aramaic was something I mostly picked up from books, rather than through disciplined learning and practice with the spoken language.
 
 
-{{< admonition type="digression" title="A detour through Syriac letters" >}}
+{{< admonition type="note" title="A detour through Syriac letters" >}}
 Thinking back, I first came across Syriac around when my first child was born. I had discovered the {{< tooltip term="Peshitta" key="peshitta" >}}, a Syriac translation of the Bible, and taught myself the letters so I could read it in my spare time.
 
 I had studied to be a scribe, and I've always had a love of letters. I also taught myself to write the old {{< tooltip term="Ketav Ivri" key="ketav-ivri" >}}. One year, as a sort of gag, I handwrote all my {{< tooltip term="mishloach manot" key="mishloach-manot" >}} cards in it.

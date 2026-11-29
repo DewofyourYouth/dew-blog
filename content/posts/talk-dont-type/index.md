@@ -77,6 +77,8 @@ I send voice notes to a Telegram bot. That's the whole interface.
 
 {{< image src="bot-chat.jpeg" alt="Telegram chat with the Daily Derja Post Maker bot: the end of a post preview with its ok, edit, rewrite and discard options, an OK reply, a confirmation that the post was saved and pushed to the Mac, then a new six-second voice clip transcribed in Arabic with an English translation underneath" caption="The end of one post, and the first clip of the next. Its transcript reads “Planning another post about me.”" optimise="true" width="360" linked="false" >}}
 
+{{< image src="bot-pr.jpg" alt="Telegram chat with the Daily Derja Post Maker bot: an OK reply, then 'Saving and opening pull request…', then 'PR opened, merge it to publish' with a note about three unclear phrases, 'Saved to vault · pushed to Mac', and a link preview of GitHub pull request #31, Add post: Learning Arabic Takes Time" caption="What <code>ok</code> does now: a pull request on the site's repo, plus a copy in the vault" optimise="true" width="360" linked="false" >}}
+
 <!-- MEDIA: Screenshot: the saved Markdown file, showing the frontmatter the bot filled in and the raw transcript comment (step 4). -->
 
 Sometimes you just can't say it. You don't know how a word's pronounced, so you say it wrong, ten times in a row. That's happened to me. And dialect transcription isn't perfect even when you get it right; native speakers have trouble with it too. So the bot needed a way to fix things by hand: `edit 3` re-records clip three, or lets me paste in the corrected text. I didn't optimize for that, though. The point is saying posts, not writing them.

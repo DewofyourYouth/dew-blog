@@ -42,6 +42,8 @@ Here's what one looks like when it's done: [Watching Barakah Meets Barakah](http
 
 {{< image src="barakah-kalam.png" class="screenshot" alt="The كلام table: five phrases from the post, such as ما قدرت أنام and اتفرّجت على, with IPA and English meanings" caption="The <bdi>كلام</bdi> table, a few phrases from the post with IPA and meanings" optimise="true" >}}
 
+{{< featured-link url="https://dailyderja.com/blog/baraka/" title="Watching Barakah Meets Barakah" brand="Daily Derja" cat="نسمة فكرة" summary="A sleepless night with the Saudi rom-com Barakah Meets Barakah: a Shami learner catches a lot of the Saudi dialect, misses a lot, and plans a rewatch. In Arabic." image="derja-barakah.jpg" cta="Read the post →" >}}
+
 ## Two Traps
 
 There were basically two ways a post could get written, and both were bad.

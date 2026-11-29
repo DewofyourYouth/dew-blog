@@ -26,6 +26,8 @@ storyShare: true
 draft: false
 ---
 
+I'm learning to speak and understand Levantine Arabic (Shami), and I've started a blog, [Daily Derja](https://dailyderja.com), where I try to write at least one entry every day.
+
 ## The Ghostwriter Problem
 
 If you go to an LLM and ask it to make you a post about something in an Arabic dialect you're learning, it'll just make you a full post. You can put in a few words you're trying to learn, so it feels like you're doing the work, like you're making the effort.
@@ -34,7 +36,7 @@ Then it makes you a post. It won't be perfect. It's a dialect, and LLMs are not 
 
 But you become good at what you practice. If you practice prompting, you'll get better at prompting.
 
-That's the problem I kept running into with [Daily Derja](https://dailyderja.com), my short daily posts in Shami Arabic.
+That's the problem I kept running into with Daily Derja.
 
 Here's what one looks like when it's done: [Watching Barakah Meets Barakah](https://dailyderja.com/blog/baraka/), about a Saudi rom-com I watched when I couldn't sleep.
 

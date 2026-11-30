@@ -43,3 +43,21 @@ html.dark {
 .cat-tech-tools {
   --cat: var(--doyy-cat-tech);
 }
+
+/* Text selection as gold leaf: the wax seal's gold under dark ink.
+   Both pairs clear 7:1 contrast. `html` prefix outranks the theme's ::selection. */
+:root {
+  --doyy-select-bg: #e6c674;
+  --doyy-select-ink: #2a2118;
+}
+
+html.dark {
+  --doyy-select-bg: #d4ad52;
+  --doyy-select-ink: #1d2329;
+}
+
+html ::selection {
+  background-color: var(--doyy-select-bg);
+  color: var(--doyy-select-ink);
+  text-shadow: none;
+}

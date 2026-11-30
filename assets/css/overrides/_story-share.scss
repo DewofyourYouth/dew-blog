@@ -40,13 +40,15 @@
   }
 }
 
+.post-info-share .story-share-hint,
 .post-info-share .story-share-status {
   font-family: var(--font-sans);
   font-size: 0.8rem;
   color: var(--doyy-ink);
   opacity: 0.8;
 
-  &:empty {
+  &:empty,
+  &[hidden] {
     display: none;
   }
 }

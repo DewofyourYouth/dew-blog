@@ -94,8 +94,9 @@
                     </select>
                 </div>
                 {{- else -}}
-                <button class="menu-item theme-switch" {{ printf "aria-label=%q" (T "switchTheme") | safeHTMLAttr }}>
-                    {{ partial "plugin/fontawesome.html" (dict "Style" "solid" "Icon" "adjust") }}
+                <button type="button" class="menu-item theme-switch" aria-label="Switch between light and dark mode" title="Switch between light and dark mode">
+                    <span class="theme-icon theme-icon-to-dark">{{ partial "plugin/fontawesome.html" (dict "Style" "solid" "Icon" "moon") }}</span>
+                    <span class="theme-icon theme-icon-to-light">{{ partial "plugin/fontawesome.html" (dict "Style" "solid" "Icon" "sun") }}</span>
                 </button>
                 {{- end -}}
             </div>
@@ -182,8 +183,11 @@
                 </select>
             </div>
             {{- else -}}
-            <button class="menu-item theme-switch tw:w-full" {{ printf "aria-label=%q" (T "switchTheme") | safeHTMLAttr }}>
-                {{ partial "plugin/fontawesome.html" (dict "Style" "solid" "Icon" "adjust") }}
+            <button type="button" class="menu-item theme-switch tw:w-full" aria-label="Switch between light and dark mode">
+                <span class="theme-icon theme-icon-to-dark">{{ partial "plugin/fontawesome.html" (dict "Style" "solid" "Icon" "moon") }}</span>
+                    <span class="theme-icon theme-icon-to-light">{{ partial "plugin/fontawesome.html" (dict "Style" "solid" "Icon" "sun") }}</span>
+                <span class="theme-switch-label theme-icon-to-dark">Dark mode</span>
+                <span class="theme-switch-label theme-icon-to-light">Light mode</span>
             </button>
             {{- end -}}
             {{- if hugo.IsMultilingual -}}

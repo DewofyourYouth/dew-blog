@@ -945,3 +945,53 @@ html.dark .join-channels.join-channels--stacked .join-channels-more {
   background: transparent;
   box-shadow: none;
 }
+
+/* Header light/dark toggle (themeChangeMode: switch). One click flips the
+   theme; the icon shows where the click takes you: a moon in light mode,
+   a sun in dark mode. The theme's 225° rotation was for the half-circle icon. */
+.theme-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 2rem;
+  min-height: 2rem;
+  padding: 0.25rem;
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  color: inherit;
+  cursor: pointer;
+  vertical-align: middle;
+
+  svg.icon {
+    width: 1.05rem;
+    height: 1.05rem;
+    fill: currentColor;
+    transform: none;
+  }
+
+  &:hover {
+    color: var(--doyy-accent);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--doyy-accent);
+    outline-offset: 2px;
+  }
+}
+
+#header-mobile .theme-switch {
+  justify-content: flex-start;
+  border-radius: 0;
+}
+
+.theme-switch .theme-icon,
+.theme-switch .theme-switch-label {
+  display: inline-flex;
+}
+
+html.dark .theme-switch .theme-icon-to-dark,
+html:not(.dark) .theme-switch .theme-icon-to-light {
+  display: none;
+}

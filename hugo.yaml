@@ -67,7 +67,7 @@ params:
       social: true
 
   header:
-    themeChangeMode: select
+    themeChangeMode: switch
     logo: "images/logo.png"
     name: "Dew of Your Youth"
 

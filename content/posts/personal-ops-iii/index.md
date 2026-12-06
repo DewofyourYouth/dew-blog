@@ -10,10 +10,10 @@ draft: false
 series:
   - personal-ops
 series_order: 3
-featuredImage: switch-blueprint.jpg
-featuredImageAlt: "Blueprint drawing on navy paper of an exploded toggle switch with its lever partway over, a wavy voice line running in from the left and straight lines running out to rows of tally marks"
+featuredImage: meal-as-form.jpg
+featuredImageAlt: "Sepia ink sketch of a sandwich on a plate feeding a chain of speech bubble, voice waveform, checkbox forms, a multiple-choice card and rubber stamps, with a loop of forms circling back, before a dotted line reaches a closed ledger"
 seo:
-  images: ["switch-blueprint.jpg"]
+  images: ["meal-as-form.jpg"]
 ---
 
 ## "I'm Going to Turn You Off, Man"

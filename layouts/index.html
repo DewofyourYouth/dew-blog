@@ -3,68 +3,85 @@
     <div class="single">
       <div class="content" id="content">
         <section class="home-hero">
-          {{ with .Site.Params.home.profile.avatarUrl }}
-            <img class="home-logo home-logo-light" src="{{ . }}" alt="" width="168" height="160" />
-            <img class="home-logo home-logo-dark" src="{{ "/images/logo-seal-gold.png" | relURL }}" alt="" width="160" height="165" />
-          {{ end }}
-          {{ with .Site.Params.home.profile.title }}
-            <h1>{{ . }}</h1>
-          {{ end }}
-          <p class="home-verse">
-            <span lang="he" dir="rtl">טַל יַלְדֻתֶיךָ</span>
-            <span class="home-verse-source">Tehillim 110:3</span>
-          </p>
-          {{ with .Content }}
-            <div class="home-intro">{{ . }}</div>
-          {{ end }}
+          <div class="home-masthead">
+            {{ with .Site.Params.home.profile.avatarUrl }}
+              <img class="home-logo home-logo-light" src="{{ . }}" alt="" width="168" height="160" />
+              <img class="home-logo home-logo-dark" src="{{ "/images/logo-seal-gold.png" | relURL }}" alt="" width="160" height="165" />
+            {{ end }}
+            {{ with .Site.Params.home.profile.title }}
+              <h1>{{ . }}</h1>
+            {{ end }}
+            <p class="home-verse">
+              <span lang="he" dir="rtl">טַל יַלְדֻתֶיךָ</span>
+              <span class="home-verse-source">Tehillim 110:3</span>
+            </p>
 
-          {{- if .Site.Params.home.profile.social -}}
-            <div class="links home-social-links">
-              {{- $socialMap := resources.Get "data/social.yml" | transform.Unmarshal -}}
-              {{- $socialArr := slice -}}
-              {{- range $key, $value := .Site.Params.social -}}
-                {{- $social := $key | lower | index $socialMap | default dict -}}
-                {{- if $value -}}
-                  {{- if reflect.IsMap $value -}}
-                    {{- with $value.weight -}}
-                      {{- $social = dict "Weight" . | merge $social -}}
+            {{- if .Site.Params.home.profile.social -}}
+              <div class="links home-social-links">
+                {{- $socialMap := resources.Get "data/social.yml" | transform.Unmarshal -}}
+                {{- $socialArr := slice -}}
+                {{- range $key, $value := .Site.Params.social -}}
+                  {{- $social := $key | lower | index $socialMap | default dict -}}
+                  {{- if $value -}}
+                    {{- if reflect.IsMap $value -}}
+                      {{- with $value.weight -}}
+                        {{- $social = dict "Weight" . | merge $social -}}
+                      {{- end -}}
+                      {{- with $value.prefix -}}
+                        {{- $social = dict "Prefix" . | merge $social -}}
+                      {{- end -}}
+                      {{- with $value.template -}}
+                        {{- $social = dict "Template" . | merge $social -}}
+                      {{- end -}}
+                      {{- with $value.id -}}
+                        {{- $social = dict "Id" . | merge $social -}}
+                      {{- end -}}
+                      {{- with $value.url -}}
+                        {{- $social = dict "Url" . | merge $social -}}
+                      {{- end -}}
+                      {{- with $value.title -}}
+                        {{- $social = dict "Title" . | merge $social -}}
+                      {{- end -}}
+                      {{- with $value.newtab -}}
+                        {{- $social = dict "Newtab" . | merge $social -}}
+                      {{- end -}}
+                      {{- with $value.icon -}}
+                        {{- $social = dict "Icon" . | merge $social -}}
+                      {{- end -}}
+                    {{- else if ne $value true -}}
+                      {{- $social = dict "Id" $value | merge $social -}}
                     {{- end -}}
-                    {{- with $value.prefix -}}
-                      {{- $social = dict "Prefix" . | merge $social -}}
+                    {{- if $social.Icon.Simpleicons -}}
+                      {{- $prefix := ($.Scratch.Get "cdn" | default dict).simpleIconsPrefix -}}
+                      {{- $social = dict "Prefix" $prefix | dict "Icon" | merge $social -}}
                     {{- end -}}
-                    {{- with $value.template -}}
-                      {{- $social = dict "Template" . | merge $social -}}
-                    {{- end -}}
-                    {{- with $value.id -}}
-                      {{- $social = dict "Id" . | merge $social -}}
-                    {{- end -}}
-                    {{- with $value.url -}}
-                      {{- $social = dict "Url" . | merge $social -}}
-                    {{- end -}}
-                    {{- with $value.title -}}
-                      {{- $social = dict "Title" . | merge $social -}}
-                    {{- end -}}
-                    {{- with $value.newtab -}}
-                      {{- $social = dict "Newtab" . | merge $social -}}
-                    {{- end -}}
-                    {{- with $value.icon -}}
-                      {{- $social = dict "Icon" . | merge $social -}}
-                    {{- end -}}
-                  {{- else if ne $value true -}}
-                    {{- $social = dict "Id" $value | merge $social -}}
+                    {{- $socialArr = $socialArr | append $social -}}
                   {{- end -}}
-                  {{- if $social.Icon.Simpleicons -}}
-                    {{- $prefix := ($.Scratch.Get "cdn" | default dict).simpleIconsPrefix -}}
-                    {{- $social = dict "Prefix" $prefix | dict "Icon" | merge $social -}}
-                  {{- end -}}
-                  {{- $socialArr = $socialArr | append $social -}}
                 {{- end -}}
-              {{- end -}}
-              {{- range sort $socialArr "Weight" -}}
-                {{- partial "plugin/social.html" . -}}
-              {{- end -}}
-            </div>
-          {{- end -}}
+                {{- range sort $socialArr "Weight" -}}
+                  {{- partial "plugin/social.html" . -}}
+                {{- end -}}
+              </div>
+            {{- end -}}
+          </div>
+          <nav class="home-doors" aria-label="What I write about">
+            {{- $doors := slice
+              (dict "series" "/series/tzidkat-hatzaddik" "gloss" "Rav Tzadok's book, studied with my father a few paragraphs at a time.")
+              (dict "series" "/series/semitic-languages" "gloss" "How far a Hebrew speaker gets in Aramaic, Ugaritic, Arabic and the rest.")
+              (dict "series" "/series/shore-saranduk" "gloss" "My family from Talne to America, through census records and ship manifests.")
+              (dict "series" "/series/personal-ops" "gloss" "The tools I build to keep my own thinking in order.")
+            -}}
+            {{- range $doors }}
+              {{- $gloss := .gloss }}
+              {{- with site.GetPage .series }}
+                <a class="home-door" href="{{ .RelPermalink }}">
+                  <span class="home-door-title">{{ .Title }}</span>
+                  <span class="home-door-gloss">{{ $gloss }}</span>
+                  <span class="home-door-count">{{ len .Pages }} posts</span>
+                </a>
+              {{- end }}
+            {{- end }}
+          </nav>
         </section>
 
         <div class="home-body">

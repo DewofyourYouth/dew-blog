@@ -60,20 +60,32 @@ html.dark .home-splash {
 
 .home-hero {
   position: relative;
-  text-align: center;
-  padding: 3.5rem 0 3rem;
-  margin-bottom: 3.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 21.5rem) minmax(0, 1fr);
+  gap: 1.5rem 2.5rem;
+  align-items: center;
+  text-align: left;
+  padding: 2.25rem 0 2.25rem;
+  margin-bottom: 2.75rem;
   background: var(--home-paper);
   /* Full-bleed band without causing horizontal scroll */
   box-shadow: 0 0 0 100vmax var(--home-paper);
   clip-path: inset(0 -100vmax);
 }
 
+.home-masthead {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 1rem;
+  align-items: center;
+}
+
 .home-logo {
   display: block;
-  width: 168px;
+  grid-row: span 2;
+  width: 76px;
   height: auto;
-  margin: 0 auto 1.5rem;
+  margin: 0;
 }
 
 .home-logo-dark,
@@ -83,31 +95,32 @@ html.dark .home-logo-light {
 
 html.dark .home-logo-dark {
   display: block;
-  width: 150px;
+  width: 70px;
 }
 
 .page.home-splash .content .home-hero h1 {
   font-family: var(--font-serif);
-  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-size: clamp(1.7rem, 3vw, 2.1rem);
   font-weight: 600;
   line-height: 1.05;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.01em;
   margin: 0;
+  align-self: end;
   color: var(--home-ink);
 }
 
 /* The verse the name comes from */
 .page.home-splash .content .home-verse {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.2rem;
-  margin: 1.1rem 0 0;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0.35rem 0 0;
+  align-self: start;
 }
 
 .home-verse [lang="he"] {
   font-family: "Frank Ruhl Libre", var(--font-text);
-  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  font-size: 1.2rem;
   line-height: 1.3;
   color: var(--home-accent);
 }
@@ -115,40 +128,80 @@ html.dark .home-logo-dark {
 .home-verse-source {
   font-family: var(--font-text);
   font-style: italic;
-  font-size: 0.95rem;
+  font-size: 0.85rem;
   color: var(--home-muted);
 }
 
-.page.home-splash .content .home-intro {
-  max-width: 34rem;
-  margin: 1.75rem auto 0;
-  font-size: 1.1rem;
-  line-height: 1.65;
+/* The four series: the way in for someone who doesn't know the blog yet */
+.home-doors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-left: 1px solid var(--home-rule);
+}
+
+.page.home-splash .content .home-door {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  column-gap: 0.75rem;
+  padding: 0.9rem 0 0.9rem 1.5rem;
   color: var(--home-ink);
+  text-decoration: none;
 }
 
-.home-intro p {
-  margin: 0;
+.page.home-splash .content .home-door:nth-child(n + 3) {
+  border-top: 1px solid var(--home-rule);
 }
 
-.home-intro p + p {
-  margin-top: 0.5rem;
+.home-door-title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.25;
+  transition: color 0.15s ease;
+}
+
+.home-door-count {
+  font-family: var(--font-text);
+  font-size: 0.8rem;
+  color: var(--home-muted);
+  white-space: nowrap;
+  padding-top: 0.25rem;
+}
+
+.home-door-gloss {
+  grid-column: 1 / -1;
+  margin-top: 0.3rem;
+  font-family: var(--font-text);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--home-muted);
+}
+
+.page.home-splash .content .home-door:hover .home-door-title {
+  color: var(--home-accent);
+}
+
+.page.home-splash .content .home-door:focus-visible {
+  outline: 2px solid var(--home-accent);
+  outline-offset: -2px;
 }
 
 .home-social-links {
+  grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.25rem;
-  margin: 2rem 0 0;
+  justify-content: flex-start;
+  gap: 0;
+  margin: 1rem 0 0 -0.6rem;
 }
 
 .page.home-splash .content .home-social-links a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   color: var(--home-muted);
   transition: color 0.15s ease;
@@ -421,27 +474,45 @@ html.dark .home-splash .cat-tech-tools {
 
 @media (max-width: 680px) {
   .home-hero {
-    padding: 1.75rem 0 2rem;
-    margin-bottom: 2.5rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: 1.5rem 0 1.25rem;
+    margin-bottom: 2rem;
   }
 
   .home-logo {
-    width: 96px;
-    margin-bottom: 1rem;
-  }
-
-  .page.home-splash .content .home-intro {
-    font-size: 1.02rem;
-    margin-top: 1.25rem;
-  }
-
-  .page.home-splash .content .home-social-links a {
-    width: 34px;
-    height: 34px;
+    width: 60px;
   }
 
   html.dark .home-logo-dark {
-    width: 88px;
+    width: 56px;
+  }
+
+  .home-doors {
+    grid-template-columns: minmax(0, 1fr);
+    border-left: 0;
+    border-top: 1px solid var(--home-rule);
+  }
+
+  .page.home-splash .content .home-door {
+    padding: 0.6rem 0;
+  }
+
+  .page.home-splash .content .home-door + .home-door {
+    border-top: 1px solid var(--home-rule);
+  }
+
+  /* On a phone the titles carry it; the posts should start on the first screen */
+  .home-door-gloss {
+    display: none;
+  }
+
+  .home-door-title {
+    font-size: 1.02rem;
+  }
+
+  .home-door-count {
+    padding-top: 0.15rem;
   }
 
   .home-post {

@@ -52,6 +52,12 @@ params:
     avatarUrl: "images/profile-pic.jpeg"
     blurb: "Hi, I'm Jacob. I'm a language nerd, developer, and spiritual wanderer."
 
+  # End-of-post support line (layouts/_partials/single/sponsor.html).
+  sponsor:
+    enable: true
+    bio: "No ads, no paywall. If this was worth your time, you can say so with a coffee."
+    link: "https://www.buymeacoffee.com/dewofyouryouth"
+
   # Email signups (layouts/_partials/subscribe-card.html). Brevo form "doyy-subscribe",
   # list "Dew of your Youth Readers", double opt-in -> /welcome/.
   newsletter:
@@ -81,6 +87,12 @@ params:
     whatsapp:
       url: "https://whatsapp.com/channel/0029VbBwSpQ7tkjIkExMTA2e"
       weight: 2
+    facebook:
+      id: "dewofyouryouth"
+      weight: 3
+    x:
+      id: "JacobShore19"
+      weight: 4
     GitHub: "DewofyourYouth"
     BuyMeaCoffee: "dewofyouryouth"
     youtubechannel: "UC-rJLeLJVWLKQKnXyLkw3bw"

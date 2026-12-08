@@ -1,46 +1,20 @@
-{{- $enable := .Params.sponsor.enable | default .Site.Params.sponsor.enable -}}
-{{- $avatar := .Site.Params.Author.avatar -}}
-{{- with .Site.Params.Author.gravataremail -}}
-    {{- $avatar = md5 . | printf "https://www.gravatar.com/avatar/%v?s=240&d=mp" -}}
-{{- end -}}
-{{- $bio := .Params.sponsor.bio | default .Site.Params.sponsor.bio -}}
-{{- $link := .Params.sponsor.link | default .Site.Params.sponsor.link -}}
-{{- $custom := .Params.sponsor.custom | default .Site.Params.sponsor.custom -}}
-{{- $authors := .Params.authors -}}
-
-{{- if $enable -}}
-    <div class="sponsor tw:print:hidden">
-        <div class="sponsor-avatar">
-            {{- if $authors -}}
-                {{- $lang := ( $.Params.lang | default $.Lang ) -}}
-                {{- range $i, $name := $authors -}}
-                    {{- $dataAuthors := hugo.Data.authors -}}
-                    {{- if $dataAuthors -}}
-                        {{- with partial "function/author.html" (dict
-                            "name" $name
-                            "author" (index $dataAuthors $name)
-                            "lang" $lang) -}}
-                            {{- dict "Src" .avatar "Alt" (printf "%v avatar" .name) "Resources" $.Resources | partial "plugin/image.html" -}}
-                        {{- end -}}
-                    {{- end -}}
-                {{- end -}}
-            {{- else if $avatar -}}
-                {{- $authorName := .Site.Params.Author.name | default (T "author") -}}
-                {{- dict "Src" $avatar "Alt" (printf "%v avatar" $authorName) "Resources" $.Resources | partial "plugin/image.html" -}}
-            {{- end -}}
-        </div>
-        {{- with $bio -}}
-            <p class="sponsor-bio"><em>{{- . -}}</em></p>
-        {{- end -}}
-        {{- if $custom -}}
-            <div class="sponsor-custom">
-                {{- $custom | safeHTML -}}
-            </div>
-        {{- else -}}
-            <a href="{{- $link -}}" title="Sponsor" target="_blank" class="sponsor-button" rel="noopener noreferrer">
-                <span style="color: #ec6cb9;">{{ partial "plugin/fontawesome.html" (dict "Style" "regular" "Icon" "heart") }}</span>
-                <span>{{- T "sponsor" -}}</span>
-            </a>
-        {{- end -}}
-    </div>
+{{- /* End-of-post support line: a short sign-off and one Buy Me a Coffee button.
+     Placed straight after the article in layouts/posts/single.html.
+     Config: params.sponsor.{enable, bio, link}; a post can set sponsor.enable: false. */ -}}
+{{- $enable := .Site.Params.sponsor.enable -}}
+{{- with .Params.sponsor -}}{{- if isset . "enable" -}}{{- $enable = .enable -}}{{- end -}}{{- end -}}
+{{- $bio := .Site.Params.sponsor.bio -}}
+{{- $link := .Site.Params.sponsor.link -}}
+{{- if and $enable $link -}}
+<aside class="doyy-support" aria-label="Support this blog" dir="ltr" lang="en">
+  {{- with $bio }}
+  <p class="doyy-support-text">{{ . }}</p>
+  {{- end }}
+  <a class="doyy-support-button" href="{{ $link }}" target="_blank" rel="noopener">
+    {{- with resources.Get "lib/simple-icons/icons/buymeacoffee.svg" -}}
+      {{- replace .Content "<svg " `<svg aria-hidden="true" focusable="false" fill="currentColor" width="18" height="18" ` | safeHTML -}}
+    {{- end -}}
+    <span>Buy me a coffee</span>
+  </a>
+</aside>
 {{- end -}}

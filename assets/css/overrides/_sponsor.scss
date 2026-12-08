@@ -1,0 +1,70 @@
+/* End-of-post support line (layouts/_partials/single/sponsor.html).
+   A sign-off, not a card: short rust rule, italic note, one pill button. */
+.single .doyy-support {
+  max-width: 44rem; /* the article column (#content is 704px, centred) */
+  margin: 3rem auto;
+  padding-top: 1.25rem;
+  font-family: var(--font-text);
+  color: var(--doyy-ink);
+  text-align: left;
+}
+
+.single .doyy-support::before {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  margin-bottom: 1.25rem;
+  background: var(--doyy-accent);
+}
+
+.single .doyy-support .doyy-support-text {
+  margin: 0 0 1rem;
+  text-wrap: pretty;
+  font-size: 1.08rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--doyy-muted);
+}
+
+.single .doyy-support a.doyy-support-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 1.15rem 0.6rem 1rem;
+  border-radius: 999px;
+  background: var(--doyy-accent);
+  color: var(--doyy-on-accent);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.single .doyy-support a.doyy-support-button:hover {
+  background: var(--doyy-accent-hover);
+  color: var(--doyy-on-accent);
+}
+
+.single .doyy-support a.doyy-support-button:focus-visible {
+  outline: 2px solid var(--doyy-accent);
+  outline-offset: 3px;
+}
+
+.single .doyy-support a.doyy-support-button svg {
+  flex: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .single .doyy-support a.doyy-support-button {
+    transition: none;
+  }
+}
+
+@media print {
+  .single .doyy-support {
+    display: none;
+  }
+}

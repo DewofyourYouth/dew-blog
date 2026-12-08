@@ -90,11 +90,11 @@ Then the coat. Aloni marks _kotonet_ as Hebrew too, so I can’t take credit for
 | <span dir="rtl">ון זונילה גיר בכד אלהא נבלו־לי כז רחל יימי</span> | wan zonìle, g-er bàxad ʾiláha náblu-li kəz ràḥel yı̀mmi | They bought him, and he said, “For God’s sake take me to Rachel my mother.” |
 | <span dir="rtl">אורכוכון הילה בית־לחם</span> | ʾurxòxun híle bet-lèḥem | It’s on your way, Beit Leḥem. |
 
-By ear I got _məṣer_, Egypt, which is מצרים and Arabic _Miṣr_. I got _baḥur_, a young man, but that’s Hebrew again. _L-mzabone_ I heard as sold: it’s זבן, the Gemara’s word for buying and selling. And I got _bet-leḥem_, and since I know the story I could follow that they went to Beit Leḥem.
+By ear I got _məṣer_, Egypt, which is מצרים and Arabic _Miṣr_. I got _baḥur_, a young man, but that’s Hebrew again. _L-mzabone_ I heard as sold: it’s זבן, the Gemara’s word for buying and selling. And I got _bet-leḥem_, though I couldn’t have told you what Beit Leḥem was doing in the Joseph story.
 
 The one that kills me is _təjar_, the merchants. If it were _tagar_ I would have noticed it immediately, because תגרא is a merchant in the Talmud. (In Hebrew the normal word is סוחר.) It’s just the change from the _g_ to the _j_, which is how Arabic says it, _tājir_. _Təjar məṣer_, the Egyptian merchants, the people Joseph is sold to. It’s driving me nuts that I missed that one.
 
-With the text I got Rachel, his mother: _yımmi_, my mother, is אימא. The idea here is that Rachel is buried by the road to Beit Leḥem, and he asks the merchants to stop so he can visit her grave. In the Torah, Rachel died on the way, giving birth to his younger brother Binyamin, so Yosef was an orphan.
+With the text I got Rachel, his mother: _yımmi_, my mother, is אימא. Rachel is buried by the road to Beit Leḥem, and he asks the merchants to stop so he can visit her grave. Oh, interesting. I didn’t know that one. In the Torah, Rachel died on the way, giving birth to his younger brother Binyamin, so Yosef was an orphan.
 
 ## The song at Rachel’s tomb
 
@@ -116,7 +116,7 @@ Once I read the translation and listened again, more of it came. _Ta marawasi_, 
 
 When the song ends, Batya says _ʾeyze yofi_. That’s Hebrew, obviously, so she’s like, “Oh, what a nice song you sang.”
 
-As far as I know, Yosef at his mother’s grave isn’t in the Torah, but it is an old Jewish story. The medieval {{< tooltip term="Sefer HaYashar" key="sefer-hayashar" >}} tells it too, with Rachel’s voice telling him not to fear. It’s what you’d call a {{< tooltip term="midrash" key="midrash" >}}, or a folktale. That’s what I expected, so I wasn’t counting on everything matching the biblical narrative.
+Yosef at his mother’s grave isn’t in the Torah, but it turns out to be an old Jewish story. The medieval {{< tooltip term="Sefer HaYashar" key="sefer-hayashar" >}} tells it too, with Rachel’s voice telling him not to fear. It’s what you’d call a {{< tooltip term="midrash" key="midrash" >}}, or a folktale. I went in expecting that kind of thing, I just didn’t know this scene.
 
 {{< join-channels >}}
 
@@ -126,7 +126,7 @@ After the song I didn’t go through it with the text, so this part is by ear on
 
 In Samra’s version Potiphar is out hunting, he hears a baby crying, it’s Asnat, and he sticks a piece of Turkish delight in her mouth and takes her home. I caught “mouth,” _pəmma_, פומא. I heard “fifteen,” _xamsa-ʾsar_, and that was right: it’s the fifteen days Yaakov has been with Leah. And _xa brata_ I heard as חברה. Something about a girlfriend? No. It’s “one daughter.”
 
-What I really wish I’d caught is the pun. Leah already has six sons, and she prays that if the next one is a boy he should go to Rachel, and she’ll take a girl. She makes a _din u-ḥešbon_ with God, and the angel says, fine, call her Dina. _Din_. It’s the Gemara in Berakhot 60a: Leah judged herself, _danah din be-atzmah_, and the baby turned into a girl. Samra does it with the Israeli Hebrew phrase {{< tooltip term="din v’cheshbon" key="din-vcheshbon" >}}. Didn’t hear any of it.
+What I really wish I’d caught is the pun, because that midrash I do know. Leah already has six sons, and she prays that if the next one is a boy he should go to Rachel, and she’ll take a girl. She makes a _din u-ḥešbon_ with God, and the angel says, fine, call her Dina. _Din_. It’s the Gemara in Berakhot 60a: Leah judged herself, _danah din be-atzmah_, and the baby turned into a girl. Samra does it with the Israeli Hebrew phrase {{< tooltip term="din v’cheshbon" key="din-vcheshbon" >}}. Didn’t hear any of it.
 
 At the end she says _ʾaxoni-le məḥkya dida ṭali_, my brother’s the one who told it to me, and Batya says she’d never heard it.
 

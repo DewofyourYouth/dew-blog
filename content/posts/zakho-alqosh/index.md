@@ -35,7 +35,7 @@ storyShare: true
 
 Last time we were in [Urmia](/post/christian-urmi/), in Iran. Urmia is one of the cities that had two Aramaic dialects, a Christian one and a Jewish one. We did the Christian one. The Jewish one is coming. Today we go down to northern Iraq, to two towns about 60 kilometers apart: {{< tooltip term="Zakho" key="zakho" >}}, a Jewish dialect, and {{< tooltip term="Alqosh" key="alqosh" >}}, a Christian one. Both are {{< tooltip term="North-Eastern Neo-Aramaic" key="neo-aramaic" >}}, like Urmi.
 
-{{< youtube x1_02qM48B8 >}}
+{{< youtube gFfzUgVkwig >}}
 
 {{< try-artifact >}}
 

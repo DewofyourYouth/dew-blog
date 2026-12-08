@@ -120,7 +120,7 @@ I made a short of the song, with the lines as she sings them:
 
 {{< youtube id="a4jomQ0_Svo" title="Joseph Weeps at His Mother’s Grave, Sung in Jewish Aramaic" vertical="true" >}}
 
-Once I read the translation and listened again, more of it came. _Ta marawasi_, to my owners: _mara_ is מרא, master, as in מרא דאתרא. _Kullu naše_ is all the people, כולהו and נשא. A voice comes from his mother’s grave, the grave shakes, everyone trembles, and she sings back to him, three times: _ya broni yosef, la zadʾeten_, my son Yosef, don’t be afraid. _Takleten_, trust in your God. And _ḥakom məṣer pešeten_, you will become the ruler of Egypt. _Ḥakom_ is Arabic _ḥākim_, ruler. On the blind listen I heard _pešeten_ as בושה, shame, or as ביש, which is bad in Aramaic. It means “you will become.” Keep that word in mind.
+Once I read the translation and listened again, more of it came. _Ta marawasi_, to my owners: _mara_ is מרא, master, as in מרא דאתרא. _Kullu naše_ is all the people, כולהו and נשא. A voice comes from his mother’s grave, the grave shakes, everyone trembles, and she sings back to him, three times: _ya broni yosef, la zadʾeten_, my son Yosef, don’t be afraid. _Takleten_, trust in your God. _Dukset ʾazet b-najḥeten_, wherever you go you’ll succeed: _najḥ_ is just Arabic, _najāḥ_, نجاح, success. And _ḥakom məṣer pešeten_, you will become the ruler of Egypt. _Ḥakom_ is Arabic _ḥākim_, ruler. On the blind listen I heard _pešeten_ as בושה, shame, or as ביש, which is bad in Aramaic. It means “you will become.” Keep that word in mind.
 
 When the song ends, Batya says _ʾeyze yofi_. That’s Hebrew, obviously, so she’s like, “Oh, what a nice song you sang.”
 

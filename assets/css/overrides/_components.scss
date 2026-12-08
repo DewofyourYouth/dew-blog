@@ -230,6 +230,13 @@ img.home-logo:hover {
   width: 100%;
 }
 
+/* DoIt gives every <header> z-index 150. Headers inside page content
+   (feature heroes, artifact wall labels, gallery rooms) must not compete
+   with the fixed site header when they are grid or flex items. */
+.page header {
+  z-index: auto;
+}
+
 /* ── Join-Channels Widget ─────────────────────────────────── */
 .join-channels {
   display: flex;

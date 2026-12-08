@@ -266,6 +266,9 @@ html.dark {
 }
 
 .artifact-page .wall-label {
+  /* DoIt styles every <header> with z-index 150; as a grid item this one
+     would stack over the fixed site header while scrolling. */
+  z-index: auto;
   background: none;
 }
 

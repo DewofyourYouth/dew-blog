@@ -11,7 +11,7 @@ reference: "NENA audio 174"
 passage: "The whole recording (18:49)"
 weight: 70
 post: "/posts/zakho-alqosh"
-draft: true
+draft: false
 description: "A folktale told in the Jewish Neo-Aramaic of Zakho, Iraqi Kurdistan, recorded in Israel in 2014, line by line in Hebrew letters with the English covered until revealed."
 lines:
   - ref: "1"

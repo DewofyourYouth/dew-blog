@@ -10,7 +10,7 @@ reference: "NENA audio 100"
 passage: "The whole recording (2:14)"
 weight: 71
 post: "/posts/zakho-alqosh"
-draft: true
+draft: false
 description: "A short folktale told in the Chaldean Neo-Aramaic of Alqosh, on the Nineveh Plains of northern Iraq, line by line in Syriac and Hebrew letters with the English covered until revealed."
 lines:
   - ref: "1"

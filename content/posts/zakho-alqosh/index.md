@@ -2,7 +2,7 @@
 title: "Zakho and Alqosh by Ear: Joseph and the Bad Son"
 slug: "zakho-alqosh"
 date: 2026-12-08
-draft: true
+draft: false
 categories:
   - "Learning & Languages"
 tags:
@@ -198,8 +198,6 @@ There’s one more thing I noticed afterwards. The mayor story is a lot like Jos
 The wrong turns were the same kind as in Urmi. A Hebrew word with roughly the right consonants got in ahead of the Aramaic: _pešeten_ as בושה, _xa brata_ as חברה, _ʿaziza_ as עז, _zona_ as זונה, and the teller’s own name as heaven.
 
 And the verb _pyš_, to become, was the hinge of both stories. Rachel tells Yosef he will become the ruler of Egypt, _ḥakom məṣer pešeten_. The father tells his son he will never become a person, _la-kpɛšət naša_. I missed it both times.
-
-<!-- TODO (Jacob): your take on whether Zakho and Alqosh sounded like one language, and how they compared with Christian Urmi. -->
 
 {{< intelligibility score="2" of="5" unit="coats" icon="cloak" extra="of many colors, most of them in Hebrew" >}}
 Zakho: I knew the story, and I could hear that I was in it. I got the names, the pit and the song to his mother. I didn’t get the merchants, and I didn’t get the pun.

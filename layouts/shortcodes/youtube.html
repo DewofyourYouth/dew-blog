@@ -1,9 +1,10 @@
 {{- $id := cond .IsNamedParams (.Get "id") (.Get 0) -}}
 {{- $title := cond .IsNamedParams (.Get "title") (.Get 1) | default "YouTube video" -}}
-{{- $thumbnail := printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" $id -}}
+{{- $vertical := and .IsNamedParams (eq (.Get "vertical") "true") -}}
+{{- $thumbnail := printf "https://i.ytimg.com/vi/%s/%s.jpg" $id (cond $vertical "oardefault" "hqdefault") -}}
 {{- $embed := printf "https://www.youtube-nocookie.com/embed/%s?rel=0&modestbranding=1&playsinline=1&autoplay=1" $id -}}
 
-<figure class="youtube-shortcode" data-youtube-id="{{ $id }}">
+<figure class="youtube-shortcode{{ if $vertical }} youtube-shortcode--vertical{{ end }}" data-youtube-id="{{ $id }}">
   <style>
     .youtube-shortcode {
       width: min(100%, 720px);
@@ -90,6 +91,15 @@
       font-size: 0.9rem;
       color: var(--global-font-secondary-color);
       text-align: center;
+    }
+
+    .youtube-shortcode--vertical {
+      width: min(100%, 340px);
+    }
+
+    .youtube-shortcode--vertical .youtube-shortcode__trigger,
+    .youtube-shortcode--vertical .youtube-shortcode__player {
+      aspect-ratio: 9 / 16;
     }
 
     .youtube-shortcode iframe {

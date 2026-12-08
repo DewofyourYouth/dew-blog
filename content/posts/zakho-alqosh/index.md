@@ -114,6 +114,10 @@ He cries out _bəd kurdi_, in Kurdish. I didn’t know what the Kurds had to do 
 
 But then I thought about it some more, and actually it’s not crazy at all. Where did Rachel grow up? In Laban’s house, in Haran, in Aram Naharayim. Yosef was born there too, before Yaakov took the family back. Haran is Harran, by Urfa in southeastern Turkey, which today is the western edge of Kurdistan. And what did Laban speak? Aramaic. _Yegar sahaduta_, the heap of witness (Genesis 31:47), is the first Aramaic in the Torah, and it’s Laban’s. So Yosef crying out to his mother in her father’s language, what Samra would call _kurdi_, is entirely plausible. It’s actually pretty moving when you think about it.
 
+I made a short of the song, with the lines as she sings them:
+
+{{< youtube id="a4jomQ0_Svo" title="Joseph Weeps at His Mother’s Grave, Sung in Jewish Aramaic" vertical="true" >}}
+
 Once I read the translation and listened again, more of it came. _Ta marawasi_, to my owners: _mara_ is מרא, master, as in מרא דאתרא. _Kullu naše_ is all the people, כולהו and נשא. A voice comes from his mother’s grave, the grave shakes, everyone trembles, and she sings back to him, three times: _ya broni yosef, la zadʾeten_, my son Yosef, don’t be afraid. _Takleten_, trust in your God. And _ḥakom məṣer pešeten_, you will become the ruler of Egypt. _Ḥakom_ is Arabic _ḥākim_, ruler. On the blind listen I heard _pešeten_ as בושה, shame, or as ביש, which is bad in Aramaic. It means “you will become.” Keep that word in mind.
 
 When the song ends, Batya says _ʾeyze yofi_. That’s Hebrew, obviously, so she’s like, “Oh, what a nice song you sang.”

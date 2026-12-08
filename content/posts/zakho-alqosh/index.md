@@ -112,7 +112,9 @@ Here she starts singing. From the tune, I could tell on the first listen that it
 
 He cries out _bəd kurdi_, in Kurdish. I didn’t know what the Kurds had to do with this, and my first thought was, obviously, Kurdish is not the language Yosef would have cried out to his mother in. Aloni’s translation explains it: by “Kurdish” she means her Aramaic. That’s what the Jews of Zakho called it.
 
-But then I thought about it some more, and actually it’s not crazy at all. Where did Rachel grow up? In Laban’s house, in Haran, in Aram Naharayim. Yosef was born there too, before Yaakov took the family back. Haran is Harran, by Urfa in southeastern Turkey, which today is the western edge of Kurdistan. And what did Laban speak? Aramaic. _Yegar sahaduta_, the heap of witness (Genesis 31:47), is the first Aramaic in the Torah, and it’s Laban’s. So Yosef crying out to his mother in her father’s language, what Samra would call _kurdi_, is entirely plausible. It’s actually pretty moving when you think about it.
+{{< admonition type="reflection" title="His mother’s language" >}}
+Then I thought about it some more, and actually it’s not crazy at all. Where did Rachel grow up? In Laban’s house, in Haran, in Aram Naharayim. Yosef was born there too, before Yaakov took the family back. Haran is Harran, by Urfa in southeastern Turkey, which today is the western edge of Kurdistan. And what did Laban speak? Aramaic. _Yegar sahaduta_, the heap of witness (Genesis 31:47), is the first Aramaic in the Torah, and it’s Laban’s. So Yosef crying out to his mother in her father’s language, what Samra would call _kurdi_, is entirely plausible. It’s actually pretty moving when you think about it.
+{{< /admonition >}}
 
 I made a short of the song, with the lines as she sings them:
 

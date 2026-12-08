@@ -33,7 +33,7 @@ This is a Hugo static site using the **DoIt** theme (git submodule at `themes/Do
 **Customization layers** (in order of specificity):
 
 1. `layouts/` — overrides theme templates. Includes `baseof.html`, `index.html`, `page.html`, `summary.html`, `taxonomy.html`, `term.html`, plus `_default/`, `_partials/`, `blog/`, and `posts/` subdirectories.
-2. `layouts/shortcodes/` — 17 custom shortcodes: `admonition`, `arabic-styles`, `arabic-title`, `audio`, `cloze-list`, `category-list`, `followit`, `img-gallery`, `join-channels`, `kofi-support`, `post-spotlight`, `reflection`, `tag-cloud`, `translate`, `youtube`, and others.
+2. `layouts/shortcodes/` — 16 custom shortcodes: `admonition`, `arabic-styles`, `arabic-title`, `audio`, `cloze-list`, `category-list`, `followit`, `img-gallery`, `join-channels`, `post-spotlight`, `reflection`, `tag-cloud`, `translate`, `youtube`, and others.
 3. `assets/css/` and `assets/js/site.js` — custom styles and JavaScript layered on top of the theme's Tailwind CSS v4.
 4. `assets/icons/` and `assets/img/` — custom icons and logos.
 

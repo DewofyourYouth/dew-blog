@@ -122,13 +122,13 @@ As far as I know, Yosef at his mother’s grave isn’t in the Torah, but it is 
 
 ## The rest of Zakho
 
-After the song I only heard the story by ear, and mostly I got proper names. That’s what I was getting. Potiphar buys Yosef. Then I heard Dina and Asnat, and I knew where this was going. According to Jewish tradition, Asnat, Yosef’s wife, was the daughter of Dina, his half-sister, so Yosef married his niece. Dina is the daughter of Leah. Yosef is the son of Rachel.
+After the song I didn’t go through it with the text, so this part is by ear only, and what I got was mostly proper names. That’s what I was getting. Potiphar buys him. Then I heard Dina, and Asnat, and okay, I know where this is going. In Jewish tradition Asnat, who Yosef marries, is Dina’s daughter. Dina is his half-sister, Leah’s daughter, and Yosef is Rachel’s son, so he marries his niece.
 
-In Samra’s telling, Potiphar finds the baby Asnat crying, puts a piece of Turkish delight in her mouth, and takes her home. I heard _pəmma_ as mouth, פומא. Then the story goes back to Leah and Rachel. I heard “fifteen,” _xamsa-ʾsar_, and that was right: Leah says Yaakov has been with her for fifteen days. I heard _xa brata_ as חברה, a girlfriend. It’s “one daughter.”
+In Samra’s version Potiphar is out hunting, he hears a baby crying, it’s Asnat, and he sticks a piece of Turkish delight in her mouth and takes her home. I caught “mouth,” _pəmma_, פומא. I heard “fifteen,” _xamsa-ʾsar_, and that was right: it’s the fifteen days Yaakov has been with Leah. And _xa brata_ I heard as חברה. Something about a girlfriend? No. It’s “one daughter.”
 
-The part I would have most liked to catch is a pun. Leah has six sons, and she prays that if she has another son, it should go to her sister Rachel: “give me the daughter.” She makes a _din u-ḥešbon_ with God, a reckoning, and the angel tells her to name the girl Dina, from _din_. That’s the Gemara in Berakhot 60a, where Leah judges herself, _danah din be-atzmah_, and the baby becomes a girl. Samra tells it with the Israeli Hebrew phrase {{< tooltip term="din v’cheshbon" key="din-vcheshbon" >}}. I didn’t hear any of it.
+What I really wish I’d caught is the pun. Leah already has six sons, and she prays that if the next one is a boy he should go to Rachel, and she’ll take a girl. She makes a _din u-ḥešbon_ with God, and the angel says, fine, call her Dina. _Din_. It’s the Gemara in Berakhot 60a: Leah judged herself, _danah din be-atzmah_, and the baby turned into a girl. Samra does it with the Israeli Hebrew phrase {{< tooltip term="din v’cheshbon" key="din-vcheshbon" >}}. Didn’t hear any of it.
 
-She ends with _ʾaxoni-le məḥkya dida ṭali_, “my brother is the one who told it to me,” and Batya says she never heard it before.
+At the end she says _ʾaxoni-le məḥkya dida ṭali_, my brother’s the one who told it to me, and Batya says she’d never heard it.
 
 ## Alqosh: The Bad Son
 

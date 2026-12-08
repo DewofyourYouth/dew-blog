@@ -1,5 +1,6 @@
 ---
 title: "A Story from Zakho"
+inProse: "the Zakho story"
 language: "Jewish Neo-Aramaic of Zakho (North-Eastern Neo-Aramaic)"
 script: "square"
 scriptName: "Hebrew letters, rendered by machine from the Latin transcription"

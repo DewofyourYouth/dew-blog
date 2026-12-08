@@ -37,7 +37,7 @@ Last time we were in [Urmia](/post/christian-urmi/), in Iran. Urmia is one of th
 
 {{< youtube gFfzUgVkwig >}}
 
-{{< try-artifact >}}
+{{< try-artifact "zakho-story" >}}
 
 ## Zakho and Alqosh
 
@@ -131,6 +131,8 @@ What I really wish I’d caught is the pun. Leah already has six sons, and she p
 At the end she says _ʾaxoni-le məḥkya dida ṭali_, my brother’s the one who told it to me, and Batya says she’d never heard it.
 
 ## Alqosh: The Bad Son
+
+{{< try-artifact "alqosh-story" >}}
 
 The second story is much shorter, two minutes and fourteen seconds. The teller names himself in the first line. Here is how it ends:
 

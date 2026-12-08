@@ -1,5 +1,6 @@
 ---
 title: "A Story from Alqosh"
+inProse: "the Alqosh story"
 language: "Christian Neo-Aramaic of Alqosh (Chaldean, North-Eastern Neo-Aramaic)"
 script: "syriac"
 scriptName: "Syriac letters, rendered by machine from the Latin transcription"

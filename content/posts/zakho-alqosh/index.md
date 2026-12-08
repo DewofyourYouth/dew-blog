@@ -92,7 +92,7 @@ Then the coat. Aloni marks _kotonet_ as Hebrew too, so I can’t take credit for
 
 By ear I got _məṣer_, Egypt, which is מצרים and Arabic _Miṣr_. I got _baḥur_, a young man, but that’s Hebrew again. _L-mzabone_ I heard as sold: it’s זבן, the Gemara’s word for buying and selling. And I got _bet-leḥem_, and since I know the story I could follow that they went to Beit Leḥem.
 
-The one that kills me is _təjar_, the merchants. If it were _tagar_ I would have noticed it immediately, because תגר is a merchant in Hebrew. It’s just the change from the _g_ to the _j_, which is how Arabic says it, _tājir_. _Təjar məṣer_, the Egyptian merchants, the people Joseph is sold to. It’s driving me nuts that I missed that one.
+The one that kills me is _təjar_, the merchants. If it were _tagar_ I would have noticed it immediately, because תגרא is a merchant in the Talmud. (In Hebrew the normal word is סוחר.) It’s just the change from the _g_ to the _j_, which is how Arabic says it, _tājir_. _Təjar məṣer_, the Egyptian merchants, the people Joseph is sold to. It’s driving me nuts that I missed that one.
 
 With the text I got Rachel, his mother: _yımmi_, my mother, is אימא. The idea here is that Rachel is buried by the road to Beit Leḥem, and he asks the merchants to stop so he can visit her grave. In the Torah, Rachel died on the way, giving birth to his younger brother Binyamin, so Yosef was an orphan.
 

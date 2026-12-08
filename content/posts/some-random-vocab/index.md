@@ -1,5 +1,7 @@
 ---
 title: Images for Random Vocabulary Words
+aliases:
+  - "/post/some-random-vocab/"
 date: 2025-04-29T16:12:10+02:00
 tags:
   - tunisian

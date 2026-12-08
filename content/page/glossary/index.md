@@ -76,6 +76,11 @@ Essays here lean on classical rabbinic literature, comparative Semitic linguisti
 | **Peshat**                                        | Hebrew              | The plain, contextual meaning of a text.                                                                                                           |
 | **Drash / Derash**                                | Hebrew              | Interpretation beyond the plain meaning: homiletic, legal or allegorical.                                                                          |
 | **Midrash**                                       | Hebrew              | Rabbinic literature that interprets biblical texts through exposition, narrative and parable.                                                      |
+| **Trei Asar** | Hebrew | “The Twelve”: the twelve short prophetic books from Hosea to Malachi, counted as one book in the Hebrew Bible. |
+| **Ketonet passim** | Hebrew | Joseph’s coat (Genesis 37:3): traditionally “a coat of many colors,” or a striped or fine woolen tunic. |
+| **Sefer HaYashar** | Hebrew | A Hebrew retelling of biblical history from Adam to the Judges, full of midrashic legend, first printed in 1625. |
+| **Din v’cheshbon** | Hebrew | Literally “judgment and account”: in Israeli Hebrew a report or reckoning, and in Jewish thought the account each person gives before God. |
+| **Mensch** | Yiddish | A decent, upright person: someone who behaves as a human being should. |
 | **Zohar**                                         | Aramaic             | The central work of Kabbalah, a mystical commentary on the Torah that surfaced in 13th-century Spain; its antiquity is disputed.                   |
 | **Shema**                                         | Hebrew              | The declaration "Hear, O Israel" (Deuteronomy 6:4–9), recited every morning and evening.                                                           |
 | **Sefer**                                         | Hebrew              | A book, especially a work of Torah literature.                                                                                                     |
@@ -313,5 +318,7 @@ Essays here lean on classical rabbinic literature, comparative Semitic linguisti
 | **House of the High Priest** | Ugarit                       | A large house on Ugarit's acropolis, between the temples of Baal and Dagan, where many literary tablets and inscribed bronze tools were found. |
 | **Tyre**                     | Lebanon                      | A Phoenician port city on the coast of southern Lebanon, one of the great trading cities of antiquity.                                         |
 | **Chaldeans**                | Iraq                         | Chaldean Catholics: an Eastern Christian community from northern Iraq, many of whom speak Neo-Aramaic.                                         |
+| **Zakho** | Iraq | A town in Iraqi Kurdistan on the Turkish border, whose Jews spoke a North-Eastern Neo-Aramaic dialect until they emigrated to Israel in the early 1950s. |
+| **Alqosh** | Iraq | A Chaldean Christian town on the Nineveh Plains north of Mosul, below the monastery of Rabban Hormizd; by tradition the home of the prophet Nahum “the Elkoshite.” |
 | **Latakia**                  | Syria                        | Syria's main port. The ruins of Ugarit, at Ras Shamra, lie about ten kilometers to the north.                                                  |
 | **Tzfat (Safed)**            | Galilee                      | A hill town in northern Israel, center of 16th-century Kabbalah and home to a large Breslov community.                                         |

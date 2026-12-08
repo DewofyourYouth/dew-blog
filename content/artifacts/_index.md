@@ -17,4 +17,7 @@ rooms:
   - key: aramaic
     name: "Aramaic"
     note: "Three thousand years of one language, from royal stelae to scripture"
+  - key: neo-aramaic
+    name: "Neo-Aramaic"
+    note: "Aramaic as it is spoken today, from recordings made with the last generations of native speakers"
 ---

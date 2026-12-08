@@ -110,7 +110,9 @@ With the text I got Rachel, his mother: _yımmi_, my mother, is אימא. Rachel
 
 Here she starts singing. From the tune, I could tell on the first listen that it was a lament, and that he was singing to his dead mother. Beyond that I wasn’t sure what he was singing.
 
-He cries out _bəd kurdi_, in Kurdish. I didn’t know what the Kurds had to do with this, and of course Kurdish is not likely the language Yosef would have expressed his anguish in. Aloni’s translation explains it: by “Kurdish” she means her Aramaic. That’s what the Jews of Zakho called it.
+He cries out _bəd kurdi_, in Kurdish. I didn’t know what the Kurds had to do with this, and my first thought was, obviously, Kurdish is not the language Yosef would have cried out to his mother in. Aloni’s translation explains it: by “Kurdish” she means her Aramaic. That’s what the Jews of Zakho called it.
+
+But then I thought about it some more, and actually it’s not crazy at all. Where did Rachel grow up? In Laban’s house, in Haran, in Aram Naharayim. Yosef was born there too, before Yaakov took the family back. Haran is Harran, by Urfa in southeastern Turkey, which today is the western edge of Kurdistan. And what did Laban speak? Aramaic. _Yegar sahaduta_, the heap of witness (Genesis 31:47), is the first Aramaic in the Torah, and it’s Laban’s. So Yosef crying out to his mother in her father’s language, what Samra would call _kurdi_, is entirely plausible. It’s actually pretty moving when you think about it.
 
 Once I read the translation and listened again, more of it came. _Ta marawasi_, to my owners: _mara_ is מרא, master, as in מרא דאתרא. _Kullu naše_ is all the people, כולהו and נשא. A voice comes from his mother’s grave, the grave shakes, everyone trembles, and she sings back to him, three times: _ya broni yosef, la zadʾeten_, my son Yosef, don’t be afraid. _Takleten_, trust in your God. And _ḥakom məṣer pešeten_, you will become the ruler of Egypt. _Ḥakom_ is Arabic _ḥākim_, ruler. On the blind listen I heard _pešeten_ as בושה, shame, or as ביש, which is bad in Aramaic. It means “you will become.” Keep that word in mind.
 

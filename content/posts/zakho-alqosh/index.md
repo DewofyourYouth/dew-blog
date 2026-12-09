@@ -45,7 +45,7 @@ Zakho is in Iraqi Kurdistan, and it sits basically on the Turkish border. If you
 
 Alqosh is a {{< tooltip term="Chaldean" key="chaldeans" >}} Christian town north of Mosul, under a monastery carved into a cliff, the monastery of Rabban Hormizd. By tradition it is the hometown of the prophet Nahum, who is called “the Elkoshite.” Nahum is one of the minor prophets. In Hebrew that book is called {{< tooltip term="Trei Asar" key="trei-asar" >}}, “twelve”: twelve books of prophecy that are kind of small. The big ones in Trei Asar are things like Zechariah, and Jonah, which with the story of the whale is the popular one.
 
-Both recordings come from the Cambridge {{< tooltip term="NENA" key="nena" >}} project, which Professor Geoffrey Khan directs. It is an amazing project, done to save North-Eastern Neo-Aramaic, or at least to archive it. Professor Khan gave me permission to use brief extracts here, and the links to the full recordings are at the bottom of this post.
+Both recordings come from the Cambridge {{< tooltip term="NENA" key="nena" >}} project, which Professor Geoffrey Khan directs. It's an amazing project: recordings, transcriptions and translations from dozens of North-Eastern Neo-Aramaic dialects, many with only a few speakers left. Professor Khan gave me permission to use brief extracts here, and the links to the full recordings are at the bottom of this post.
 
 ## How I did it
 

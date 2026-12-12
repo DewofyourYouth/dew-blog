@@ -66,6 +66,8 @@ I took הלו to be something like הלא, the archaic Hebrew way of saying “b
 
 A troubling dream followed by an illness. I could follow that, even if I wouldn’t have been the best person to consult about either one.
 
+{{< youtube id="LXqN1QbOefI" title="A Fever Dream on a Pottery Shard: Imperial Aramaic" vertical="true" >}}
+
 ## Qumran Aramaic
 
 Next was the {{< tooltip term="Genesis Apocryphon" key="genesis-apocryphon" >}} from {{< tooltip term="Qumran" key="qumran" >}}, 1Q20, column 21. Abraham is telling his own story.
@@ -104,6 +106,8 @@ Then עיר מן suggested Arabic غير, _ghayr_: “other than.” That gave m
 The reveal supplied the rest. {{< tooltip term="Dushara" key="dushara" >}} was the god being asked to curse unauthorized burials, and כפרא here meant a tomb. ולען was a curse; the Jewish Aramaic form that came more readily to my mind was לייט. I can’t say whether ולען made obvious sense or whether I was retrofitting it once I knew the answer.
 
 So I got the general restriction before getting several of the words that made it a restriction. The Arabic association was the useful part. I wouldn’t have gotten that bit from Hebrew and Gemara alone.
+
+{{< youtube id="2iFYqFLW_DQ" title="Reading Dushara’s Curse in Nabataean Aramaic" vertical="true" >}}
 
 ## Palmyrene Aramaic
 

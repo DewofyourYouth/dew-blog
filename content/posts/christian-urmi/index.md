@@ -105,6 +105,10 @@ The next lines explain why the tree matters. Whoever eats the apple, if he is ol
 
 With the text I read _xayyutə_ as חיות, wild animals, instead of life. That left me with a story in which wild animals were eating the fallen fruit. An animal does eat the apple, a few lines later, so the story wasn’t far off, but this sentence says something else.
 
+I made a short about that moment:
+
+{{< youtube id="DtwnqqVU1kk" title="Reading Along Made Me More Confident, Not More Correct" vertical="true" >}}
+
 Then the king grows old: _səvlə_. I heard it first as suffering, from סבל, and then as being upset. It comes from סבא, an old man. That was the piece I needed. The king is old and the apple makes the old young, which is why he wants it guarded. I didn’t put that together on either attempt.
 
 {{< join-channels >}}

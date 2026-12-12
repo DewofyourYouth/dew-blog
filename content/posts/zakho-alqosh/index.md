@@ -197,6 +197,10 @@ They bring the father in front of his son, beaten and exhausted, and the father 
 
 That was a nice little tale about the fact that success doesn’t make you a person. And I didn’t get much of it. I heard _naša_, but not the verb in front of it, and the story turns on that verb.
 
+I made a short of the punchline:
+
+{{< youtube id="pfu14jF4fX0" title="His Father Said He’d Never Be Somebody. Then He Became Mayor." vertical="true" >}}
+
 There’s one more thing I noticed afterwards. The mayor story is a lot like Joseph’s. A son far from home becomes powerful, his family comes to him as strangers, and he is harsh with them. When Joseph’s brothers come down to Egypt, the Torah says _vayitnaker aleihem vaydaber itam kashot_ (Genesis 42:7): he made himself a stranger to them and spoke harshly to them. Here the father is the _nəxraya_, the stranger, and the son orders him brought _p-qəšyuθa_, with harshness: נכר and קשות, the same two words.
 
 ## How much carried over

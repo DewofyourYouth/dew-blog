@@ -223,6 +223,10 @@ I don’t know what he did with the mummy. In my version, the mummy is probably 
 The coffin was originally made for an Egyptian general named Penptah. One scholarly explanation is that it came to Sidon as loot from the Persian conquest of Egypt in 525 BCE. So the grave-robbing angle has some basis, but I don’t actually know that Tabnit personally stole it, or what happened to the Egyptian who was supposed to be buried in it. The mummy in a ditch is my contribution to the story.
 {{< /admonition >}}
 
+I made a short of the curse, with the twist at the end:
+
+{{< youtube id="XFwdXf4KL0Q" title="“Do Not Open Me”: A Phoenician Coffin Curse You Can Read with Hebrew" vertical="true" >}}
+
 Anyway, for a first attempt at Phoenician, I think that went pretty well. There were words I didn’t know and things I misunderstood, but I could follow what he was saying. He’s Tabnit, he’s lying in this coffin, there’s nothing valuable in here, and please leave him alone.
 
 {{< intelligibility score="4" of="5" unit="secondhand sarcophagi" icon="sarcophagus" >}}

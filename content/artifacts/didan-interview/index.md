@@ -12,7 +12,7 @@ reference: "Rahel speaking Jewish Neo-Aramaic (Lishan Didan), CC BY-SA 4.0"
 passage: "The subtitled part of the interview (0:00–10:57)"
 weight: 72
 post: "/posts/didan-mandaic"
-draft: true
+draft: false
 description: "A conversation in Lishana Didan, the Jewish Neo-Aramaic of Urmia in Iran, recorded in New York in 2023, line by line in Hebrew letters with the English covered until revealed."
 lines:
   - ref: "1"

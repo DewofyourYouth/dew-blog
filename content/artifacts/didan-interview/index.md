@@ -637,3 +637,11 @@ after: "Samuel Miller asks his grandmother Rahel Gadi for permission to record h
 
 In Urmia three sisters-in-law shared one big house with their parents-in-law, two rooms each; life was good, though, she laughs, they didn't always get along. She was the eldest of her parents' children, with brothers and a sister who later went to Israel. Asked about her grandparents, she explains she married Shimon at twelve and never knew them: her whole family had gone to Israel and she stayed in Urmia alone with her children. She remembers that at the brit milah of her son Ariel the radio announced that Israel had become independent. She closes: \"Equally I have been a father, equally I have been a mother.\""
 ---
+
+Rahel Gadi was born in Urmia and left Iran in 1988. Her grandson Samuel Miller recorded this interview with her in Queens, New York. You can play it and read along: the lines below follow the subtitled part of the video, the first eleven minutes.
+
+<video controls preload="metadata" playsinline style="display:block;width:100%;max-width:360px;margin:1rem auto;border-radius:4px" src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Rahel_speaking_Jewish_Neo-Aramaic_%28Lishan_Didan%29.webm"></video>
+
+_Video: “Rahel speaking Jewish Neo-Aramaic (Lishan Didan),” Rahel Gadi, interviewed by Samuel Miller, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rahel_speaking_Jewish_Neo-Aramaic_(Lishan_Didan).webm), CC BY-SA 4.0._
+
+The Hebrew letters here were not written by a speaker. They were rendered letter by letter from the Latin transcription in the video's subtitles, which is also the source of the English.

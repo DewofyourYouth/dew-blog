@@ -85,7 +85,7 @@ _Recording: Rahel Gadi, interviewed by Samuel Miller, “Rahel speaking Jewish N
 
 On the first listen I said, she seems to say _shiva_, but she's only holding up six fingers, so I don't know what that's supposed to be.
 
-She was saying {{< tooltip term="shiva" key="shiva" >}}. She was talking about the mourning, for her husband. Menashe was in the army, six days short of finishing, and his father died, so he came home and sat for him: _ytəwle ba-dadew_, he sat for his father, _taazya dwəqle_, he kept the mourning. Six days, six fingers. After that he went, got his discharge, and opened up his father's store.
+She was saying {{< tooltip term="shiva" key="shiva" >}}. _Shiva_ is Hebrew for seven, שבעה, and it's also the name of the traditional mourning period of seven days. She was talking about the mourning, for her husband. Menashe was in the army, six days short of finishing, and his father died, so he came home and sat for him: _ytəwle ba-dadew_, he sat for his father, _taazya dwəqle_, he kept the mourning. Six days, six fingers. After that he went, got his discharge, and opened up his father's store.
 
 This one really annoys me. I was aware her husband had died, and I should have put it together. I think if it had come around where they talked about the husband's death, I would have gotten it. It was more about where it was in the conversation.
 

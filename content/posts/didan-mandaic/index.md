@@ -167,7 +167,7 @@ So it being the Talmud's branch did help. It was much closer once I looked at it
 
 Could I carry on a conversation in either of these? No, I don't think so.
 
-{{< intelligibility score="6" of="7" unit="fingers" icon="finger" extra="one day of shiva lost somewhere in Urmia" >}}
+{{< intelligibility score="6" of="7" unit="fingers" counting="hands" extra="one day of shiva lost somewhere in Urmia" >}}
 Lishana Didan: I got that she was forty, that her husband died, that she had two sons, that one went to Israel and that they all ended up in America by way of Vienna. I didn't get the mullahs, and I heard the shiva but didn't put it together with her husband's death.
 {{< /intelligibility >}}
 

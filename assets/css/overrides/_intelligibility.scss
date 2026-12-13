@@ -90,3 +90,24 @@ html.dark .single .content .intel-rating-slot {
     margin: 0;
   }
 }
+
+/* counting="hands": two hands counting on their fingers */
+.single .content .intel-rating-hands {
+  display: flex;
+  gap: 0.2rem;
+  margin-bottom: 0.75rem;
+
+  svg {
+    display: block;
+    width: 4.6rem;
+    height: 5.5rem;
+  }
+
+  .intel-hand-palm { fill: var(--doyy-accent); }
+  .intel-hand-on { fill: var(--doyy-accent); }
+  .intel-hand-off { fill: var(--doyy-rule); }
+}
+
+html.dark .single .content .intel-rating-hands .intel-hand-off {
+  fill: rgba(232, 226, 214, 0.18);
+}

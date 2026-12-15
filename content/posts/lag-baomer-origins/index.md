@@ -55,6 +55,10 @@ But in the very next paragraph she claims:
 
 So which was it? Did Rabbi Isaac Luria (died in 1572) and his students believe that Rabbi Shimon bar Yochai died on Lag BaOmer or was it all based on a [typo made in 1802](http://seforim.blogspot.co.il/2011/05/printing-mistake-and-mysterious-origins.html)?
 
+{{< admonition type="note" title="Added in December 2026" open="true" >}}
+Neither, quite. The first edition of Peri Etz Chaim (Korets, 1782) does read שמח, "rejoiced," and the Dubrowno printer of 1802 did turn it into שמת, "died." But the typo can't be the origin. The {{< tooltip term="Chida" def="Rabbi Chaim Yosef David Azulai (1724–1806), Jerusalem-born halakhist, kabbalist and bibliographer." >}} had already written in *Birkei Yosef* (1774) that Rabbi Shimon bar Yochai died on Lag BaOmer, decades before the misprint. He later took it back in *Ma'arat Ayin* (1805), saying Peri Etz Chaim is full of errors and this is one of them. So the printing error spread the yahrzeit; it didn't invent it.
+{{< /admonition >}}
+
 Also, as we will soon see, her claim that Lag BaOmer was first mentioned by Rabbi Isaac Luria and his students is patently false.
 
 Later she claims to be an expert in which versions of the Talmud are *more reliable*, in the process ignoring many manuscripts of the Talmud as well as manuscripts of Gaonim, Rishonim and Achronim subsequently quoting the Talmud. We’ll explore the actual sources later.

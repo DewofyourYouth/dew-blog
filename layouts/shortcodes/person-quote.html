@@ -1,0 +1,38 @@
+{{- /* A quotation with a short card about the person who said it: portrait,
+     name, dates and a line or two of background.
+     {{< person-quote name="Jean-Paul Sartre" dates="1905–1980" img="sartre.jpg"
+         bio="French philosopher…" cite="*Anti-Semite and Jew* (1946), p. 13"
+         credit="Photo: Clarín archive, public domain, via Wikimedia Commons" >}}
+     The quote, in markdown.
+     {{< /person-quote >}}
+     `img` is a page resource in the post bundle (cropped to a circle; any
+     aspect works, the face should be centred). Everything but `name` is
+     optional. Styles in overrides/_person-quote.scss. */ -}}
+{{- $name := .Get "name" -}}
+{{- if not $name -}}{{- errorf "person-quote: `name` is required (%s)" .Position -}}{{- end -}}
+<figure class="person-quote">
+  <figcaption class="person-quote-who">
+    {{- with .Get "img" -}}
+      {{- with $.Page.Resources.Get . -}}
+        {{- $img := .Fill "192x192 Center q85" -}}
+    <img class="person-quote-portrait" src="{{ $img.RelPermalink }}" width="96" height="96" alt="{{ $name }}" loading="lazy">
+      {{- else -}}
+        {{- errorf "person-quote: no image %q in the page bundle (%s)" . $.Position -}}
+      {{- end -}}
+    {{- end }}
+    <span class="person-quote-id">
+      <span class="person-quote-name">{{ $name }}</span>
+      {{- with .Get "dates" }}<span class="person-quote-dates">{{ . }}</span>{{ end }}
+      {{- with .Get "bio" }}<span class="person-quote-bio">{{ . | markdownify }}</span>{{ end }}
+    </span>
+  </figcaption>
+  <blockquote class="person-quote-text">
+    {{ .Inner | strings.TrimSpace | markdownify }}
+    {{- with .Get "cite" }}
+    <cite class="person-quote-cite">{{ . | markdownify }}</cite>
+    {{- end }}
+  </blockquote>
+  {{- with .Get "credit" }}
+  <small class="person-quote-credit">{{ . | markdownify }}</small>
+  {{- end }}
+</figure>

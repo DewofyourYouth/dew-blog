@@ -1,0 +1,19 @@
+{{- /* A recurring line set off as a card, to give a long post a rhythm.
+     {{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
+     `icon` names an SVG in assets/icons/refrain/ (optional). Use sparingly:
+     it only works as a refrain if the line keeps coming back.
+     Styles in overrides/_refrain.scss. */ -}}
+{{- $iconName := .Get "icon" -}}
+<figure class="refrain">
+  {{- with $iconName -}}
+    {{- with resources.Get (printf "icons/refrain/%s.svg" .) -}}
+  <span class="refrain-icon" aria-hidden="true">{{ .Content | replaceRE `<!--.*?-->` "" | replaceRE `<svg ` `<svg focusable="false" ` | safeHTML }}</span>
+    {{- else -}}
+      {{- errorf "refrain: no icon %q in assets/icons/refrain/ (%s)" $iconName $.Position -}}
+    {{- end -}}
+  {{- end }}
+  <blockquote class="refrain-quote"><p>“{{ .Inner | strings.TrimSpace | markdownify }}”</p></blockquote>
+  {{- with .Get "cite" }}
+  <figcaption class="refrain-cite">{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>

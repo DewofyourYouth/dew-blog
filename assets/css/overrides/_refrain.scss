@@ -1,0 +1,78 @@
+/* Refrain card (layouts/shortcodes/refrain.html): a recurring line set off
+   between two short accent rules, centred, in the display face. Quiet on
+   purpose: it marks a beat in the argument rather than shouting. Scoped
+   under .single .content to beat the theme's blockquote styles. */
+.single .content .refrain {
+  margin: 2.4rem auto;
+  max-width: 34rem;
+  padding: 0;
+  text-align: center;
+  color: var(--doyy-ink);
+
+  &::before,
+  &::after {
+    content: "";
+    display: block;
+    width: 3.5rem;
+    height: 1px;
+    margin: 0 auto;
+    background-color: var(--doyy-accent);
+    opacity: 0.6;
+  }
+}
+
+.single .content .refrain-icon {
+  display: block;
+  width: 3.4rem;
+  margin: 1.2rem auto 0.5rem;
+  color: var(--doyy-accent);
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.single .content .refrain .refrain-quote {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  quotes: none;
+
+  &::before,
+  &::after {
+    content: none;
+  }
+
+  p {
+    margin: 0;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.45rem;
+    line-height: 1.35;
+    color: var(--doyy-ink);
+  }
+}
+
+.single .content .refrain-cite {
+  margin: 0.55rem 0 1.1rem;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--doyy-muted);
+
+  em {
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .single .content .refrain .refrain-quote p {
+    font-size: 1.25rem;
+  }
+}

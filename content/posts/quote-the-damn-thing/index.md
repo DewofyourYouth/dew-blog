@@ -56,7 +56,7 @@ Now watch what happens when the host actually takes one of them seriously. Here'
 
 The _official_ Megillah reading. Not “in my synagogue,” not “in some liberal communities.” The official one.
 
-{{< admonition type="note" title="“Official” according to whom?" >}}
+{{< admonition type="note" title="“Official” according to whom?" open="false" >}}
 Listen, we can allow for the possibility that he thinks Reconstructionism is the official understanding of the tradition. But Reconstructionism, by definition, isn't the tradition. It's a reconstruction of it; that's the whole point of the name. And whatever you believe about your own views, they aren't normative Judaism. Normative Judaism does not hold, as Sledge does (we'll get to that), that if the God of the Bible existed, He would need to be overthrown. If he wants to argue that his movement's practice is the official one, that's an argument he needs to make. He can't slip it in with an adjective.
 
 And that's how it landed. Look at Derek's reaction: it's good they're trying to avoid that, it shows a cultural and moral impact is taking place. He isn't hearing that one liberal movement edits its Purim reading. He's hearing that this is what Jews do, and taking it as evidence of moral progress in Judaism. If Derek knows anything about Sledge, I can't imagine he'd be surprised that Sledge's own congregation skips the violent parts of Esther. The surprise only makes sense if he thinks he's learned something about the Jews in general.
@@ -68,7 +68,11 @@ So there's your evidence of moral progress. Derek just found out that we stopped
 
 To be fair, Sledge does give us a perfectly good standard for judging all this, and he gets it from Sartre. Antisemites, he says, “don't really want to do any real work… any real studying. They don't really want to learn real Hebrew… They just want to quote a bunch of stuff out of context to justify these otherwise silly beliefs.”[^t1172]
 
-I didn't trust him on the Talmud, so I figured I'd better check what Sartre actually said too. I'm not a big {{< tooltip term="chassid" key="chassid-devotee" def="A devoted follower, as of a Hasidic rebbe." >}} of Sartre, but I think Sledge actually undersells him here. Sartre's antisemite “seeks only what he has already found.”[^sartre] In other words he knows what's in the book before he's opened it, because the hatred came first and the reading came later. Nobody ever came to hate the Jews from a careful study of Tractate Avodah Zarah.
+I didn't trust him on the Talmud, so I figured I'd better check what Sartre actually said too. I'm not a big {{< tooltip term="chassid" key="chassid-devotee" def="A devoted follower, as of a Hasidic rebbe." >}} of Sartre, but I think Sledge actually undersells him here. Sartre's antisemite “**seeks only what he has already found**.”[^sartre] In other words he knows what's in the book before he's opened it, because the hatred came first and the reading came later. Nobody ever came to hate the Jews from a careful study of Tractate Avodah Zarah.
+
+{{< person-quote name="Jean-Paul Sartre" dates="1905–1980" img="sartre.jpg" bio="French philosopher, novelist and playwright, the leading voice of existentialism. He wrote *Anti-Semite and Jew* in the autumn of 1944, just after the liberation of Paris." cite="*Anti-Semite and Jew* (1946), trans. George J. Becker, p. 13" credit="Photo c. 1950, Clarín archive, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean-Paul_Sartre_FP.JPG)." >}}
+…wherein one seeks only what he has already found, wherein one becomes only what he already was.
+{{< /person-quote >}}
 
 So as for getting the quotations right, I don't expect much from the antisemite. I do expect it from a guy who goes on a livestream as an expert on Judaism, because that's the job he took, and so that's the standard.
 
@@ -207,17 +211,23 @@ The irony is that you think you've freed Jewish philosophy from the technicaliti
 
 You don't have to believe the Torah is divine, or that it binds you, or even that Hillel got it right, to get something out of this. You just have to read it. The problem isn't that you've reconstructed Judaism. It's that you've reconstructed it so that it can't tell you anything you don't already know.
 
-“One seeks only what he has already found.”
+{{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
 ## Rashbi: let the text speak
 
 So what happens when you skip the text and go straight to the verdict? {{< tooltip term="Rashbi" key="rashbi" def="Rabbi Shimon bar Yochai, 2nd-century sage, a student of Rabbi Akiva, whom tradition credits with the Zohar." >}}. Rabbi Shimon bar Yochai, second century, a student of Rabbi Akiva, and the man tradition credits with the {{< tooltip term="Zohar" key="zohar" >}}, comes up again about an hour and ten minutes in. Derek reads out a super chat, a paid question from a viewer, passing along a challenge from a YouTuber who makes videos attacking Judaism: come on my show and show me what's out of context.[^t4311]
 
-{{< admonition type="info" title="Did Rabbi Shimon write the Zohar?" >}}
-Tradition ascribes the Zohar to Rabbi Shimon bar Yochai, but I find that very unlikely, at least as a description of the whole book. He certainly didn't write large sections of it, because it quotes people who lived after he died. The Zohar surfaced in thirteenth-century Castile, in the circle around Rabbi Moshe de León, and that's most likely where it was written, by authors who attributed their work to Rabbi Shimon. (I've written about [how Kabbalah became part of normative Judaism anyway](/post/kabbalah-and-the-boundaries-of-tradition/).) None of that touches anything in this post: the Mishnah, the Talmud and the Mekhilta are where his rulings and his sayings actually live.
+{{< admonition type="info" title="Did Rabbi Shimon write the Zohar?" open="false" >}}
+Tradition ascribes the Zohar to Rabbi Shimon bar Yochai, but I find that very unlikely, at least as a description of the whole book. He certainly didn't write large sections of it, because it quotes people who lived after he died. The Zohar surfaced in thirteenth-century Castile, in the circle around Rabbi Moshe de León, and that's most likely where it was written, by authors who attributed their work to Rabbi Shimon.
+
+That doesn't mean it came from nowhere. Large parts of the Zohar are probably built on known midrashic material, or derived from it and expanded. There's a lot of midrash we don't have anymore, and some of it may well have been inspired by things Rabbi Shimon actually said. He was certainly considered a mystic.
+
+But it's striking how little the Talmud makes of that. When it wants to show you someone's mastery of the hidden things of the Torah, it tells stories about Rabban Yochanan ben Zakkai and his student Rabbi Elazar ben Arach expounding the Divine Chariot, or about the four who entered the _pardes_, the “orchard” of the Torah's deepest secrets (Chagigah 14b). (Rabbi Nechunya ben HaKanah would be another obvious candidate, but his fame as a master of the Chariot comes mostly from the later Heichalot literature, not the Talmud.) Rabbi Shimon's greatness is framed differently. The Talmud does tell miracle stories about him, but miracles aren't mysticism, and the Talmud more or less assumes the {{< tooltip term="Tannaim" key="tannaim" >}} could work them. When Rabbi Chanina bar Chama revives a servant of the emperor Antoninus, Antoninus shrugs it off: “I know that even the least among you can revive the dead” (Avodah Zarah 10b). When he finally comes out of the cave, his son-in-law, Rabbi Pinchas ben Yair, weeps at the sight of his body, and Rabbi Shimon tells him he should be glad: before the cave, when Rabbi Shimon raised a difficulty, Rabbi Pinchas could give twelve answers; now, when Rabbi Pinchas raised one, Rabbi Shimon could give twenty-four (Shabbat 33b). Twelve years in a cave, and what the Talmud tells you he came out with is mastery of the Torah's arguments, the halachic give-and-take, not secrets. (How Kabbalah made its way into mainstream traditional Judaism anyway is something I struggle with myself; [I've written about it here](/post/kabbalah-and-the-boundaries-of-tradition/).) None of that touches anything in this post: the Mishnah, the Talmud and the Mekhilta are where his rulings and his sayings actually live.
 {{< /admonition >}}
 
-Somebody paid to ask that question, and it goes to him, the guy who's supposed to know the context. He takes it. This is his answer. Look at which quotation he picks as “the worst offender”: Rashbi, and “the only good gentile is a dead one.” It's basically only in the Jerusalem Talmud, he says, and Rashbi was a fringe figure. “Not saying what he said is good… we can understand and explain Shimon bar Yochai's bigotry and it never justifies it.”[^t4333]
+Somebody paid to ask that question, and it goes to him, the guy who's supposed to know the context. Remember, this is the guy who can't tell a Pruzbul from a {{< tooltip term="heter iska" key="heter-iska" def="A rabbinic contract that structures a loan as a business investment, so the return is a share of profits rather than forbidden interest." >}}. And he's the one who's going to give you the context of the Talmud's most controversial passages?
+
+He takes it. This is his answer. Look at which quotation he picks as “the worst offender”: Rashbi, and “the only good gentile is a dead one.” It's basically only in the Jerusalem Talmud, he says, and Rashbi was a fringe figure. “Not saying what he said is good… we can understand and explain Shimon bar Yochai's bigotry and it never justifies it.”[^t4333]
 
 Along the way, he mentions that the stream happens to fall on the anniversary of Rabbi Shimon's death, Lag BaOmer.[^t4424] I'm a little surprised that somebody this skeptical of religious tradition just takes that one on faith; it's disputed, and [I've written about where it comes from](/post/lag-baomer-origins/). What he doesn't mention is the older reason the day matters, the one in the Talmud itself, about Rabbi Shimon's teacher:
 
@@ -226,9 +236,9 @@ Along the way, he mentions that the stream happens to fall on the anniversary of
 וְהָיָה הָעוֹלָם שָׁמֵם, עַד שֶׁבָּא רַבִּי עֲקִיבָא אֵצֶל רַבּוֹתֵינוּ שֶׁבַּדָּרוֹם וּשְׁנָאָהּ לָהֶם: רַבִּי מֵאִיר, וְרַבִּי יְהוּדָה, וְרַבִּי יוֹסֵי, וְרַבִּי שִׁמְעוֹן, וְרַבִּי אֶלְעָזָר בֶּן שַׁמּוּעַ.|And the world was desolate, until Rabbi Akiva came to our rabbis in the south and taught it to them: Rabbi Meir, Rabbi Yehuda, Rabbi Yosei, Rabbi Shimon and Rabbi Elazar ben Shammua.
 {{< /translate >}}
 
-Rabbi Shimon is one of the five who rebuilt Torah after Rabbi Akiva's students died for not respecting each other. I suppose speaking respectfully about other Torah scholars isn't something Sledge cares much about, so I can see why he left that part out.
+Rabbi Shimon is one of the five who rebuilt Torah after Rabbi Akiva's students died for not respecting each other. I guess I can see why he left that part out. Treating even the Torah scholars you disagree with respectfully isn't one of the virtues Sledge decided to keep from the tradition.
 
-“One seeks only what he has already found.”
+{{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
 “Not a single one of his legal rulings was accepted. Not one.” That's just not true. The Gemara rules like Rabbi Shimon in a bunch of places. Dragging a bench on Shabbat? Shmuel, one of the leading Talmudic sages, says the halakha follows Rabbi Shimon. {{< tooltip term="Muktzeh" key="muktzeh" def="Objects that may not be moved on Shabbat." >}}, the rules about objects you can't move on Shabbat? Rabbi Yochanan and Shmuel, both like Rabbi Shimon. The Rambam codifies his principle that you can perform a permitted action even if it might produce an unintended forbidden result, provided that result isn't inevitable.[^rulings]
 
@@ -240,7 +250,7 @@ That's how thoroughly nobody accepted his rulings. They're arguing about the exc
 
 And “completely ostracized”? Ostracized by whom? Where? What's the source? Because the most famous story about Rabbi Shimon being forced into hiding is the story of the cave.[^cave] And in the cave story, he isn't hiding from the rabbis. He's hiding from the Romans, who sentenced him to death for criticizing Rome. When he comes out and everything he looks at goes up in flames, the one who sends him back is a heavenly voice: “Did you come out to destroy My world? Go back to your cave!” That's God rebuking a saint, in a story the rabbis tell about him with reverence.
 
-{{< admonition type="note" title="A cemetery, declared pure" >}}
+{{< admonition type="note" title="A cemetery, declared pure" open="false" >}}
 Keep reading in Shabbat 34a and there's a little {{< tooltip term="mussar" key="mussar" >}} from Rabbi Shimon that might be particularly appropriate for the occasion.
 
 There's an area where they suspect there might be graves, and the {{< tooltip term="kohanim" key="kohen" >}}, the priests, who may not become impure from the dead, have to make a whole detour around it. So Rabbi Shimon investigates: where the ground is firm he declares it pure, and where it's loose he marks it off. And an elder who'd been part of that very proceeding announces:
@@ -272,7 +282,13 @@ Sledge says explaining Rabbi Shimon never justifies him, which is fine as far as
 
 Earlier in the stream, Sledge mentions the sayings about snakes and women that appear alongside it in one version,[^t1002] but we never get the actual argument, which is about Pharaoh's horses, so before anyone has opened the Mekhilta we already know what sort of man Rabbi Shimon was.
 
-“One seeks only what he has already found.”
+{{< admonition type="note" title="“Shimon bar Yochai's bigotry”" open="false" >}}
+He doesn't just say the line has been put to bigoted use. He says Rabbi Shimon was a bigot: “we can understand and explain Shimon bar Yochai's bigotry and it never justifies it” ([1:13:35](https://youtu.be/wjOOOBBwCNo?t=4415)). And he gets there by telling us what was going on inside him, as if they'd been study partners. “Let's put ourselves in Shimon bar Yochai's situation” ([1:12:49](https://youtu.be/wjOOOBBwCNo?t=4369)): the Romans, the Temple, Rabbi Akiva flayed and burned. It's like a Jew in 1940s Germany: “Do you expect me to have a really positive outlook on Germans? You're going to hate him” ([1:14:24](https://youtu.be/wjOOOBBwCNo?t=4464)). And “the rabbis at the time were very uncomfortable with him” ([1:14:17](https://youtu.be/wjOOOBBwCNo?t=4457)).
+
+That's a different kind of claim. Saying that certain statements in the Talmud have led certain people to bigoted ideas is one thing; you can look at the history and argue about it. Saying that Rabbi Shimon bar Yochai was a bigot is a theory of mind, a claim about what was going on inside a man who lived eighteen centuries ago. You couldn't talk that way about your own _chavruta_, your study partner of twenty years, let alone about him. To get anywhere near it, you'd need to understand some Talmud. I'd say a lot, but even a little would help you build a picture of how the Tannaim thought. And even then, I'd hold off on a sweeping verdict like “Rashbi was a bigot.” It's disrespectful to one of the greatest sages in Jewish history, and beyond that, it's just more than you can know.
+{{< /admonition >}}
+
+{{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
 So let's read it.
 
@@ -360,7 +376,11 @@ Everyone evaluates, me included. The trouble starts when sorting becomes the who
 
 And there's something else about calling it trash. If you've spent any time with the classical commentators, you notice they have a whole vocabulary for things they don't understand. _Tzarich iyun_: this needs more study. _V'Hashem ya'ir einai_: may God enlighten my eyes. And these are some of the greatest minds in Jewish history. They could look at an argument, say they couldn't resolve it or didn't understand it, and leave it open.
 
-Remember Sartre? “One seeks only what he has already found.” _Tzarich iyun_ means I haven't found it yet.
+Remember Sartre?
+
+{{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
+
+_Tzarich iyun_ means I haven't found it yet.
 
 They weren't saints about it all the time, and they could be brutal to each other, but they had the vocabulary and they used it.
 
@@ -389,6 +409,14 @@ Now, about an hour in, he does tell us he's a Reconstructionist:
 > And in progressive Judaism, including the movement that I belong to, the Reconstructionist movement, **we've removed it. We've removed all that stuff**, because we don't want to be Jewish supremacists. _(Emphasis added.)_[^t3991]
 
 Which I'm sure was enormously illuminating to the MythVision audience. He might as well have told them he belonged to the Circle of the Great Snail.
+
+For anyone else wondering, here's the movement's founder, on the very thing Sledge says they removed:
+
+{{< person-quote name="Mordecai M. Kaplan" dates="1881–1983" img="kaplan.jpg" bio="American rabbi and founder of Reconstructionist Judaism, which treats Judaism as an evolving civilization rather than a revealed law. His 1945 prayer book removed the idea of the chosen people." cite="*The Future of the American Jew* (1948)" credit="Photo 1915, from the *Menorah Journal*, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mordecai_Kaplan.jpg)." >}}
+By no kind of dialectics is it possible to remove the odium of comparison from any reinterpretation of an idea which makes invidious distinctions between one people and another.
+{{< /person-quote >}}
+
+I'm not here to argue with Reconstructionism; they're welcome to their own prayer book.
 
 He does give us some examples of what his movement changed. “I think that Judaism has a responsibility to adapt to ethical modernity.” The morning blessing “who didn't make me a woman”: “a crap philosophy.” And the line in Havdalah, the blessing that ends Shabbat, about God separating Israel from the nations: “we kicked [it] back to the curb.”[^t4050]
 
@@ -464,7 +492,9 @@ Take Rabbi Shimon. Imagine the two of them reading that line. One guy says, “L
 
 And I'm sitting here with the Mekhilta open wondering whether either of them is going to ask me about the horses.
 
-Remember Sartre? “One seeks only what he has already found.”
+Remember Sartre?
+
+{{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
 Two readers can approach the same book with radically different objectives and nevertheless have a vested intellectual interest in finding exactly the same thing there.
 

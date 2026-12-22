@@ -499,14 +499,12 @@ Look how much work the word “practicing” does here. When we're talking about
 
 ```mermaid
 flowchart TB
-  W["“a practicing Jew”"]
-  W --> S1["Sense 1: he takes part in a Jewish community"]
-  W --> S2["Sense 2: he can speak for how religious Jews live with these texts"]
-  S1 --> F["True of Sledge"]
-  S2 --> G["What the audience is asked to trust"]
-  F -. "slides from one sense to the other" .-> G
-  classDef bad fill:#f8e1dc,stroke:#a0522d,color:#222;
-  class G bad
+  W["“You're a practicing Jew”"]
+  W --> S1["What it's true of:<br/>he belongs to a Reconstructionist havurah<br/>and keeps some customs"]
+  W --> S2["What we're asked to trust him on:<br/>• what a Pruzbul is, and that it's about interest<br/>• whether Rabbi Shimon's rulings were ever followed<br/>• how the Megillah is read in an “official” synagogue<br/>• what Rabbi Shimon meant, and what sort of man he was<br/>• how religious Jews live with the hard texts<br/>• that the stream won't go “to too many extremes”"]
+  S1 -. "the credential slides from one to the other" .-> S2
+  classDef bad fill:#f8e1dc,stroke:#a0522d,color:#222,text-align:left;
+  class S2 bad
 ```
 
 Treating a fact about somebody's religious observance as a qualification in Talmudic scholarship? That's a category error. And now the account of the Talmud gets to borrow the authority of the practicing Jew. If a religious apologist pulled that on MythVision, how far do you think he'd get?

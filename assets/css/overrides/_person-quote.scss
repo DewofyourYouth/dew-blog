@@ -83,6 +83,16 @@
   }
 }
 
+.single .content .person-quote-original {
+  font-size: 1.25rem;
+}
+
+.single .content .person-quote-translation {
+  margin-top: 0.4rem;
+  font-size: 1rem;
+  color: var(--doyy-muted);
+}
+
 .single .content .person-quote-cite {
   display: block;
   margin-top: 0.45rem;

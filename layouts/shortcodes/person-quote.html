@@ -5,6 +5,9 @@
          credit="Photo: Clarín archive, public domain, via Wikimedia Commons" >}}
      The quote, in markdown.
      {{< /person-quote >}}
+     For a quote in another language, put the original inside and pass
+     `translation="…"` (and `lang="fr"` etc.): the original shows on top,
+     slightly larger, with the translation in grey beneath.
      `img` is a page resource in the post bundle (cropped to a circle; any
      aspect works, the face should be centred). Everything but `name` is
      optional. Styles in overrides/_person-quote.scss. */ -}}
@@ -27,7 +30,12 @@
     </span>
   </figcaption>
   <blockquote class="person-quote-text">
+    {{- if .Get "translation" }}
+    <div class="person-quote-original"{{ with .Get "lang" }} lang="{{ . }}"{{ end }}>{{ .Inner | strings.TrimSpace | markdownify }}</div>
+    <div class="person-quote-translation">{{ .Get "translation" | markdownify }}</div>
+    {{- else }}
     {{ .Inner | strings.TrimSpace | markdownify }}
+    {{- end }}
     {{- with .Get "cite" }}
     <cite class="person-quote-cite">{{ . | markdownify }}</cite>
     {{- end }}

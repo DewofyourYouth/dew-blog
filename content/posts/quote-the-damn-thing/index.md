@@ -70,8 +70,8 @@ To be fair, Sledge does give us a perfectly good standard for judging all this, 
 
 I didn't trust him on the Talmud, so I figured I'd better check what Sartre actually said too. I'm not a big {{< tooltip term="chassid" key="chassid-devotee" def="A devoted follower, as of a Hasidic rebbe." >}} of Sartre, but I think Sledge actually undersells him here. Sartre's antisemite “**seeks only what he has already found**.”[^sartre] In other words he knows what's in the book before he's opened it, because the hatred came first and the reading came later. Nobody ever came to hate the Jews from a careful study of Tractate Avodah Zarah.
 
-{{< person-quote name="Jean-Paul Sartre" dates="1905–1980" img="sartre.jpg" bio="French philosopher, novelist and playwright, the leading voice of existentialism. He wrote *Anti-Semite and Jew* in the autumn of 1944, just after the liberation of Paris." cite="*Anti-Semite and Jew* (1946), trans. George J. Becker, p. 13" credit="Photo c. 1950, Clarín archive, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean-Paul_Sartre_FP.JPG)." >}}
-…wherein one seeks only what he has already found, wherein one becomes only what he already was.
+{{< person-quote name="Jean-Paul Sartre" dates="1905–1980" img="sartre.jpg" bio="French philosopher, novelist and playwright, the leading voice of existentialism. He wrote *Anti-Semite and Jew* in the autumn of 1944, just after the liberation of Paris." lang="fr" translation="…wherein one seeks only what he has already found, wherein one becomes only what he already was." cite="*Anti-Semite and Jew*, trans. George J. Becker, p. 13; French original, *Réflexions sur la question juive* (1946)" credit="Photo c. 1950, Clarín archive, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean-Paul_Sartre_FP.JPG)." >}}
+…où l'on ne cherche jamais que ce qu'on a déjà trouvé, où l'on ne devient jamais que ce que déjà, on était.
 {{< /person-quote >}}
 
 So as for getting the quotations right, I don't expect much from the antisemite. I do expect it from a guy who goes on a livestream as an expert on Judaism, because that's the job he took, and so that's the standard.
@@ -100,7 +100,21 @@ He gets some very unpleasant emails from Orthodox Jews. Well, as King Solomon sa
 
 I can't imagine why.
 
-And the prediction that if they ever had political power, they'd do physical violence? I hate to break it to you, Dr. Sledge, but they have political power. Haredi parties have sat in Israeli governments for decades. They run ministries. They run municipalities. The fact that the Haredim are running for office instead of raising an army is fairly pertinent to the comparison.
+Notice how he starts with Orthodox Jews, and by the end of the paragraph we're talking about Haredi power. Think about how differently those comparisons land. Lots of people know an Orthodox Jew. Their accountant, their lawyer, the guy at work. Tell them he's the Taliban and they'll laugh at you. But the guy from Williamsburg in the black hat, who they've never spoken to, who talks with an accent? Maybe they'll believe it about him. Whatever his reasons, the comparison works a lot better on Jews you've never met.
+
+And “ultra-Orthodox” is a pet peeve of mine. Ultra just means more Orthodox than the person talking would like you to be.
+
+But listen to the comparison. “Just as repressive.” Just as.
+
+He mentions misogyny, homophobia, hostility toward outsiders. You can make those criticisms of an awful lot of religious communities. What makes the Taliban the Taliban? Start with the guns. Girls are banned from school after sixth grade. Women are banned from university, from most jobs, from public parks. Women are ordered to cover their faces in public, and they can't take a long trip without a male relative. There are public floggings, public executions. The supreme leader promised to stone women for adultery.[^taliban]
+
+“Just as repressive.” Show me the Haredi equivalent.
+
+And the prediction that if they ever had political power, they'd do physical violence? I hate to break it to you, Dr. Sledge, but they have political power. Haredi parties have sat in Israeli governments for decades. They run ministries. They run municipalities.
+
+Now, maybe he means unlimited political power. Well, how did the Taliban get unlimited political power? They took it. At gunpoint.
+
+The fact that the Haredim are running for office instead of raising an army is fairly pertinent to the comparison.
 
 A few minutes later, he defends us against the conspiracy theories. Haredim aren't sitting around thinking about gentiles, he says. They're thinking about “some really technical thing in the Talmud.”[^t1610] I'll take it. But look at the picture he's painting. There are the powerful Haredi oppressors, there are their victims, and then there are the guys thinking about some technical thing in the Talmud. What there isn't, anywhere, is a Haredi who's a thoughtful person with reasons. That's reserved for Dr. Sledge. Hold on to that, because he does something very similar to Rabbi Shimon bar Yochai.
 
@@ -501,10 +515,13 @@ Look how much work the word “practicing” does here. When we're talking about
 flowchart TB
   W["“You're a practicing Jew”"]
   W --> S1["What it's true of:<br/>he belongs to a Reconstructionist havurah<br/>and keeps some customs"]
-  W --> S2["What we're asked to trust him on:<br/>• what a Pruzbul is<br/>• Rabbi Shimon: his rulings, his standing, what he meant<br/>• how the Megillah is read<br/>• what the Torah, Mishnah and Talmud are, and how they relate<br/>• Yeshu in the Talmud, and Toldot Yeshu<br/>• what “chosen people” has meant<br/>• how conversion works, and how old it is<br/>• the sotah ritual<br/>• the Talmud on the end of days<br/>• which Talmud quotes are real and which are fake<br/>• whether an ethnostate can be democratic, and what Zionism is<br/>• how ultra-Orthodox Jews talk among themselves<br/>• how religious Jews live with the hard texts<br/>• that the stream won't go “to too many extremes”"]
-  S1 -. "the credential slides from one to the other" .-> S2
+  W --> T["What we're asked to trust him on<br/>(timestamps in the stream)"]
+  S1 -. "the credential slides from one to the other" .-> T
+  T --> L["Texts and law:<br/>• what a Pruzbul is, and whether Hillel “changed the Bible” (1:29:24)<br/>• when halacha was “settled” (1:01:18)<br/>• Rabbi Shimon: his rulings, his standing, what he meant (17:26)<br/>• which Talmud has his saying, and whether it was “changed” (1:12:29)<br/>• how the Megillah is read (52:32)<br/>• what the Torah, Mishnah and Talmud are (1:23:18)<br/>• the Talmud on the end of days (54:26)<br/>• Yeshu in the Talmud, and Toldot Yeshu (1:44:47)<br/>• which Talmud quotes are real, and what was censored (59:23)<br/>• Shiloh as a name of the Messiah (1:18:24)<br/>• the sotah ritual, and what the Rambam thought of it (1:48:19)<br/>• polygamy, and Rabbeinu Gershom's ban (1:57:44)<br/>• whether the Jewish canon is still open (1:36:32)"]
+  L ~~~ H["Jewish thought:<br/>• what “chosen people” has meant (1:25:04)<br/>• who instituted conversion, and whether you can convert out (1:03:28)<br/>• who counts as a Jew (1:50:34)<br/>• what the prayer book says about gentiles (1:07:46)<br/>• what the tradition says about gentile souls (1:16:01)<br/>• what the image of God demands (1:15:40)<br/>• what the Rambam and the Vilna Gaon were worth (1:08:56)"]
+  H ~~~ C["Jewish life and politics:<br/>• how many Jews are ultra-Orthodox, and what they think of gentiles (26:12)<br/>• whether Haredim are like the Taliban, and what they'd do with power (21:49)<br/>• how ultra-Orthodox Jews talk among themselves (1:43:15)<br/>• the Maccabees and the Hellenizers (23:52)<br/>• Zionism, ethnostates, and “Jewish fascism” (57:16)<br/>• how religious Jews live with the hard texts (1:07:30)<br/>• that the stream won't go “to too many extremes” (7:17)"]
   classDef bad fill:#f8e1dc,stroke:#a0522d,color:#222,text-align:left;
-  class S2 bad
+  class T,L,H,C bad
 ```
 
 Treating a fact about somebody's religious observance as a qualification in Talmudic scholarship? That's a category error. And now the account of the Talmud gets to borrow the authority of the practicing Jew. If a religious apologist pulled that on MythVision, how far do you think he'd get?
@@ -630,6 +647,8 @@ The Talmud isn't merely a record of what Jews once thought. It's an inherited pr
 [^sartre]: Jean-Paul Sartre, _Anti-Semite and Jew_ (1946), trans. George J. Becker (Schocken), p. 13: “…wherein one seeks only what he has already found, wherein one becomes only what he already was.”
 [^t863]: [14:23](https://youtu.be/wjOOOBBwCNo?t=863).
 [^t1280]: [21:20–22:20](https://youtu.be/wjOOOBBwCNo?t=1280).
+[^taliban]: Since taking power in 2021 the Taliban have barred girls from secondary school, then women from university (December 2022), most jobs, parks and gyms; ordered women to cover their faces in public; and require a male guardian for long-distance travel ([UN Women](https://unwomen.org/en/articles/faqs/faqs-afghan-women-three-years-after-the-taliban-takeover); [Human Rights Watch](https://www.hrw.org/news/2022/03/02/afghan-women-watching-walls-close)). In an audio message broadcast in March 2024, supreme leader Hibatullah Akhundzada said they would soon publicly flog and stone women for adultery ([NPR](https://www.kuow.org/stories/taliban-affirms-that-stoning-will-be-punishment-for-adulterers-especially-women)).
+
 [^t1610]: [26:50](https://youtu.be/wjOOOBBwCNo?t=1610).
 [^t5340]: [1:29:00](https://youtu.be/wjOOOBBwCNo?t=5340).
 [^ribbit]: Deuteronomy 23:20.

@@ -280,7 +280,7 @@ Strictly speaking, I could stop at “Not one.” That's the claim that made Rab
 
 So let's give Rabbi Shimon the courtesy of finding out what he actually said.
 
-Sledge's line is that you can explain Rabbi Shimon, but that never justifies him. The trouble is that there are two kinds of context, and he only uses one. One is the history (the Romans, the war, his teacher murdered), which can help explain why a man might say something. The other is what he actually said: where the line appears, and what question it's answering.
+Sledge's line is that you can explain Rabbi Shimon, but that never justifies him. The trouble is that there are two kinds of context, and he only uses one. There's the history: the Romans, the war, his teacher murdered. All of that can help explain why a man might say something. Then there's the question of what he said. Where does this line appear? What question is it answering?
 
 Earlier in the stream, Sledge mentions the sayings about snakes and women that appear alongside it in one version,[^t1002] but we never get the actual argument, which is about Pharaoh's horses, so before anyone has opened the Mekhilta we already know what sort of man Rabbi Shimon was. There's an apt phrase for that:
 
@@ -305,7 +305,7 @@ And yet I think we've all met a Jewish doctor or two. Nobody reads that line as 
 
 The Yerushalmi gives you the line and nothing else, though. The fullest source is the {{< tooltip term="Mekhilta" key="mekhilta" def="The early rabbinic commentary on Exodus, from the time of the Mishnah; one version is attributed to Rabbi Yishmael's school, the other to Rabbi Shimon bar Yochai's." >}}, a commentary on Exodus from the time of the Mishnah, earlier than the Talmud.[^mekhilta] It's the earliest source and the only one that gives the saying an argument, and it shows up in both Mekhiltas, including the one from Rabbi Shimon bar Yochai's own school, which has the whole saying, snakes and women included, attached to Pharaoh's horses. We can't know for certain that's where it started, but that's where the evidence points.
 
-Pharaoh is chasing Israel with his chariots, and the Mekhilta wants to know where he got horses to pull them, given that the plague killed Egypt's livestock and the Israelites took their own animals along. The answer goes back to the hail: Moses warned Egypt it was coming, and the God-fearing Egyptians brought their animals in. So that's where he got the horses. _Their_ horses.
+Pharaoh is chasing Israel with his chariots, and the Mekhilta wants to know where he got the horses. Didn't the plague kill Egypt's livestock? And the Israelites took their own animals with them. So whose horses were these? Remember the hail? Moses warned Egypt it was coming, and the God-fearing Egyptians brought their animals in. _Their_ horses.
 
 {{< translate title="Mekhilta de-Rabbi Shimon bar Yochai 14:7" >}}
 וַיִּקַּח שֵׁשׁ מֵאוֹת רֶכֶב בָּחוּר, מִשֶּׁל מִי הָיוּ? כְּבָר נֶאֱמַר: וַיָּמָת כֹּל מִקְנֵה מִצְרָיִם.|“He took six hundred chosen chariots”: whose were they? It already says, “All the livestock of Egypt died.”
@@ -322,7 +322,7 @@ Massekhet Soferim, a little tractate about scribes and synagogue practice, compi
 תָּנֵי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי: הַטּוֹב שֶׁבְּעוֹבְדֵי כּוֹכָבִים בִּשְׁעַת מִלְחָמָה הֲרוֹג.|Rabbi Shimon bar Yochai taught: the best of the idolaters, in time of war, kill.
 {{< /translate >}}
 
-“In time of war” sounds like a technicality, but look what those two words do to the story. The God-fearing Egyptians in the verse are “among Pharaoh's servants,” Pharaoh's own men, who listened to Moses and saved their horses from the hail; they're the best Egypt has, and when Pharaoh rides out after Israel, there they are on those same horses, in the chase.
+Two words, _bish'at milchamah_, “in time of war.” Sounds like a technicality. But look at what it does to the story. So who are these God-fearing Egyptians? Go back to the verse: “among Pharaoh's servants.” Pharaoh's own men. They listened to Moses. They saved their horses from the hail. They're the best Egypt has. And when Pharaoh rides out after Israel, there they are, on their own horses, in the chase.
 
 Where did Soferim get those two words? Either its version of the saying already had them, a genuine textual variant, or whoever compiled it knew where the line comes from and spelled out what the Mekhilta's story already implies. I can't tell you which. Either way, the earliest people to hand this saying down understood it as being about war.
 
@@ -402,13 +402,15 @@ So that's his textual authority, by his own standard. But there's a second kind 
 
 > So I want to be very cautious as we enter and approach this. This is why I have you on here. **You're a practicing Jew.** That doesn't mean you ontologically believe in the things that are there, but **you are a religious Jew in that sense**, to help address this hot subject, and we want to make sure that **we aren't going to too many extremes** when we explain the data. _(Emphasis added.)_[^t424]
 
-“This is why I have you on here.” The label has a job to do: it tells you that you can trust where this is going, because he's one of them and he'll keep us from extremes. Derek does add a caveat, that being a practicing Jew doesn't commit Sledge to believing everything in the texts, which is fair enough, but then comes “a religious Jew in that sense,” and I'd like to know which sense.
+“This is why I have you on here.” The label has a job: you can trust where this is going. He's one of them, and he'll keep us from extremes.
 
-There are two things getting tangled up here: religious participation and religious adherence. “Practicing” can mean you show up: you keep customs, go to shul, light candles. Honestly, I don't care whether he shakes a {{< tooltip term="lulav" key="lulav" def="The palm frond waved with three other species on Sukkot." >}}, and Sledge is welcome to tell us what's happening in his super-liberal Reconstructionist _havurah_, his prayer group. I don't know that I'd invite somebody onto a two-hour livestream to explain that to me, but okay.
+Derek gives us a caveat right there. Being a practicing Jew doesn't commit Sledge to believing everything in the texts. Fair enough. Then comes that phrase, “a religious Jew in that sense.” In what sense?
+
+There are two things getting tangled up here: religious participation and religious adherence. “Practicing” can mean you show up. You keep customs, you go to shul, you light candles. And honestly, I don't care whether he shakes a {{< tooltip term="lulav" key="lulav" def="The palm frond waved with three other species on Sukkot." >}}. Great. Sledge can tell us what happens in his super-liberal Reconstructionist _havurah_, his prayer group. I don't know that I'd invite somebody onto a two-hour livestream to explain that to me, but okay.
 
 This is a stream about what the Talmud means, and how religious Jews live with the hard parts. So I want to know what claim these texts have on him.
 
-Now picture what the audience sees. A bearded guy in a {{< tooltip term="kippah" key="kippah" def="A skullcap." >}}, introduced as a practicing Jew, here to explain the Talmud's most controversial teachings. A normal viewer will take it that he's religiously committed to Judaism, that he treats the sources as having authority, that he can tell you how religious Jews actually deal with the texts, and maybe even that he's living proof you can face them and stay committed. If you're the one putting the credential on the screen, making sure it doesn't mislead is your job, not the audience's.
+Now picture what the audience sees. A bearded guy in a {{< tooltip term="kippah" key="kippah" def="A skullcap." >}}, introduced as a practicing Jew, here to explain the Talmud's most controversial teachings. What does a normal viewer take from that? That he's committed to Judaism religiously. That he takes the sources seriously as something with authority. That he can tell you how religious Jews actually deal with these texts. Maybe even that he's living proof you can face them and stay committed. If you're the one putting the credential on the screen, making sure it doesn't mislead is your job, not the audience's.
 
 Now, about an hour in, he does tell us he's a Reconstructionist:
 
@@ -426,9 +428,11 @@ I'm not here to argue with Reconstructionism; they're welcome to their own praye
 
 He does give us some examples of what his movement changed. “I think that Judaism has a responsibility to adapt to ethical modernity.” The morning blessing “who didn't make me a woman”: “a crap philosophy.” And the line in Havdalah, the blessing that ends Shabbat, about God separating Israel from the nations: “we kicked [it] back to the curb.”[^t4050]
 
-So modern ethics decides, and whatever doesn't pass gets cut. The Jews who still say those blessings are standing somewhere else entirely, and if you want to understand how they live with the hard texts, an explanation of why his movement deleted them is the opposite of an answer.
+Modern ethics decides, and whatever doesn't pass gets cut.
 
-As for what being a practicing Jew means for his relationship with the God of the Bible, we find that out about an hour later, when Derek is still trying to pin it down:
+The Jews who still say those blessings are standing somewhere else. If you want to understand how they live with the hard texts, an explanation of why his movement deleted them isn't an answer. It's the opposite answer.
+
+What does being a practicing Jew actually mean for his relationship with the God of the Bible? Well, we find that out about an hour later, when Derek is still trying to pin it down:
 
 > _Derek:_ You're a practicing religious Jew, but you don't ontologically, right? If I'm correct.
 >
@@ -442,11 +446,11 @@ As for what being a practicing Jew means for his relationship with the God of th
 
 The Rambam counts knowing that God exists as the first positive commandment.[^first] And our guest's position is that if He did exist, we'd have a moral obligation to overthrow Him. Whatever else you call that, it is certainly not the normative understanding of the Jewish tradition. Remember the “official” Megillah reading?
 
-And that comes out at minute one hundred eighteen, when, let's be honest, the only people still watching are the very dedicated and the ones writing a response. The credential was at minute seven. If something matters to how you read a credential, it goes in with the credential.
+And it comes out at minute one hundred eighteen. Let's be honest, how many people are still watching a livestream an hour and fifty-nine minutes in? You've got to be pretty dedicated. Or writing a response. The credential was at minute seven. If something matters to how you read a credential, it goes in with the credential.
 
-Let me make it concrete. Imagine a stream called “Christianity's Most Controversial Teachings EXPOSED,” on hell, salvation and the Trinity, where the host says he's brought you on because you're a practicing Christian and you'll keep things from getting extreme. Then two hours in you find out this particular guest is a Christian Unitarian who rejects the Trinity and the divinity of Jesus. That's information you needed at minute seven. And if the whole reason he's there is to show you a different religious answer to those teachings, you needed it even more.
+Let me make it concrete. Imagine a stream called “Christianity's Most Controversial Teachings EXPOSED.” Hell, the Trinity, the Incarnation. The host says: this is why I have you on, you're a practicing Christian, you'll keep us from extremes. And two hours in, you find out this particular guest is a Christian Unitarian who rejects the Trinity, the divinity of Jesus, and eternal hell. That's information you needed at minute seven. And if the whole reason he's there is to show you a different religious answer to those teachings, you needed it even more.
 
-Honestly, that analogy is unfair to the Unitarian, who still believes in God and still believes Jesus is the Messiah, whereas our guest thinks if the God of the Bible existed, we'd have a moral obligation to overthrow Him.
+And honestly, that analogy is unfair to the Unitarian. He still believes in God. He believes Jesus is the Messiah. Our guest thinks if the God of the Bible existed, we'd have a moral obligation to overthrow Him.
 
 I'm trying to come up with a ridiculous hypothetical to illustrate what happened on this livestream, and I actually can't make it ridiculous enough.
 
@@ -458,15 +462,58 @@ Now watch what happens when Derek brings up a logical fallacy:
 >
 > _Sledge:_ I think that when we get into these things, Jewish communities have to set their own standards and produce their own literature. And to imagine that somehow you've inherited everything from Mount Sinai completely intact and haven't changed a word of it, and you're doing exactly what they did, blah, blah, blah, that's delusional, right? **Every generation has to adapt and reconstruct whatever religion that they belong to.** _(Emphasis added.)_[^t5196]
 
-There are two problems with this, starting with whether the objection is even relevant. If I said, “Every practicing Jew believes in God,” and you said, “What about Justin Sledge?” and I said, “Well, no _true_ practicing Jew,” you'd have me. I just changed the definition to get rid of the counterexample.
+Okay. There are two things here. First, the irrelevance of the objection.
 
-But give Derek his entire premise, that Justin Sledge is a practicing Jew, and ask what possible bearing that has on whether an antisemite has correctly understood a passage in the Talmud? “Whatever. Hillel changed it.” You could settle every question about who gets to call himself a practicing Jew, and you'd still have the whole sugya in Gittin sitting there waiting for you.
+If I said, “Every practicing Jew believes in God,” and you said, “What about Justin Sledge?” and I said, “Well, no _true_ practicing Jew,” you'd have me. I just changed the definition to get rid of the counterexample. That's what the fallacy looks like:
 
-The second problem is the hypocrisy, on what is, after all, a _skeptic_ channel. Go back to our practicing Christian, brought on to explain a particularly difficult passage in Romans, and suppose somebody in the chat asks whether the guest reads Greek, and Derek answers, “What are you suggesting, that he's not a real Christian? That's the No True Scotsman fallacy.” Derek would see how ridiculous that is in any other context, and so would his audience.
+```mermaid
+flowchart TB
+  A["Claim: every practicing Jew believes in God"] --> B["Counterexample: Justin Sledge"]
+  B --> C["'Well, no TRUE practicing Jew…'"]
+  C -. "definition moved to save the claim" .-> A
+  classDef bad fill:#f8e1dc,stroke:#a0522d,color:#222;
+  class C bad
+```
 
-But look how much work the word “practicing” does here. When we're talking about Sledge's own religious life, it means he participates in a Jewish community. When we're deciding whom to trust on air, it carries the suggestion that he can explain how religious Jews in general live with these texts. That's an equivocation, and treating a fact about somebody's religious observance as a qualification in Talmudic scholarship is a category error on top of it. The account of the Talmud then gets to borrow the authority of a practicing Jew, which is an appeal to authority that no religious apologist would get away with on MythVision. Yet the only fallacy that gets named is No True Scotsman, the mistake somebody in the audience might make, and none of that famous skepticism gets pointed at the introduction.
+Now watch what happens if I give Derek his entire premise.
 
-And “every generation reconstructs” doesn't settle it either. Judaism has always changed, sure (we just spent all that time on Hillel), but interpreting an inheritance you treat as an authority, and rebuilding the inheritance to fit whatever you already believe, are two totally different activities. That difference is exactly what this audience needed explained, since it's the subject of the stream.
+Justin Sledge is a practicing Jew.
+
+What possible bearing does that have on whether an antisemite has correctly understood a passage in the Talmud?
+
+```mermaid
+flowchart TB
+  P["Granted: Sledge is a practicing Jew"] -. "no bearing" .-x Q["Did the antisemite read Gittin 36b correctly?"]
+  T["Open the Talmud and read the sugya"] --> Q
+  classDef bad fill:#f8e1dc,stroke:#a0522d,color:#222;
+  class P bad
+```
+
+“Whatever. Hillel changed it.” You could settle every question about who gets to call himself a Jew, and you'd still have the whole sugya in Gittin sitting there waiting for you.
+
+The second thing is the hypocrisy. This is a _skeptic_ channel.
+
+Go back to our practicing Christian. Suppose Derek brings him on to explain a particularly difficult passage in Romans. Somebody in the chat asks, “Does your guest read Greek?” Imagine Derek answering, “What are you suggesting? That he's not a real Christian? That's the No True Scotsman fallacy.” Derek would recognize how ridiculous that answer was in any other context. So would his audience.
+
+Look how much work the word “practicing” does here. When we're talking about Sledge's own religious life, it means he participates in a Jewish community. When we're deciding whom to trust on the air, it carries the suggestion that he can explain how religious Jews in general live with these texts. That's the equivocation.
+
+```mermaid
+flowchart TB
+  W["“a practicing Jew”"]
+  W --> S1["Sense 1: he takes part in a Jewish community"]
+  W --> S2["Sense 2: he can speak for how religious Jews live with these texts"]
+  S1 --> F["True of Sledge"]
+  S2 --> G["What the audience is asked to trust"]
+  F -. "slides from one sense to the other" .-> G
+  classDef bad fill:#f8e1dc,stroke:#a0522d,color:#222;
+  class G bad
+```
+
+Treating a fact about somebody's religious observance as a qualification in Talmudic scholarship? That's a category error. And now the account of the Talmud gets to borrow the authority of the practicing Jew. If a religious apologist pulled that on MythVision, how far do you think he'd get?
+
+And the fallacy that actually gets called out here is “No True Scotsman.” We've got a name for the mistake somebody in the audience might make. Where's all that skepticism when it's time to examine the introduction?
+
+And “every generation reconstructs” doesn't settle it either. Sure, Judaism has always changed. We just spent all that time on Hillel. But interpreting an inheritance you treat as authoritative and rebuilding the inheritance to fit what you already believe are two different activities. That difference is exactly what this audience needed explained. It's the subject of the stream.
 
 ### The expert
 

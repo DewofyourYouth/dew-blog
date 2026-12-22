@@ -501,7 +501,7 @@ Look how much work the word “practicing” does here. When we're talking about
 flowchart TB
   W["“You're a practicing Jew”"]
   W --> S1["What it's true of:<br/>he belongs to a Reconstructionist havurah<br/>and keeps some customs"]
-  W --> S2["What we're asked to trust him on:<br/>• what a Pruzbul is<br/>• Rabbi Shimon: his rulings, his standing, what he meant<br/>• how the Megillah is read<br/>• what the Torah, Mishnah and Talmud are, and how they relate<br/>• Yeshu in the Talmud, and Toldot Yeshu<br/>• what “chosen people” has meant<br/>• how conversion works, and how old it is<br/>• the sotah ritual<br/>• the Talmud on the end of days<br/>• which Talmud quotes are real and which are fake<br/>• how ultra-Orthodox Jews talk among themselves<br/>• how religious Jews live with the hard texts<br/>• that the stream won't go “to too many extremes”"]
+  W --> S2["What we're asked to trust him on:<br/>• what a Pruzbul is<br/>• Rabbi Shimon: his rulings, his standing, what he meant<br/>• how the Megillah is read<br/>• what the Torah, Mishnah and Talmud are, and how they relate<br/>• Yeshu in the Talmud, and Toldot Yeshu<br/>• what “chosen people” has meant<br/>• how conversion works, and how old it is<br/>• the sotah ritual<br/>• the Talmud on the end of days<br/>• which Talmud quotes are real and which are fake<br/>• whether an ethnostate can be democratic, and what Zionism is<br/>• how ultra-Orthodox Jews talk among themselves<br/>• how religious Jews live with the hard texts<br/>• that the stream won't go “to too many extremes”"]
   S1 -. "the credential slides from one to the other" .-> S2
   classDef bad fill:#f8e1dc,stroke:#a0522d,color:#222,text-align:left;
   class S2 bad

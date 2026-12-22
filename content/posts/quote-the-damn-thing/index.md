@@ -209,7 +209,7 @@ You could try to peel the legal gadget of Pruzbul away from the big idea of tikk
 
 The irony is that you think you've freed Jewish philosophy from the technicalities of rabbinic law, when what you've actually freed yourself from is the philosophy. You get to keep the Jewish words, the cultural associations and the warm feeling of continuity with ancient texts, and you drop the encounter with them.
 
-You don't have to believe the Torah is divine, or that it binds you, or even that Hillel got it right, to get something out of this. You just have to read it. The problem isn't that you've reconstructed Judaism. It's that you've reconstructed it so that it can't tell you anything you don't already know.
+You don't have to believe the Torah is divine, or that it binds you, or even that Hillel got it right, to get something out of this. You just have to read it. The problem isn't that you've reconstructed Judaism. It's that you've reconstructed it so that it can't tell you anything you don't already know. Sartre has a phrase for that:
 
 {{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
@@ -236,7 +236,7 @@ Along the way, he mentions that the stream happens to fall on the anniversary of
 וְהָיָה הָעוֹלָם שָׁמֵם, עַד שֶׁבָּא רַבִּי עֲקִיבָא אֵצֶל רַבּוֹתֵינוּ שֶׁבַּדָּרוֹם וּשְׁנָאָהּ לָהֶם: רַבִּי מֵאִיר, וְרַבִּי יְהוּדָה, וְרַבִּי יוֹסֵי, וְרַבִּי שִׁמְעוֹן, וְרַבִּי אֶלְעָזָר בֶּן שַׁמּוּעַ.|And the world was desolate, until Rabbi Akiva came to our rabbis in the south and taught it to them: Rabbi Meir, Rabbi Yehuda, Rabbi Yosei, Rabbi Shimon and Rabbi Elazar ben Shammua.
 {{< /translate >}}
 
-Rabbi Shimon is one of the five who rebuilt Torah after Rabbi Akiva's students died for not respecting each other. I guess I can see why he left that part out. Treating even the Torah scholars you disagree with respectfully isn't one of the virtues Sledge decided to keep from the tradition.
+Rabbi Shimon is one of the five who rebuilt Torah after Rabbi Akiva's students died for not respecting each other. I guess I can see why he left that part out. Treating even the Torah scholars you disagree with respectfully isn't one of the virtues Sledge decided to keep from the tradition. Remember what Sartre said:
 
 {{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
@@ -276,19 +276,21 @@ Academic peer review was a considerably more hazardous occupation in the second 
 
 ### Pharaoh's horses
 
-Now let's give Rabbi Shimon the courtesy of finding out what he actually said.
+Strictly speaking, I could stop at “Not one.” That's the claim that made Rabbi Shimon one of my three examples: Sledge stated something you can check, and it's false. But it's worth going into what Rabbi Shimon actually said about Pharaoh's horses, because it shows how far Sledge misses the context while presenting himself as the one who knows it.
 
-Sledge says explaining Rabbi Shimon never justifies him, which is fine as far as it goes, but there are two kinds of context in play. One is the history (the Romans, the war, his teacher murdered), which can help explain why a man might say something. The other is what he actually said: where the line appears, and what question it's answering.
+So let's give Rabbi Shimon the courtesy of finding out what he actually said.
 
-Earlier in the stream, Sledge mentions the sayings about snakes and women that appear alongside it in one version,[^t1002] but we never get the actual argument, which is about Pharaoh's horses, so before anyone has opened the Mekhilta we already know what sort of man Rabbi Shimon was.
+Sledge's line is that you can explain Rabbi Shimon, but that never justifies him. The trouble is that there are two kinds of context, and he only uses one. One is the history (the Romans, the war, his teacher murdered), which can help explain why a man might say something. The other is what he actually said: where the line appears, and what question it's answering.
+
+Earlier in the stream, Sledge mentions the sayings about snakes and women that appear alongside it in one version,[^t1002] but we never get the actual argument, which is about Pharaoh's horses, so before anyone has opened the Mekhilta we already know what sort of man Rabbi Shimon was. There's an apt phrase for that:
+
+{{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
 {{< admonition type="note" title="“Shimon bar Yochai's bigotry”" open="false" >}}
 He doesn't just say the line has been put to bigoted use. He says Rabbi Shimon was a bigot: “we can understand and explain Shimon bar Yochai's bigotry and it never justifies it” ([1:13:35](https://youtu.be/wjOOOBBwCNo?t=4415)). And he gets there by telling us what was going on inside him, as if they'd been study partners. “Let's put ourselves in Shimon bar Yochai's situation” ([1:12:49](https://youtu.be/wjOOOBBwCNo?t=4369)): the Romans, the Temple, Rabbi Akiva flayed and burned. It's like a Jew in 1940s Germany: “Do you expect me to have a really positive outlook on Germans? You're going to hate him” ([1:14:24](https://youtu.be/wjOOOBBwCNo?t=4464)). And “the rabbis at the time were very uncomfortable with him” ([1:14:17](https://youtu.be/wjOOOBBwCNo?t=4457)).
 
 That's a different kind of claim. Saying that certain statements in the Talmud have led certain people to bigoted ideas is one thing; you can look at the history and argue about it. Saying that Rabbi Shimon bar Yochai was a bigot is a theory of mind, a claim about what was going on inside a man who lived eighteen centuries ago. You couldn't talk that way about your own _chavruta_, your study partner of twenty years, let alone about him. To get anywhere near it, you'd need to understand some Talmud. I'd say a lot, but even a little would help you build a picture of how the Tannaim thought. And even then, I'd hold off on a sweeping verdict like “Rashbi was a bigot.” It's disrespectful to one of the greatest sages in Jewish history, and beyond that, it's just more than you can know.
 {{< /admonition >}}
-
-{{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
 So let's read it.
 
@@ -314,7 +316,7 @@ Pharaoh is chasing Israel with his chariots, and the Mekhilta wants to know wher
 
 Notice who counts as “the best” here: the God-fearing ones.
 
-Massekhet Soferim, a little post-Talmudic tractate about scribes and synagogue practice, has the same list as the Yerushalmi (donkey drivers, sailors, doctors and all), with one change when it gets to Rabbi Shimon:
+Massekhet Soferim, a little tractate about scribes and synagogue practice, compiled in Israel around the eighth century from much older material (so “post-Talmudic” here means a couple of centuries after the Talmud, not a modern reworking), has the same list as the Yerushalmi (donkey drivers, sailors, doctors and all), with one change when it gets to Rabbi Shimon:
 
 {{< translate title="Tractate Soferim 15:10" >}}
 תָּנֵי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי: הַטּוֹב שֶׁבְּעוֹבְדֵי כּוֹכָבִים בִּשְׁעַת מִלְחָמָה הֲרוֹג.|Rabbi Shimon bar Yochai taught: the best of the idolaters, in time of war, kill.
@@ -322,11 +324,15 @@ Massekhet Soferim, a little post-Talmudic tractate about scribes and synagogue p
 
 “In time of war” sounds like a technicality, but look what those two words do to the story. The God-fearing Egyptians in the verse are “among Pharaoh's servants,” Pharaoh's own men, who listened to Moses and saved their horses from the hail; they're the best Egypt has, and when Pharaoh rides out after Israel, there they are on those same horses, in the chase.
 
+Where did Soferim get those two words? Either its version of the saying already had them, a genuine textual variant, or whoever compiled it knew where the line comes from and spelled out what the Mekhilta's story already implies. I can't tell you which. Either way, the earliest people to hand this saying down understood it as being about war.
+
 And that, I think, is Rabbi Shimon's point: being a finer, more refined person doesn't guarantee that when push comes to shove in a war you won't line up with your own nation. Even the best of them ended up in the chariots. Read in the context of the Mekhilta and Soferim, it's a statement about in-group loyalty, not an essentialist claim about Jews and non-Jews.
 
 It's the same kind of saying as the rest of that list in the Yerushalmi, practical advice, an _eitzah tovah_ rather than a law, and it's advice Jews in exile learned the hard way, more than once, when the friends they trusted turned on them the moment the tide changed.
 
 You can argue with that. But it's a claim about people and war, and you have to have read the Mekhilta to even know it's being made. A trauma biography can't substitute for the actual discussion.
+
+None of this is a clever new reading of mine. It's the simplest reading, the one you get by reading the Mekhilta in order. Sledge is entitled to an interpretation. But an interpretation starts with knowing what the text says, and if you've got a novel reading, you have to say it's novel. “Shimon bar Yochai's bigotry” isn't offered as a reading at all. It's offered as what the text says.
 
 So when Sledge paraphrases it as “the only good gentile is a dead one,” that isn't a paraphrase. In the Mekhilta, it's about Pharaoh's own men riding after Israel. In the Yerushalmi, it sits next to “the best of doctors, to Gehinnom.” Turning that into “the only good gentile is a dead one,” on a livestream with antisemites in the audience, is inaccurate, and it's irresponsible.
 
@@ -376,7 +382,7 @@ Everyone evaluates, me included. The trouble starts when sorting becomes the who
 
 And there's something else about calling it trash. If you've spent any time with the classical commentators, you notice they have a whole vocabulary for things they don't understand. _Tzarich iyun_: this needs more study. _V'Hashem ya'ir einai_: may God enlighten my eyes. And these are some of the greatest minds in Jewish history. They could look at an argument, say they couldn't resolve it or didn't understand it, and leave it open.
 
-Remember Sartre?
+Remember what Sartre said?
 
 {{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 
@@ -492,7 +498,7 @@ Take Rabbi Shimon. Imagine the two of them reading that line. One guy says, “L
 
 And I'm sitting here with the Mekhilta open wondering whether either of them is going to ask me about the horses.
 
-Remember Sartre?
+Remember what Sartre said?
 
 {{< refrain cite="Jean-Paul Sartre, *Anti-Semite and Jew*" icon="sartre" >}}One seeks only what he has already found.{{< /refrain >}}
 

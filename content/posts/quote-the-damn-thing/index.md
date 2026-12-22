@@ -154,6 +154,22 @@ Now that we have the right commandment, we can get to the second question. Did H
 
 So if Shmita doesn't apply biblically nowadays, and loan forgiveness doesn't either, why keep it around? Because the rabbis instituted loan forgiveness as a conservative measure, to keep the memory of the laws of Shmita alive until the Jubilee returns with the coming of the Messiah, and Shmita goes back to its biblical status.[^gittin36b]
 
+{{< admonition type="info" title="Heter iska: the loophole he should have known" open="false" >}}
+There is a well-known rabbinic loophole that lets one Jew earn a return on money he gives another. It just isn't Pruzbul. It's the _heter iska_, the “business permit,” and it's about as basic as Jewish commercial law gets. Anyone with even a passing scholarly acquaintance with Jewish economic history knows it, which is exactly why mixing it up with Pruzbul is so telling.
+
+The Torah forbids _ribbit_ on a loan between Jews. A loan, in halacha, is money that becomes the borrower's: he owes it back whatever happens, and anything extra the lender gets for waiting is interest. An investment works differently. If I give you money to trade with, and it stays mine, then I bear the risk, and a share of the profit is my profit, not interest. The Talmud already has a hybrid:
+
+{{< translate title="Bava Metzia 104b" >}}
+אָמְרִי נְהַרְדָּעֵי: הַאי עִיסְקָא פַּלְגָא מִלְוָה וּפַלְגָא פִּקָּדוֹן, עֲבוּד רַבָּנַן מִילְּתָא דְּנִיחָא לֵיהּ לְלֹוֶה וְנִיחָא לֵיהּ לְמַלְוֶה.|The sages of Nehardea said: this business venture is half loan and half deposit. The rabbis made an arrangement that suits the borrower and suits the lender.
+{{< /translate >}}
+
+The Mishnah (Bava Metzia 5:4) adds the catch: you can't just split the profits with your active partner unless you pay him for his labor, because otherwise his unpaid work is itself a kind of interest.
+
+In the late sixteenth and early seventeenth centuries, Rabbi Menachem Mendel Avigdors, a leader of the Council of Four Lands in Poland, drew up a standard contract built on this. On paper, the money goes in as an investment, and the investor shares in profit and loss. In practice, the contract makes a loss very hard to claim: the recipient has to prove it with the testimony of kosher witnesses, and to claim a low profit he has to swear an oath. Or he can skip all that and pay the investor an agreed sum. So the investor ends up with something very close to a fixed return, and formally it's a share of the profits, not interest. Rabbi Mordechai Jaffe and Rabbi Yehoshua Falk opposed his first version; he revised it in Krakow, and it became the standard _shtar heter iska_ that Jewish businesses and Israeli banks still use.
+
+Israeli banks operate under one to this day. A scholar who wanted to talk about Jews, interest and rabbinic loopholes had a famous, documented example sitting right there, and instead he credited Hillel with something Pruzbul doesn't do. And even the real loophole doesn't touch the prohibition. It works _because_ the prohibition is real: the whole contract is built so that what changes hands is formally a share of profits, never a payment for waiting. It took a contract, a debate and a council, not “whatever, Hillel changed it.”
+{{< /admonition >}}
+
 {{< admonition type="info" title="Hefker beit din hefker" open="false" >}}
 The Gemara actually gives two answers to how the rabbis can cancel a debt the Torah says is still owed. The second is one of the most interesting ideas in Talmudic jurisprudence.
 

@@ -154,6 +154,21 @@ Now that we have the right commandment, we can get to the second question. Did H
 
 So if Shmita doesn't apply biblically nowadays, and loan forgiveness doesn't either, why keep it around? Because the rabbis instituted loan forgiveness as a conservative measure, to keep the memory of the laws of Shmita alive until the Jubilee returns with the coming of the Messiah, and Shmita goes back to its biblical status.[^gittin36b]
 
+{{< admonition type="info" title="Hefker beit din hefker" open="false" >}}
+The Gemara actually gives two answers to how the rabbis can cancel a debt the Torah says is still owed. The second is one of the most interesting ideas in Talmudic jurisprudence.
+
+{{< translate title="Gittin 36b" >}}
+אָמַר אַבָּיֵי: שֵׁב וְאַל תַּעֲשֶׂה הוּא.|Abaye said: it's “sit and don't act.”
+רָבָא אָמַר: הֶפְקֵר בֵּית דִּין – הֶפְקֵר.|Rava said: what the court declares ownerless is ownerless.
+{{< /translate >}}
+
+Abaye's answer is narrow. The rabbis aren't uprooting anything; they're just telling the lender not to collect, and the rabbis can always tell you to sit still. {{< tooltip term="Rava" key="rava" def="A leading Babylonian sage of the fourth century, Abaye's colleague and sparring partner, head of the academy at Mehoza." >}}'s answer is much bigger. A rabbinic court has the power to expropriate property. If the court declares your claim on that money ownerless, it's ownerless, so there's no longer any debt for the Torah to be owed.
+
+Rabbi Yitzchak learns it from Ezra. When Ezra summoned the returned exiles to Jerusalem, anyone who didn't come within three days would forfeit his property “by the counsel of the princes and the elders” (Ezra 10:8). Rabbi Eliezer learns it from the division of the land in Joshua: the heads of the tribes are listed alongside the fathers (Joshua 19:51) to teach that just as a father can bequeath his property to his sons however he likes, the leaders can apportion to the people however they like.
+
+That's the point. Property, in the Talmud's picture, is partly a legal construct, and the court that administers the law has authority over it. That's not the court changing the Bible. It's the Bible giving the court that power in the first place. And the very next line of the Gemara asks whether a later court could cancel Hillel's Pruzbul, and the question turns on the rule that a court can't overturn another court's enactment unless it's greater in wisdom and in number. That's the system, with its checks, and not “whatever, Hillel changed it.”
+{{< /admonition >}}
+
 The Rambam (that's Maimonides, the great twelfth-century codifier and philosopher) goes a step further and says that if debt release were biblical, the Pruzbul wouldn't even work, and you'd need the real thing, handing your documents over to a court.[^rambam-pruzbul] So on the Rambam's reading, Hillel isn't changing the Bible at all; he's a rabbi adjusting a rabbinic law, and even that has its limits.
 
 As for why Hillel bothered, the Mishnah gives the reason:

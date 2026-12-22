@@ -590,7 +590,7 @@ So what is the Talmud if it's not a creed and it's not a museum? Sledge actually
 
 > And again, what's important to know about the Talmud is the Talmud is not a system of belief of what Jews believe. It's a bunch of arguments from a range of Jews over the course of centuries. And you can't take one part of the Talmud out and be like, oh, it says this really gross thing, and therefore all Jews believe that.[^t3276]
 
-He's right, and the arguments are what we inherit, which is what makes this livestream so extraordinary: two hours on the Talmud, and somehow practically all the arguments got left out.
+He's right that it's a bunch of arguments. I don't grant him the “really gross” part, but he's right about what the Talmud is. And the arguments are what we inherit, which is what makes this livestream so extraordinary: two hours on the Talmud, and somehow practically all the arguments got left out.
 
 So don't hand it to me with the arguments taken out, call that the acceptable version of Judaism, and tell me the rest of the Jews are bigots who deserve pity for their backwards ways. You can disagree with anything you want in Judaism, but the tradition doesn't let you skip the argument, and a Judaism you can only defend by taking the arguments out isn't a living tradition, it's a slogan with a Jewish accent.
 

@@ -27,7 +27,12 @@
 {{- end -}}
 
 {{- $card := false -}}
-{{- if $src -}}
+{{- /* storyImage: a finished 1080x1920 card in the page bundle, used as is */ -}}
+{{- with $p.Params.storyImage -}}
+  {{- $card = $p.Resources.Get . -}}
+  {{- if not $card }}{{ errorf "storyImage %q not found in %s" . $p.RelPermalink }}{{ end -}}
+{{- end -}}
+{{- if and $src (not $card) -}}
   {{- $w := 1080 -}}
   {{- $top := 200 -}}
   {{- $field := "#1d1915" -}}

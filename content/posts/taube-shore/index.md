@@ -11,6 +11,8 @@ featuredImageAlt: "Two paintings blended into one: a young woman in a kerchief o
 seo:
   images:
     - taube-shore-cover.jpg
+storyShare: true
+storyImage: taube-shore-story.jpg
 categories:
   - Heritage & Identity
 tags:

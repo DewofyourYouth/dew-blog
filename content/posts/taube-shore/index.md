@@ -5,6 +5,7 @@ series:
   - shore-saranduk
 series_order: 13
 date: 2026-12-23T16:43:57+02:00
+lastmod: 2026-12-23T17:42:03+02:00
 draft: false
 featuredImage: taube-shore-cover.jpg
 featuredImageAlt: "Two paintings blended into one: a young woman in a kerchief on a lane of thatched houses, and the same woman, older, on a snowy street of wooden three-decker houses. Handwritten Hebrew from an 1888 marriage ledger lies over the first, and a 1938 newspaper notice headed Golden Anniversary Observed by Shores over the second."
@@ -25,6 +26,10 @@ tags:
 summary: "My great-great-grandmother is remembered as quiet. For her 73rd yahrzeit: what the records say, what the family says, and 32 faces I need help naming."
 description: "The life of Taube (Tillie) Beresovsky Shore, from Mokra Kaligorka to Providence: marriage and ship records, a 1938 anniversary notice, family legends, and a numbered 1935 Seder photo to identify."
 ---
+
+{{< admonition type="note" title="A month early, on purpose" >}}
+Taube's yahrzeit, the anniversary of her death, is January 23. I'm putting this up now so that there's time to hear from the family before then. If you know something about Taube, or you're good with old faces, [this is what I'm looking for](#who-is-number-6).
+{{< /admonition >}}
 
 In Rabbi Shmaria Shore's notes on our family, there are pages about my great-great-grandfather, Sam Shore. He lifts horses. He cheats at chess. He sneaks out of the hospital to go to the dog races.
 
@@ -139,6 +144,14 @@ They got married again! Fifty years after a ledger in Kaligorka called her "the 
 
 Every record I had of her until now was the kind that somebody has to fill out: a ledger, a list, a manifest, a petition, a stone. This is the first one where people are celebrating.
 
+And here is one where she's in charge. In 1996, the *Rhode Island Jewish Historical Notes* marked the hundredth anniversary of Sons of Jacob, the synagogue at the corner of Douglas Avenue and Orms Street. It lists the presidents of the congregation, and Sam is one of them. Then it gets to the women:
+
+{{< image src="sons-of-jacob-1996.jpg" alt="A printed paragraph listing the presidents of Congregation Sons of Jacob, including Sam Shore, and then the founders of its Sisterhood, beginning with Tillie Shore, president." caption="Rhode Island Jewish Historical Notes, November 1996." >}}
+
+"The founders of the Sisterhood were Tillie Shore, president," and then fifteen more names.[^sisterhood]
+
+So the quiet one, who never spoke English well, helped found the Sisterhood and was its president. It doesn't say when, or what they did, or whether she ever had to raise her voice to run a meeting. But if your grandmother was a Primack, a Resnick or a Dickens from the North End of Providence, she may have known Tillie.
+
 Sam died in 1944. She outlived him by almost ten years, and I know nothing about them.
 
 ## What the family tells
@@ -204,4 +217,5 @@ May her {{< tooltip term="neshama" def="Hebrew for soul." >}} have an {{< toolti
 
 [^boren]: [*The Jewish Herald*, January 25, 1946](https://rijha.org/wp-content/uploads/voiceandherald/volumes-1946/The%20Jewish%20Herald%20-%2001.25.1946.pdf), p. 2. It gives his age as 74. His death certificate has him born in 1875, which would make him 70. The 1875 list from Mokra Kaligorka has a Duvid, son of Avrum Yudko, who is already 6. The obituary lands right in between, which is about as much help as I've come to expect.
 [^herald]: [*The Jewish Herald*, September 16, 1938](https://rijha.org/wp-content/uploads/voiceandherald/1938/1938-9-16.pdf), p. 6, digitized by the Rhode Island Jewish Historical Association.
+[^sisterhood]: "Congregation Sons of Jacob Synagogue: 100th Anniversary, 1996," *Rhode Island Jewish Historical Notes*, vol. 12, no. 2 (November 1996), p. 238. The editor says that it was compiled from the synagogue's 50th anniversary book, from 1946, and a handout from 1996. Tillie was still alive in 1946. I haven't seen that book, and I would love to.
 [^taanit]: [Taanit 5b](https://www.sefaria.org/Taanit.5b)–6a. The translations are mine.

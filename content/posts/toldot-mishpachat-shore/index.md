@@ -4,6 +4,7 @@ series:
   - shore-saranduk
 series_order: 12
 date: 2024-08-30T14:34:39+03:00
+lastmod: 2026-12-23T17:42:03+02:00
 draft: false
 direction: rtl
 summary: "סקירת מקורות ושושלת משפחת שור/סרנדוק מטולנה והעליות לארה\"ב."
@@ -114,6 +115,10 @@ featuredImage: papercut.jpg
 שמריה שור, בנו הבכור של חיים הערש, הנודע בשם [[Sam Shore]] בארה״ב, נולד בשנת 1868 בעיר טולנה. היה שומר שבת ודתי, אפילו בארה״ב. גם היה לו כנראה, אישיות מאיימת. האזכרה ה80 שלו היתה בז׳ אייר בשנה הזאת (תשפ״ד).
 
 על פי **אבי מורי** שליט״א, שמריה היה הנשיא הראשון של בית הכנסת [בני יעקב](https://www.sonsofjacobsynagogue.net/) בפרובידנס, רוד איילנד, ואף בניו שילמו עבור בניית הבניין. היא קיימת היום בפרובידנס, ונחשבת [כאתר היסטורי](https://preservation.ri.gov/sites/g/files/xkgbur406/files/pdfs_zips_downloads/national_pdfs/providence/prov_douglas-avenue-29_sons-of-jacob-synagogue.pdf). אני זוכר בילדותי ששמו מופיע בצורה בולטת בהרבה במקומות בבית הכנסת שם.
+
+{{< admonition type="note" title="נוסף בדצמבר 2026" open="true" >}}
+בגיליון נובמבר 1996 של כתב העת [Rhode Island Jewish Historical Notes](/post/taube-shore/#tillie-of-orms-street) מופיעה רשימת נשיאי בית הכנסת. הראשון בה הוא William Elowitz, ו-Sam Shore הוא השם האחד־עשר. כלומר, שמריה אכן היה נשיא, אבל לפי הרשימה הזאת לא הראשון. באותו עמוד טילי (טויבע) מופיעה כאחת ממייסדות אגודת הנשים של בית הכנסת וכנשיאתה.
+{{< /admonition >}}
 
 הוא הקים גמ״ח להלוואות חינמיות ומקלט חינם ליהודים חסרי בית.
 

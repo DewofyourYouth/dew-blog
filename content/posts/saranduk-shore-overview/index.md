@@ -6,6 +6,7 @@ series:
   - shore-saranduk
 series_order: 1
 date: 2026-04-21T00:00:00+03:00
+lastmod: 2026-12-23T17:42:03+02:00
 draft: false
 categories:
   - Heritage & Identity
@@ -166,6 +167,10 @@ In Providence, Sam became a central figure in the immigrant Jewish community:
 - First president of **Sons of Jacob Synagogue** — now a protected historical landmark on Douglas Avenue, Providence.
 - Founded the **Hebrew Free Loan Society** and the **Hebrew Free Sheltering Center** in Providence.
 - A folk artist: he painted the **fresco at Sons of Jacob Synagogue** and created **paper cuttings**, several of which are preserved at the **Museum of Fine Arts in Boston**.
+
+{{< admonition type="note" title="Added in December 2026" open="true" >}}
+The November 1996 issue of the *[Rhode Island Jewish Historical Notes](/post/taube-shore/#tillie-of-orms-street)* has a list of the presidents of Sons of Jacob. It begins with William Elowitz, and Sam Shore is the eleventh name on it. So he was president, but going by that list, not the first. The same page names Tillie as a founder and the president of the Sisterhood.
+{{< /admonition >}}
 
 He died April 30, 1944. Tillie died January 19, 1954 (Tu b'Shvat). Both are buried at Lincoln Park Cemetery. They had seven children, including **Samuel Oscar (Asher) Shore** — the primary conduit for family oral tradition that eventually reached Ruth Mondlick and shaped much of this research.
 

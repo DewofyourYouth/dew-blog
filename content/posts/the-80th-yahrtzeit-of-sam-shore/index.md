@@ -6,6 +6,7 @@ series_order: 8
 aliases:
   - "/post/the-80th-yahrtzeit-of-sam-shore/"
 date: 2024-05-14T12:27:47+03:00
+lastmod: 2026-12-23T17:42:03+02:00
 draft: false
 featuredImage: samShore.png
 summary: Marking Shmariahu (Sam) Shore’s 80th yahrtzeit with family recollections, community leadership, and sources on his Providence life and legacy.
@@ -47,6 +48,10 @@ My father tells me that he was the first president of [Sons of Jacob Synagogue](
 An Orthodox Synagogue, Sons of Jacob is now a [protected historical site](https://preservation.ri.gov/sites/g/files/xkgbur406/files/pdfs_zips_downloads/national_pdfs/providence/prov_douglas-avenue-29_sons-of-jacob-synagogue.pdf).
 He also said that his sons financed the building. 
 Personally, I remember going to Sons of Jacob as a child and seeing his name displayed prominently in various places, although I don't remember all the details.
+
+{{< admonition type="note" title="Added in December 2026" open="true" >}}
+The November 1996 issue of the *[Rhode Island Jewish Historical Notes](/post/taube-shore/#tillie-of-orms-street)* has a list of the presidents of Sons of Jacob. It begins with William Elowitz, and Sam Shore is the eleventh name on it. So he was president, but going by that list, not the first. The same page names Tillie as a founder and the president of the Sisterhood.
+{{< /admonition >}}
 
 He also had an entrepreneurial spirit. 
 He was a colorful personality and was often cast as protagonist in tall tales about great strength and somewhat unchecked aggression. 

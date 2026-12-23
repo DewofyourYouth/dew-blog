@@ -4,6 +4,7 @@ series:
   - shore-saranduk
 series_order: 9
 date: 2026-04-23T20:11:34+03:00
+lastmod: 2026-12-23T17:42:03+02:00
 draft: false
 categories:
   - Heritage & Identity
@@ -29,6 +30,10 @@ president of Sons of Jacob Synagogue, his founding of the Hebrew Free Loan Socie
 the Hebrew Free Sheltering Center in Providence, his frescoes and paper cuttings, and the
 tall tales (some more plausible than others) that followed him through family memory. For a
 fuller picture of who he was, I’d point you there first.
+
+{{< admonition type="note" title="Added in December 2026" open="true" >}}
+The November 1996 issue of the *[Rhode Island Jewish Historical Notes](/post/taube-shore/#tillie-of-orms-street)* has a list of the presidents of Sons of Jacob. It begins with William Elowitz, and Sam Shore is the eleventh name on it. So he was president, but going by that list, not the first. The same page names Tillie as a founder and the president of the Sisterhood.
+{{< /admonition >}}
 
 This year I want to add something new. Earlier today, right before his yahrtzeit — I received
 a story I hadn’t heard before.

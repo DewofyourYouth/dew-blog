@@ -119,7 +119,7 @@ His wife was quiet, he was completely dominant.
 
 Shmari taught Tzivia to smoke (he rolled his own).
 
-> **_Jacob Note_** - Who was Tzivia? Perhaps his wife Taube.
+> **_Jacob Note_** - Who was Tzivia? Probably his granddaughter Celia Fishbein, whose Hebrew name Rabbi Shmaria gives elsewhere in his notes as Tsviya.
 
 Chess: if he saw that he was about to lose, he would give a whack on the table….. or take some pieces out from his shirt! _good idea._
 
@@ -153,7 +153,7 @@ Seems a lot of Shmarya's notes are based on the testimonies of Barrie Shore My f
 
 My father grew up around his grandfather, Samuel Oscar Shore, regarding his great grandfather, Sam Shore, he told me: “I heard a lot of nonsense stories (about Sam Shore) that my grandfather (Samuel Oscar Shore) dismissed.”
 
-Record of _Shmarya_ and _Taube_’s wedding in {{< tooltip term="Talne" key="talne" >}} from the community ledger in Cherkassy: ![Record of wedding](ShmaryaToiyba.png) ![Hebrew close up](ShmaryaToibaHeb.png)
+Record of _Shmarya_ and _Taube_’s wedding in Mokra Kaligorka, from the community ledger in Cherkassy: ![Record of wedding](ShmaryaToiyba.png) ![Hebrew close up](ShmaryaToibaHeb.png)
 
 
 

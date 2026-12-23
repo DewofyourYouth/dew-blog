@@ -51,7 +51,7 @@ The census data says:
 
 ### The Gerty Ship Manifest
 
-We see in the manifest of the S.S. Gerty, a ship sailing from Triest, August 18th, 1904 and arriving in NY on September 6th, 1904 - a passenger by the name of Chaim Hersch Saranduk - along with a whole bunch of other passengers with the same last name.
+We see in the manifest of the S.S. Gerty, a ship sailing from Triest, August 12th, 1904 and arriving in NY on September 6th, 1904 - a passenger by the name of Chaim Hersch Saranduk - along with a whole bunch of other passengers with the same last name.
 
 The relevant manifest data:
 

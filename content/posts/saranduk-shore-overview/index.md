@@ -45,7 +45,7 @@ The primary documentary sources were:
 6. **Tombstone inscriptions** — Usually found on findagrave.com.
 7. **Aunt Ruth's notes**, made available by her son David Mondlick.
 8. **Rabbi Shmaria Shore's notes**, from research he conducted approximately 40 years ago.
-9. **Nordine Ginsburg**, who was instrumental for my research on her great-grandparents Philip and Netty (Saranduk) Shore.
+9. **Norine Ginsburg**, who was instrumental for my research on her great-grandparents Philip and Netty (Saranduk) Shore.
 10. Various long-lost relatives found on platforms such as FamilySearch and MyHeritage.
 
 ---
@@ -54,7 +54,7 @@ The primary documentary sources were:
 
 As a family that emigrated from Ukraine to America, the central challenge was matching people across the Atlantic — mapping individuals found in American records to individuals found in Ukrainian records.
 
-The starting point was the passenger manifest of the ship they arrived on: the **S.S. Gerty**, which sailed from Trieste on August 18, 1904, and arrived in New York on September 6, 1904. Three generations of Saranduks were traveling on the same ship, which gave us a great deal to work with.
+The starting point was the passenger manifest of the ship they arrived on: the **S.S. Gerty**, which sailed from Trieste on August 12, 1904, and arrived in New York on September 6, 1904. Three generations of Saranduks were traveling on the same ship, which gave us a great deal to work with.
 
 The manifest listed **Chaim Hersch Saranduk** (age 55), his wife **Sura** (age 50), a married daughter-in-law **Beila**, and daughters **Rosa** and **Pessie** — all bound for Buffalo, NY. On the same manifest, his son **Schmarje** (Sam Shore, age 38) and wife **Tube** (Tillie, age 33) traveled with their six young children, bound for Providence, RI.
 
@@ -146,7 +146,7 @@ They arrived on the S.S. Gerty in 1904. Hyman initially headed to Buffalo (to jo
 {{< image src="tillieShore.png" caption="Tillie (Taube Beresovsky) Shore" >}}
 {{</ img-gallery >}}
 
-**Sam Shore** (Shmariahu, b. March 10, 1868, Talne) was the eldest son of Hyman and Sarah. The Cherkassy Church Books provided a key finding: his marriage to **Taube (Tillie) Beresovsky** was recorded on **August 17, 1888** in Talne. The Hebrew record names him *Shmaria ben Chaim Tzvi* and her *Toyba bat Avraham Yudel Beresowsky* — the most direct documentary link between his Hebrew name and his secular identity.
+**Sam Shore** (Shmariahu, b. March 10, 1868, Talne) was the eldest son of Hyman and Sarah. The Cherkassy Church Books provided a key finding: his marriage to **Taube (Tillie) Beresovsky** was recorded on **August 17, 1888** in Mokra Kaligorka, her home town. The Hebrew record names him *Shmaria ben Chaim Tzvi* and her *Toyba bat Avraham Yudel Beresowsky* — the most direct documentary link between his Hebrew name and his secular identity.
 
 {{< img-gallery >}}
 {{< image src="shmarya-tuba-wedding.jpg" caption="Cherkassy Church Book: marriage of Shmaria and Taube, August 1888" >}}
@@ -159,7 +159,7 @@ They arrived on the S.S. Gerty in 1904. Hyman initially headed to Buffalo (to jo
 {{< image src="passover-seder.jpeg" caption="Shore family Passover seder. Sam & Tillie with their children and grandchildren." >}}
 {{</ img-gallery >}}
 
-**[Tillie](/post/tillie-beresovsky-shore-71st-yahrzeit)** was born August 1, 1871, and came from the Katerynopil / Mokra Kaligorka area, a few hours from Talne. Her father Avraham Edel ran a tavern. A persistent family legend — recorded independently in both Rabbi Shmaria Shore's notes and Aunt Ruth's notes — holds that her mother **died on the boat to America** rather than eat non-kosher food, and that her body was brought to Israel for burial.
+**[Tillie](/post/tillie-beresovsky-shore-71st-yahrzeit)** was born August 1, 1871, and came from the Katerynopil / Mokra Kaligorka area, a few hours from Talne. Her father was Avraham Edel. A persistent family legend — recorded independently in both Rabbi Shmaria Shore's notes and Aunt Ruth's notes — holds that her mother **died on the boat to America** rather than eat non-kosher food, and that her body was brought to Israel for burial.
 
 In Providence, Sam became a central figure in the immigrant Jewish community:
 
@@ -187,7 +187,7 @@ He died April 30, 1944. Tillie died January 19, 1954 (Tu b'Shvat). Both are buri
 {{< image src="clara.jpg" caption="Clara (Irene) Shore Roth, eldest daughter of Philip and Netty" >}}
 {{</ img-gallery >}}
 
-Philip and Netty emigrated from **Katerynopil**, arriving in New York on the **S.S. Majestic in 1926** — more than twenty years after the Hyman Shore branch. According to family oral history passed down by their granddaughter Nordine Ginsburg, they had two leather shops and the daughters had private tutors — unusual for girls at the time. When the Bolsheviks raided their town, the family fled with little more than the clothes on their backs, went first to France, and then Philip came to America ahead of the family to find work and housing before bringing them over.
+Philip and Netty emigrated from **Katerynopil**, arriving in New York on the **S.S. Majestic in 1926** — more than twenty years after the Hyman Shore branch. According to family oral history passed down by their great-granddaughter Norine Ginsburg, they had two leather shops and the daughters had private tutors — unusual for girls at the time. When the Bolsheviks raided their town, the family fled with little more than the clothes on their backs, went first to France, and then Philip came to America ahead of the family to find work and housing before bringing them over.
 
 Philip and Netty's **{{< tooltip term="naturalization" key="naturalization" >}} papers** are one of the few places where the surname change from Saranduk to Shore is **made explicit in writing**. The birth record of their oldest daughter **Clara** (later Irene Shore Roth) in the Cherkassy Church Books names her father as *Pinkhas ben Moshe Yaakov Saranduk* — directly connecting the Katerynopil branch to the Ukrainian census records. Philip is buried at Lincoln Park Cemetery with the Hebrew inscription *ר׳ פינא ב״ר משה יעקב שאהר*, confirming the Moshe Yankel link.
 

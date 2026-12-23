@@ -22,7 +22,7 @@ tags:
 ### Quick Facts
 | Key        | Value                                              |
 | --------   | ----------------------------------------------     |
-| Parents    | Avraham Edel Beresowsky, Rachel Bockman            |
+| Parents    | Avraham Edel Beresowsky, probably Rachel Bockman   |
 | Birth      | August 1st, 1871                                   |
 | Birthplace | Kalniboloto (Katerynopil)  / Mokra Kaligorka       |
 | Spouse     | [Sam Shore](/post/the-80th-yahrtzeit-of-shmariahu-shore) |
@@ -35,7 +35,7 @@ tags:
 {{< mermaid >}}
 flowchart TB;
   AEB[Avraham Edel Beresowsky] --> mAR((❤️))
-  RB[Rachel Bockman] --> mAR((❤️))
+  RB["Rachel Bockman (?)"] --> mAR((❤️))
   mAR --> TB((Taube - Tillie Beresowsky))
 
   CSS[Chaim Svi Saranduk] --> mCSTB((❤️))
@@ -86,11 +86,11 @@ _NOTE: On Bessie Fishbein's tombstone, it says she was born July 8th 1889. This 
 
 #### Taube's Parents
 
-Shmaria's notes reference mention that Taube's parents were divorced. He says that here father Avrum Edel ran a tavern, and "died from a shot of whiskey". He also references a family legend that Tillie's mother died on the boat on the way to America because she wouldn’t eat non kosher food. According to the legend, she was then thrown off the boat with a note stating that the body was that of a Jewish woman and a request to whoever finds her to bury her in Israel. The story goes on to claim that they later "received a note" confirming the body was found and sent to Israel for burial. I have heard this story in various forms before from my father and Auth Ruth.
+Shmaria's notes reference mention that Taube's parents were divorced. The death certificate of her brother David (image below) names his mother as Rachel Bockman, so that was probably Taube's mother's name as well, although the notes also say that their father married twice. Shmaria also references a family legend that Tillie's mother died on the boat on the way to America because she wouldn’t eat non kosher food. According to the legend, she was then thrown off the boat with a note stating that the body was that of a Jewish woman and a request to whoever finds her to bury her in Israel. The story goes on to claim that they later "received a note" confirming the body was found and sent to Israel for burial. I have heard this story in various forms before from my father and Auth Ruth.
 
 ### Accounts of Taube
 
-While there is quite a few accounts of Shmaria - I've heard very few accounts of Taube. My father told me, and it appears in Shmaria's notes, as well as in Aunt Ruth's notes (a record of an email from Barrie Shore), that her sons hired an old Jewish man to live with Shmaria and Taube and play gin rummy with Shmaria so that he wouldn't wake up Taube. In Aunt Ruth's writings she writes that she spoke in Yiddish and didn't speak English well at all. In Shmaria's notes he writes that Shmaria taught Taube to roll cigarettes and used to take her out dancing. 
+While there is quite a few accounts of Shmaria - I've heard very few accounts of Taube. My father told me, and it appears in Shmaria's notes, as well as in Aunt Ruth's notes (a record of an email from Barrie Shore), that her sons hired an old Jewish man to live with Shmaria and Taube and play gin rummy with Shmaria so that he wouldn't wake up Taube. In Aunt Ruth's writings she writes that she spoke in Yiddish and didn't speak English well at all. In Shmaria's notes he writes that Shmaria used to go with "Tova", who is probably Taube, to nightclubs and wrestling matches. 
 
 May her _neshama_ have an _aliyah!_ (May her soul be elevated!)
 

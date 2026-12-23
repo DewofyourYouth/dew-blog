@@ -46,13 +46,13 @@ The oldest Saranduk we know to have emigrated from Russia (present day Ukraine) 
 
 The earliest document we have from Khaim Hersch is a 1858 Russian census document (shown in gallery below). I referenced this document before in [this post](https://www.jacob-shore.com/post/shore-family). It says he was the son of Arvum (35) son of Khaim Saranduk. His mother’s name is Khaya (32). He is 9 years old and has a 6 year old brother named Moshe Yankel. He lives in Talne Ukraine. This puts the birth year of Khaim Hersch at approximately 1849.
 
-The next document I’ve found that he appears on is a record of his oldest known Shmarya (23) son of Khaim Hersch Saranduk to a Taube (18) daughter of Avraham Yudel Beresowsky. The event was to occur on August 18th, 1888. The document is referenced in [this post](https://www.jacob-shore.com/post/saranduk-iii).
+The next document I’ve found that he appears on is a record of his oldest known Shmarya (23) son of Khaim Hersch Saranduk to a Taube (18) daughter of Avraham Yudel Beresowsky. The event was to occur on August 17th, 1888. The document is referenced in [this post](https://www.jacob-shore.com/post/saranduk-iii).
 
 Based on this, we can see that Khaim Hersch got married relatively young. He was apparently only 16 when he has his first child.
 
 The next time he appears, it is on a ship manifest (shown in gallery below). The S.S. Gerty, in 1904. He is listed as being 55. His destination is listed as Buffalo, New York. He is traveling with two married women. His wife, Sura Saranduk , age 50, and Beila Saranduk, 30, the wife of his son Wolf Saranduk, who had emigrated two years earlier in 1902 and had taken up residence in Buffalo.
 
-Shmarya’s (spelled Schmarje) family is also listed on the manifest, but their destination is listed as Providence, RI. Their contact there is listed as D. Berecowski. Taube’s uncle. Taube Saranduk (spelled Tube) is listed as being 33. Shmarya is listed as being 38.
+Shmarya’s (spelled Schmarje) family is also listed on the manifest, but their destination is listed as Providence, RI. Their contact there is listed as D. Berecowski, Taube’s brother David. Taube Saranduk (spelled Tube) is listed as being 33. Shmarya is listed as being 38.
 
 Regarding Hyman’s wife Sarah (Sura), her death certificate (shown in gallery below) lists her parent’s names as Allie and Bessia Mamorofsky. From her tombstone (shown in gallery below) we know her father’s Hebrew name was Eliyahu. Her death certificate claims she was 61 years old at time of death on June 4, 1921. This would put date of birth sometime around 1860. This is not only inconsistent with the manifest record on the Gerty which has her as 50 years old in 1904 ( having her born in 1954), but I’m also pretty certain it’s biologically impossible to have a child at the age of 8 ( her oldest son Shmarya was born in 1968 ). 🤷‍♂️
 

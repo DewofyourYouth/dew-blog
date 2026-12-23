@@ -34,19 +34,56 @@ Her name was Taube. In America they called her Tillie. She died on Tu BiShvat, t
 
 She was born around 1871 in or near Mokra Kaligorka, a {{< tooltip term="shtetl" key="shtetl" >}} in what is now central Ukraine. (The family also remembered the name Kalibalot, which is what Jews called nearby Katerynopil. I went through the geography [last time](/post/tillie-beresovsky-shore-71st-yahrzeit/).) Her father was Avraham Yudel, or Avraham Idel, Beresovsky. Her mother was probably Rachel Bockman. That's the name on the death certificate of Taube's brother David, but Shmaria's notes say that their father married twice, so I can't be certain that David's mother was also hers.
 
+{{< image src="david-boren-parents-1946.jpg" alt="Lines from a Rhode Island death certificate giving the father's name as Abraham Edel Boren and the mother's maiden name as Rachel Bockman, both born in Russia." caption="From David Boren's death certificate, 1946." >}}
+
 The first time I can find her in a record, she is getting married.
 
 {{< image src="marriage-1888.jpg" alt="A two-page ledger of marriages from 1888, in Russian on the left and in Hebrew letters on the right." caption="The marriage ledger, 1888. Shmaria and Toybe are entry number 3." >}}
 
 The ledger says that Shmaria, son of Chaim Hersh Saranduk, of {{< tooltip term="Talne" key="talne" >}}, a bachelor of 23, married the maiden Toybe, daughter of Avraham Yudel Borisovsky, of Kaligorka. She was 18. The date was the 22nd of {{< tooltip term="Elul" key="elul" >}}, 5648, which was August 29, 1888. (The ledger says August 17, because Russia was still on the old calendar.)
 
-Their daughter Pessi, later Bessie Fishbein, was born in Kaligorka the following July. By 1897 they were in Talne with three children, living with Shmaria's grandparents, Avrum and Chaya, who were in their seventies.
+{{< img-gallery >}}
+{{< image src="marriage-1888-hebrew.jpg" alt="Close-up of the Hebrew side of the marriage entry for Shmaria Saranduk and Toybe." caption="The Hebrew side. Her name, טויבע, is in the fourth line." >}}
+{{< image src="marriage-1888-russian.jpg" alt="Close-up of the Russian side of the same marriage entry." caption="The Russian side. There she is Тойбой (“with Toyba”), with a hole through the first letter." >}}
+{{</ img-gallery >}}
 
-I also have a new witness for where she came from: her husband. When Sam petitioned for American citizenship in 1909, he had to say where his wife was born. The clerk wrote "Kolerka."
+Their daughter Pessi, later Bessie Fishbein, was born in Kaligorka the following summer. The birth register has her on July 1, 1889 (July 13 on our calendar), daughter of Shmaria, son of Chaim Tzvi Saranduk, of Talne, and of Toybe.
 
-{{< image src="petition-1909.jpg" alt="Handwritten lines from a 1909 petition for naturalization, naming Sam's wife as Tube Shore, born in Kolerka, Russia, and listing seven children." caption="From Sam's petition for naturalization, 1909." >}}
+{{< image src="pessi-birth-1889.jpg" alt="A two-page register of births from 1889, in Russian on the left and in Hebrew letters on the right." caption="The birth register, 1889. Pessi is the last entry, number 13." >}}
 
-There's no such place on the map. But JewishGen, the Jewish genealogy database, [lists "Kalerka"](https://cdp.jewishgen.org/eastern-europe/ukraine/mokra-kayhirka-cherkasy-oblast-morkakaligorka-kalihorka-mokra-modraya-malihorka-mokraja-kalagirks-kalerka) as another name for Mokra Kaligorka. I think that what we have here is a Providence clerk writing down what a man from Talne called his wife's town.
+{{< image src="pessi-birth-1889-hebrew.jpg" alt="Close-up of the Hebrew side of Pessi Saranduk's birth entry." caption="Pessi's entry. Her mother's name, טויבע, is at the bottom." >}}
+
+By 1897 they were in Talne with three children, living with Shmaria's grandparents, Avrum and Chaya, who were in their seventies.
+
+{{< admonition type="info" title="The lists: Kaligorka in 1875, Talne in 1897" open="false" >}}
+**Mokra Kaligorka, 1875.** Taube isn't on [this one](https://www.jewishgen.org/databases/glue_s2.php?test=Y&rec=668804e1-5ba5-4884-b98a-263691a3f226_1342888), but I think that this is her father, and that Duvid is her brother David.
+
+| Name                    | Relation | Age |
+| ----------------------- | -------- | --- |
+| Avrum Yudko Borisovskiy | Head     | 43  |
+| Ioizip                  | Son      | 10  |
+| Moshko                  | Son      | 8   |
+| Duvid                   | Son      | 6   |
+
+**Talne, 1897.** Taube is Tuba, daughter of Avrum Yudko. The list calls her a granddaughter, though she was the grandson's wife.
+
+| Name           | Relation        | Age |
+| -------------- | --------------- | --- |
+| Avrum Saranduk | Head            | 75  |
+| Khaya          | Wife            | 70  |
+| Shmariy        | Grandson        | 28  |
+| **Tuba**       | "Granddaughter" | 25  |
+| Peysya         | Relative        | 8   |
+| Duvid Leyb     | Relative        | 4   |
+| Volko          | Relative        | 6 months |
+| Khana Pysenko  | Sister          | 65  |
+{{< /admonition >}}
+
+So we already knew that Taube came from Kaligorka. The ledger says so, the wedding was there, and so was Pessi's birth. But we also have it from her husband. When Sam petitioned for American citizenship in 1909, he had to say where his wife was born, and the clerk wrote "Kolerka." He wrote the same thing for Pessi.
+
+{{< image src="petition-1909.jpg" alt="Handwritten lines from a 1909 petition for naturalization, naming Sam's wife as Tube Shore, born in Kolerka, Russia, and listing seven children." caption="From Sam's petition for naturalization, 1909. ([The whole page](petition-1909-full.jpg))" >}}
+
+There's no Kolerka on the map. But JewishGen, the Jewish genealogy database, [lists "Kalerka"](https://cdp.jewishgen.org/eastern-europe/ukraine/mokra-kayhirka-cherkasy-oblast-morkakaligorka-kalihorka-mokra-modraya-malihorka-mokraja-kalagirks-kalerka) as another name for Mokra Kaligorka. I think that what we have here is a Providence clerk writing down what a man from Talne called his wife's town.
 
 ## Did they come twice?
 
@@ -68,7 +105,7 @@ So for now, a sentence is all he has. I'd like to find him more than that.
 
 What we can document is the second trip, if it was the second. On August 12, 1904, the S.S. Gerty sailed from Trieste with [three generations of Saranduks](/post/the-saranduk-shore-family-an-overview/) on board.
 
-{{< image src="gerty-manifest-1904.jpg" alt="A strip of the handwritten 1904 passenger manifest listing Schmarje, Tube and their six children." caption="The S.S. Gerty, 1904. Taube is on the second line of the family." >}}
+{{< image src="gerty-manifest-1904.jpg" alt="A strip of the handwritten 1904 passenger manifest listing Schmarje, Tube and their six children." caption="The S.S. Gerty, 1904. Taube is on the second line of the family. ([The whole page](gerty-manifest-1904-full.jpg))" >}}
 
 Taube is listed as "Tube," 33 years old, able to read and write. She had six children with her. Pessi was the oldest. The youngest was Yankel, later Jacob. I have three different birthdays for him, all between June 25 and July 7 of that year. Whichever one is right, Taube got on that ship with a baby who was no more than seven weeks old. They landed in New York on September 6.
 

@@ -1,6 +1,7 @@
 {{- /* One Hebrew line set large as a card, with its translation beneath.
-     {{< hebrew-line icon="tree" translation="Tree, tree, with what shall I bless you?" >}}אִילָן אִילָן{{< /hebrew-line >}}
+     {{< hebrew-line icon="tree" translation="Tree, tree, with what shall I bless you?" cite="Taanit 5b" >}}אִילָן אִילָן{{< /hebrew-line >}}
      `icon` names an SVG in assets/icons/refrain/ (optional).
+     `cite` says who is speaking and where it's from (markdown, optional).
      Styles in overrides/_hebrew-line.scss. */ -}}
 <figure class="hebrew-line">
   {{- with .Get "icon" -}}
@@ -12,9 +13,12 @@
     {{- end -}}
   {{- end }}
   <blockquote class="hebrew-line-quote">
-    <p class="hebrew-line-he" lang="he" dir="rtl">{{ .Inner | strings.TrimSpace }}</p>
+    <p class="hebrew-line-he" lang="he" dir="rtl"><span class="hebrew-line-mark">״</span>{{ .Inner | strings.TrimSpace }}<span class="hebrew-line-mark">״</span></p>
     {{- with .Get "translation" }}
-    <p class="hebrew-line-en">{{ . }}</p>
+    <p class="hebrew-line-en">“{{ . }}”</p>
     {{- end }}
   </blockquote>
+  {{- with .Get "cite" }}
+  <figcaption class="hebrew-line-cite">{{ . | markdownify }}</figcaption>
+  {{- end }}
 </figure>

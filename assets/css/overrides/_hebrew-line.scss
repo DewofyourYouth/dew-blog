@@ -55,6 +55,22 @@
   }
 }
 
+.single .content .hebrew-line-mark {
+  color: var(--doyy-accent);
+}
+
+.single .content .hebrew-line-cite {
+  margin-top: 0.9rem;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--doyy-muted);
+
+  &::before {
+    content: "— ";
+  }
+}
+
 .single .content .gematria {
   margin: 2.6rem 0 1.8rem;
   color: var(--doyy-ink);

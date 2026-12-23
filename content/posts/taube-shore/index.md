@@ -5,7 +5,7 @@ series:
   - shore-saranduk
 series_order: 13
 date: 2026-12-23T16:43:57+02:00
-lastmod: 2026-12-23T17:42:03+02:00
+lastmod: 2026-12-23T18:57:15+02:00
 draft: false
 featuredImage: taube-shore-cover.jpg
 featuredImageAlt: "Two paintings blended into one: a young woman in a kerchief on a lane of thatched houses, and the same woman, older, on a snowy street of wooden three-decker houses. Handwritten Hebrew from an 1888 marriage ledger lies over the first, and a 1938 newspaper notice headed Golden Anniversary Observed by Shores over the second."
@@ -134,7 +134,7 @@ In Providence, Sam sold fruit under a railroad bridge, helped build a synagogue,
 
 The best-attested story about her is really about cards. Sam liked to play in the middle of the night, and he would wake her up to do it. Their sons finally hired an old Jewish man to live in the house, so that when Sam woke up and shouted "Cards!" somebody else would have to get up. My father told me this one, and it's in Shmaria's notes and in an email from Barrie Shore, one of her grandsons. My father says to take Barrie's stories with a grain of salt, but this one comes from every direction.
 
-Shmaria's notes also say that Sam "would go with Tova to nightclubs, wrestling matches." I think that Tova is Taube. I can't prove it, because Sam also had a younger sister named Taube. But I hope it's her. I like to picture the quiet one at the wrestling.
+Shmaria's notes also say that Sam "would go with Tova to nightclubs, wrestling matches." I think that Tova is Taube. Sam also had a younger sister named Taube, so I can't be completely sure. But elsewhere in the same notes, my great-grandfather's mother is "Tova (Tillie)," so I like her chances. I like to picture the quiet one at the wrestling.
 
 And the notes mention, in passing, that their 50th wedding anniversary was at the Hillsgrove Country Club. It's the sort of detail you nod at and move on. Then I found this:
 
@@ -151,6 +151,16 @@ And here is one where she's in charge. In 1996, the *Rhode Island Jewish Histori
 "The founders of the Sisterhood were Tillie Shore, president," and then fifteen more names.[^sisterhood]
 
 So the quiet one, who never spoke English well, helped found the Sisterhood and was its president. It doesn't say when, or what they did, or whether she ever had to raise her voice to run a meeting. But if your grandmother was a Primack, a Resnick or a Dickens from the North End of Providence, she may have known Tillie.
+
+So how did the president of the Sisterhood come down to us as the quiet one? I think that Aunt Ruth answered that, in a note about something else. The 1920 census says that Jack, the baby from the Gerty, was born in New York. Ruth was trying to work out how a mistake like that gets made, and she wondered who had answered the door:
+
+> If it was Tillie, she spoke Yiddish and did not speak very good English. If she answered the questions, she could well have been confused about what they were asking her or the census takers may not have been able to understand what she said.[^ruth]
+
+Ruth knew her grandmother, but Ruth didn't speak Yiddish. Neither did her brother, my grandfather. I can't speak for all of the grandchildren, but the language they lived in was English. Sadly, they and their grandmother barely had a language in common.
+
+So think about what a grandchild is left with. There's an old lady who smiles at you, and maybe gives you a hug, and that's about as far as the conversation can go. Years later, somebody asks you what she was like. She was quiet, you say. She was sweet.
+
+Shmaria's notes don't say who called her quiet, so I can't prove that this is where it came from. But I would love to know what the women of the Sisterhood would have said.
 
 Sam died in 1944. She outlived him by almost ten years, and I know nothing about them.
 
@@ -175,11 +185,13 @@ Chaim was her father-in-law's name, so that part may just be a mistake. But *She
 
 ## Tree, tree
 
-There is a story in the {{< tooltip term="Talmud" key="talmud" >}} that people like to tell on Tu BiShvat. Rav Nachman and Rabbi Yitzchak have finished a meal together, and Rav Nachman asks for a blessing. Rabbi Yitzchak answers with a parable about a man crossing the desert, hungry, tired and thirsty, who finds a tree. Its fruit is sweet, its shade is pleasant, and a stream runs beneath it. He eats, he drinks, he rests. When it's time to leave, he says:
+There is a story in the {{< tooltip term="Talmud" key="talmud" >}} that people like to tell on Tu BiShvat. Rav Nachman and Rabbi Yitzchak have finished a meal together, and as they are about to part, Rav Nachman asks for a blessing. Rabbi Yitzchak answers him with a parable:
 
-{{< hebrew-line icon="tree" translation="Tree, tree, with what shall I bless you?" >}}אִילָן אִילָן, בַּמָּה אֲבָרֶכְךָ?{{< /hebrew-line >}}
+> To what is this similar? To a man who was walking in the desert, and he was hungry, tired and thirsty. And he found a tree whose fruit was sweet and whose shade was pleasant, and a stream of water ran beneath it. He ate from its fruit, drank from its water, and sat in its shade. And when he wanted to go, he said:
 
-The fruit is already sweet. The shade is already pleasant. The water is already there. So he says: may it be God's will that all the saplings planted from you be like you.[^taanit]
+{{< hebrew-line icon="tree" translation="Tree, tree, with what shall I bless you?" cite="The traveler to the tree, [Taanit 5b](https://www.sefaria.org/Taanit.5b)" >}}אִילָן אִילָן, בַּמָּה אֲבָרֶכְךָ?{{< /hebrew-line >}}
+
+> If I say to you that your fruit should be sweet, your fruit is already sweet. That your shade should be pleasant? Your shade is already pleasant. That a stream of water should run beneath you? A stream of water already runs beneath you. Rather: may it be God's will that all the saplings planted from you be like you.[^taanit]
 
 It's a beautiful blessing, and usually we read it from where the traveler is standing. He knows exactly what the tree is like. He has just eaten from it.
 
@@ -191,7 +203,7 @@ I have the paperwork. I have Taube's marriage, her ship, her stone. What I don't
 
 {{< gematria word="חכמה" >}}
 
-Seventy-three is the numerical value of the Hebrew word חכמה, *chochma*, wisdom. In Proverbs, it's said of the woman of valor: פִּיהָ פָּתְחָה בְחָכְמָה, "she opens her mouth with wisdom" (31:26). I have been looking for years, and I don't have a single sentence that Taube said. Maybe she really was quiet. Or maybe she was married to a man who made a better story, and nobody wrote hers down.
+Seventy-three is the numerical value of the Hebrew word חכמה, *chochma*, wisdom. In Proverbs, it's said of the woman of valor: פִּיהָ פָּתְחָה בְחָכְמָה, "she opens her mouth with wisdom" (31:26). I have been looking for years, and I don't have a single sentence that Taube said. Maybe she really was quiet. Maybe she was married to a man who made a better story, and nobody wrote hers down. Or maybe she had plenty to say, and she said it in Yiddish.
 
 ## Who is number 6?
 
@@ -218,4 +230,5 @@ May her {{< tooltip term="neshama" def="Hebrew for soul." >}} have an {{< toolti
 [^boren]: [*The Jewish Herald*, January 25, 1946](https://rijha.org/wp-content/uploads/voiceandherald/volumes-1946/The%20Jewish%20Herald%20-%2001.25.1946.pdf), p. 2. It gives his age as 74. His death certificate has him born in 1875, which would make him 70. The 1875 list from Mokra Kaligorka has a Duvid, son of Avrum Yudko, who is already 6. The obituary lands right in between, which is about as much help as I've come to expect.
 [^herald]: [*The Jewish Herald*, September 16, 1938](https://rijha.org/wp-content/uploads/voiceandherald/1938/1938-9-16.pdf), p. 6, digitized by the Rhode Island Jewish Historical Association.
 [^sisterhood]: "Congregation Sons of Jacob Synagogue: 100th Anniversary, 1996," *Rhode Island Jewish Historical Notes*, vol. 12, no. 2 (November 1996), p. 238. The editor says that it was compiled from the synagogue's 50th anniversary book, from 1946, and a handout from 1996. Tillie was still alive in 1946. I haven't seen that book, and I would love to.
+[^ruth]: From Ruth Shore Mondlick's family history document, which her son David sent me in November 2023. She was careful to say that we don't know who answered the door, and that it could just as well have been one of the sons.
 [^taanit]: [Taanit 5b](https://www.sefaria.org/Taanit.5b)–6a. The translations are mine.

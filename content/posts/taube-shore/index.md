@@ -51,7 +51,9 @@ Their daughter Pessi, later Bessie Fishbein, was born in Kaligorka the following
 
 {{< image src="pessi-birth-1889.jpg" alt="A two-page register of births from 1889, in Russian on the left and in Hebrew letters on the right." caption="The birth register, 1889. Pessi is the last entry, number 13." >}}
 
-{{< image src="pessi-birth-1889-hebrew.jpg" alt="Close-up of the Hebrew side of Pessi Saranduk's birth entry." caption="Pessi's entry. Her mother's name, טויבע, is at the bottom." >}}
+{{< image src="pessi-birth-1889-russian.jpg" alt="Close-up of the Russian side of Pessi Saranduk's birth entry." caption="Pessi's entry in Russian: дочь (daughter), Песи. Her mother's name, Тойба, is at the bottom." >}}
+
+{{< image src="pessi-birth-1889-hebrew.jpg" alt="Close-up of the Hebrew side of Pessi Saranduk's birth entry." caption="The same entry in Hebrew letters. Her mother's name, טויבע, is at the bottom." >}}
 
 By 1897 they were in Talne with three children, living with Shmaria's grandparents, Avrum and Chaya, who were in their seventies.
 

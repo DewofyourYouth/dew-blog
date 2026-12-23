@@ -1,0 +1,63 @@
+// Picture viewer (lightGallery): the caption and thumbnail strip used to sit on
+// top of the picture. Reserve room for them so nothing in a document is covered.
+.lg-outer {
+  --lg-top: 48px;
+  --lg-caption: 64px;
+  --lg-thumbs: 0px;
+
+  &.lg-thumb-open {
+    --lg-thumbs: 100px;
+  }
+
+  .lg .lg-inner {
+    top: var(--lg-top);
+    height: calc(100% - var(--lg-top) - var(--lg-caption) - var(--lg-thumbs));
+  }
+
+  // Centre with flex: the theme's inline-block centring drops the picture a few
+  // pixels, enough to push its last line under the caption.
+  .lg .lg-img-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &::before {
+      display: none;
+    }
+  }
+
+  &.lg-has-thumb .lg-item {
+    padding-bottom: 0;
+  }
+
+  .lg-sub-html {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: var(--lg-caption);
+    padding: 4px 16px;
+    overflow: hidden;
+    background-color: #0d0a0a;
+
+    &:empty {
+      display: none;
+    }
+
+    h2 {
+      margin: 0;
+      color: #eee;
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+  }
+
+  @media (max-width: 600px) {
+    --lg-caption: 76px;
+
+    .lg-sub-html h2 {
+      font-size: 0.875rem;
+    }
+  }
+}

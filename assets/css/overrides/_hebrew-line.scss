@@ -1,0 +1,143 @@
+/* Family-history set pieces: hebrew-line (one verse as a card), gematria
+   (letter tiles that add up) and family-call (the ask, framed). Scoped under
+   .single .content to beat the theme's blockquote and list styles. */
+.single .content .hebrew-line {
+  margin: 2.6rem auto;
+  padding: 1.8rem 1.25rem 1.6rem;
+  text-align: center;
+  color: var(--doyy-ink);
+  border-top: 1px solid var(--doyy-accent);
+  border-bottom: 1px solid var(--doyy-accent);
+}
+
+.single .content .hebrew-line-icon {
+  display: block;
+  width: 9rem;
+  margin: 0 auto 0.9rem;
+  color: var(--doyy-accent);
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.single .content .hebrew-line .hebrew-line-quote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+
+  &::before,
+  &::after {
+    content: none;
+  }
+
+  p {
+    margin: 0;
+    color: var(--doyy-ink);
+  }
+
+  .hebrew-line-he {
+    font-family: "Frank Ruhl Libre", "Times New Roman", serif;
+    font-size: clamp(1.8rem, 6vw, 2.7rem);
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .hebrew-line-en {
+    margin-top: 0.5rem;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+}
+
+.single .content .gematria {
+  margin: 2.6rem 0 1.8rem;
+  color: var(--doyy-ink);
+}
+
+.gematria-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.25rem, 1.4vw, 0.7rem);
+}
+
+.gematria-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: clamp(2.6rem, 13vw, 4.6rem);
+  padding: 0.35rem 0 0.5rem;
+  border: 1px solid var(--doyy-accent);
+  border-radius: 6px;
+}
+
+.gematria-letter {
+  font-family: "Frank Ruhl Libre", "Times New Roman", serif;
+  font-size: clamp(1.9rem, 8vw, 3.1rem);
+  line-height: 1.2;
+}
+
+.gematria-value {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--doyy-muted);
+}
+
+.gematria-op {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  color: var(--doyy-muted);
+}
+
+.gematria-sum {
+  font-variant-numeric: lining-nums;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.3rem, 10vw, 4rem);
+  line-height: 1;
+  color: var(--doyy-accent);
+}
+
+/* The badge is the yellow of the numbered badges on the 1935 Seder photo. */
+.single .content .family-call {
+  position: relative;
+  margin: 3.2rem 0 2.2rem;
+  padding: 2.4rem 1.6rem 1.2rem;
+  border: 2px solid var(--doyy-accent);
+  border-radius: 10px;
+
+  li {
+    margin-bottom: 0.6rem;
+  }
+}
+
+.single .content .family-call-badge {
+  position: absolute;
+  top: -1.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  place-items: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  border: 2px solid #111;
+  border-radius: 50%;
+  background: #ffd60a;
+  color: #111;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .single .content .family-call {
+    padding: 2.2rem 1.1rem 0.9rem;
+  }
+}

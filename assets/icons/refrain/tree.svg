@@ -1,0 +1,9 @@
+<!-- A tree with three saplings, for the "Tree, tree" blessing (Taanit 5b). Line art, inherits currentColor. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 78 H112"/>
+  <path d="M56 78 C58 64 57 54 56 44 M64 78 C62 64 63 54 64 44"/>
+  <path d="M56 50 C50 44 44 42 38 41 M64 50 C70 44 76 42 82 41 M60 44 V26"/>
+  <path d="M38 48 C26 50 20 38 28 31 C24 20 38 13 45 18 C49 6 71 6 75 18 C82 13 96 20 92 31 C100 38 94 50 82 48"/>
+  <path d="M20 78 V64 M20 70 C14 70 12 66 12 62 C17 62 20 65 20 70 M20 67 C26 67 28 63 28 59 C23 59 20 62 20 67"/>
+  <path d="M100 78 V64 M100 70 C94 70 92 66 92 62 C97 62 100 65 100 70 M100 67 C106 67 108 63 108 59 C103 59 100 62 100 67"/>
+</svg>

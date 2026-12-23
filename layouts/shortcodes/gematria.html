@@ -1,0 +1,22 @@
+{{- /* A word's gematria as letter tiles, added up at build time.
+     {{< gematria word="חכמה" >}}   → ח 8 + כ 20 + מ 40 + ה 5 = 73
+     Final letters take their ordinary values. Styles in overrides/_hebrew-line.scss. */ -}}
+{{- $v := dict "א" 1 "ב" 2 "ג" 3 "ד" 4 "ה" 5 "ו" 6 "ז" 7 "ח" 8 "ט" 9 "י" 10 "כ" 20 "ך" 20 "ל" 30 "מ" 40 "ם" 40 "נ" 50 "ן" 50 "ס" 60 "ע" 70 "פ" 80 "ף" 80 "צ" 90 "ץ" 90 "ק" 100 "ר" 200 "ש" 300 "ת" 400 -}}
+{{- $word := .Get "word" -}}
+{{- $sum := 0 -}}
+{{- $letters := split $word "" -}}
+{{- range $letters -}}
+  {{- $n := index $v . -}}
+  {{- if not $n }}{{ errorf "gematria: %q is not a plain Hebrew letter (%s)" . $.Position }}{{ end -}}
+  {{- $sum = add $sum $n -}}
+{{- end -}}
+<figure class="gematria" role="img" aria-label="{{ $word }} = {{ $sum }}">
+  <div class="gematria-row" dir="rtl" aria-hidden="true">
+    {{- range $i, $l := $letters }}
+    {{- if $i }}<span class="gematria-op">+</span>{{ end }}
+    <span class="gematria-tile"><span class="gematria-letter" lang="he">{{ $l }}</span><span class="gematria-value">{{ index $v $l }}</span></span>
+    {{- end }}
+    <span class="gematria-op">=</span>
+    <span class="gematria-sum">{{ $sum }}</span>
+  </div>
+</figure>

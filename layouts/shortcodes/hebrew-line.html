@@ -1,0 +1,20 @@
+{{- /* One Hebrew line set large as a card, with its translation beneath.
+     {{< hebrew-line icon="tree" translation="Tree, tree, with what shall I bless you?" >}}אִילָן אִילָן{{< /hebrew-line >}}
+     `icon` names an SVG in assets/icons/refrain/ (optional).
+     Styles in overrides/_hebrew-line.scss. */ -}}
+<figure class="hebrew-line">
+  {{- with .Get "icon" -}}
+    {{- $name := . -}}
+    {{- with resources.Get (printf "icons/refrain/%s.svg" .) }}
+  <span class="hebrew-line-icon" aria-hidden="true">{{ .Content | replaceRE `<!--.*?-->` "" | replaceRE `<svg ` `<svg focusable="false" ` | safeHTML }}</span>
+    {{- else -}}
+      {{- errorf "hebrew-line: no icon %q in assets/icons/refrain/ (%s)" $name $.Position -}}
+    {{- end -}}
+  {{- end }}
+  <blockquote class="hebrew-line-quote">
+    <p class="hebrew-line-he" lang="he" dir="rtl">{{ .Inner | strings.TrimSpace }}</p>
+    {{- with .Get "translation" }}
+    <p class="hebrew-line-en">{{ . }}</p>
+    {{- end }}
+  </blockquote>
+</figure>

@@ -1,0 +1,8 @@
+{{- /* A framed panel for the ask in a family-history post; `badge` echoes the
+     numbered badges on a photo. Inner is Markdown.
+     {{< family-call badge="?" >}}…{{< /family-call >}}
+     Styles in overrides/_hebrew-line.scss. */ -}}
+<aside class="family-call">
+  {{- with .Get "badge" }}<span class="family-call-badge" aria-hidden="true">{{ . }}</span>{{ end }}
+  {{ .Inner | $.Page.RenderString (dict "display" "block") }}
+</aside>

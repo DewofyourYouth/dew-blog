@@ -602,9 +602,24 @@ Nobody knows what Saranduk means. I've asked Russian and Ukrainian speakers, and
 
 What I can give you is spellings. In 1818 it's Srondik. After that I've seen Saranduk, Sarandukh, Soranduk, Sharanduk, Sharandok and Sarandok, and in Hebrew letters something like *Sarandik*. As far as I can tell, these are clerks writing down what they heard.
 
+It's also a very rare name. The surname site Forebears estimates that 23 people in the world have it: 15 in Ukraine, 6 in Russia and 2 in Germany.[^forebears] For comparison:
+
+| Surname      | People, approximately |
+| ------------ | --------------------: |
+| Li           |           105,000,000 |
+| Smith        |             4,500,000 |
+| Katz         |                88,000 |
+| Shore        |                27,000 |
+| Saranchuk    |                 3,200 |
+| **Saranduk** |                **23** |
+
+Saranchuk is a different Ukrainian surname. It looks similar but, as far as I can see, it has nothing to do with us. It's uncommon too, but nowhere near as rare: there are about 140 Saranchuks for every Saranduk.
+
+These are estimates, and I wouldn't lean on the exact number. But when two people named Saranduk turn up in the same small corner of Ukraine, it means a lot more than it would for two Smiths.
+
 In America, most of the family became Shore, and [nobody is certain why](/post/-saranduk-family-part-i/). William's children became Serin, or Serrin. [Philip and Netty's](/post/philip-netty-shore/) naturalization papers are among the few places where you can see the old name and the new one side by side.
 
-Two cautions. There's a Ukrainian surname *Saranchuk* that looks similar and, as far as I can see, has nothing to do with us. And although Saranduk is a rare name, I can't promise that every Saranduk is a relative. There were also Sarándoks in Hungary and Slovakia, in church books, going back to the 1700s, and a [Wilhelmus Sarendonc](https://www.familysearch.org/ark:/61903/1:1:QP4F-2XF3) in Leiden, in the Netherlands, in 1624. As far as I can tell, that isn't the same name. In our own corner of Ukraine I think that the odds are good. That isn't the same as knowing.
+One caution. Although Saranduk is a rare name, I can't promise that every Saranduk is a relative. There were also Sarándoks in Hungary and Slovakia, in church books, going back to the 1700s, and a [Wilhelmus Sarendonc](https://www.familysearch.org/ark:/61903/1:1:QP4F-2XF3) in Leiden, in the Netherlands, in 1624. As far as I can tell, that isn't the same name. In our own corner of Ukraine I think that the odds are good. That isn't the same as knowing.
 
 ## Town by town
 
@@ -956,6 +971,8 @@ The household also has a niece, Malka, 3. The list doesn't name her parents.
 [^pinchos]: ДАКО, fond Р-3066, opys 1, file 1072. The catalogue dates it 1926–1930, but the [cover](https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%9A%D0%9E_%D0%A0-3066-1-1072_%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BA_%D0%9F%D1%96%D0%BD%D1%85%D0%BE%D1%81_%281926-1930%29.pdf&page=1) says July 25, 1925 to September 22, 1928. The [medical certificate](https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%9A%D0%9E_%D0%A0-3066-1-1072_%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BA_%D0%9F%D1%96%D0%BD%D1%85%D0%BE%D1%81_%281926-1930%29.pdf&page=10) and the [ticket form](https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%9A%D0%9E_%D0%A0-3066-1-1072_%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BA_%D0%9F%D1%96%D0%BD%D1%85%D0%BE%D1%81_%281926-1930%29.pdf&page=125) both give his patronymic. An [October 1925 letter](https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%9A%D0%9E_%D0%A0-3066-1-1072_%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BA_%D0%9F%D1%96%D0%BD%D1%85%D0%BE%D1%81_%281926-1930%29.pdf&page=26) says that his birth certificate was returned to him, so it isn't in the file, and I didn't see his mother's name anywhere in it.
 [^leyba]: Folio 99 reverse, [PDF p. 119](https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%9A%D0%9E_%D0%A0-3066-1-1072_%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BA_%D0%9F%D1%96%D0%BD%D1%85%D0%BE%D1%81_%281926-1930%29.pdf&page=119). Leyba's surname is spelled several ways in the file.
 [^affidavit]: Folios 86–89, starting around [PDF p. 104](https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%9A%D0%9E_%D0%A0-3066-1-1072_%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D0%B4%D1%83%D0%BA_%D0%9F%D1%96%D0%BD%D1%85%D0%BE%D1%81_%281926-1930%29.pdf&page=104). The uncle isn't named in the pages that I read closely. Max or Philip would be the obvious guesses.
+[^forebears]: Forebears, [Saranduk](https://forebears.io/surnames/saranduk), viewed December 24, 2026. The site dates its population data to 2014. The other figures are from its pages for [Li](https://forebears.io/surnames/li), [Smith](https://forebears.io/surnames/smith), [Katz](https://forebears.io/surnames/katz), [Shore](https://forebears.io/surnames/shore) and [Saranchuk](https://forebears.io/surnames/saranchuk), rounded. The count is only for the spelling *Saranduk*, so it leaves out descendants who became Shore or Serin.
+
 [^lapland]: [Manifest of the S.S. Lapland](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9T6-H9J8-P), sailed November 29, 1913, line 12.
 [^sosa]: S.S. Canopic, sailed from Danzig on August 18, 1923, arrived in New York on September 5, lines 28–30: [left page](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9RB-DWCS) and [right page](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9RB-DZ9V). FamilySearch's index of the 1925 Rhode Island census has Abe Shore in Providence with his wife Sarah and children Bertha and Sam. On the manifest, the house number is 196, and the street is badly typed. When Philip arrived in 1926, his brother Max was at [196 "Gewett" Street](/post/philip-netty-shore/).
 [^lists1909]: Pinkas and Moshko are in State Archive of Cherkasy Oblast (ДАЧкО), fond 726, opys 1, [file 6](https://uk.wikisource.org/wiki/Архів:ДАЧкО/726/1/6). For Itsko and Duvid I have only JewishGen's index. All the entries are in [the full table](/post/how-we-reconstructed-the-sarandukshore-family-line/) as records L to U.

@@ -600,7 +600,7 @@ If any of these is your grandfather or your great-aunt, please write to me.
 
 Nobody knows what Saranduk means. I've asked Russian and Ukrainian speakers, and it doesn't mean anything to them. My great-grandfather Asher said that it was "the name the damned Russians gave us." My father has a [theory](/post/תולדות-משפחת-שור-סרנדוק/) that it comes from a woman named Sarah. I don't have an etymology that I'd defend.
 
-What I can give you is spellings. In 1818 it's Srondik. After that I've seen Saranduk, Sarandukh, Soranduk, Sharanduk, Sharandok and Sarandok, and in Hebrew letters something like *Sarandik*. As far as I can tell, these are clerks writing down what they heard.
+What I can give you is spellings. In 1818 it's Srondik. After that I've seen Saranduk, Sarandukh, Soranduk, Sharanduk, Sharandok and Sarandok. The Hebrew varies too: sometimes it's spelled with an aleph, סאראנדאק, and sometimes with a yud, סאראנדיק, and there are other variations. As far as I can tell, these are clerks writing down what they heard.
 
 It's also a very rare name. The surname site Forebears estimates that 23 people in the world have it: 15 in Ukraine, 6 in Russia and 2 in Germany.[^forebears] For comparison:
 

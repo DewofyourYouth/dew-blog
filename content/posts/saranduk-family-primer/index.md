@@ -266,7 +266,7 @@ And in Los Angeles in 1943, the death certificate of William Serin, that same Wo
 
 Not everything lines up. The census has him at 45 in 1897, when he should have been about 48. The death certificate has him at 57, when he should have been about 68, and it calls his mother Ida, where the Talne lists have Khaya. Little Pesi should have been 15 on the ship and not 11. These are wrong ages and one wrong name, in records where wrong ages are normal, and they don't point to anybody else.
 
-I haven't found a document that records the change from Saranduk to Shore. The identification doesn't need one.
+We do have the change from Saranduk to Shore in writing for Hyman's nephew Philip and his wife Netty. [Their naturalization cards](/post/philip-netty-shore/) have them as Penkus and Nechama Saranduk on the front, and on the back, "Name Changed Apr. 25, 1932 To: Shore." I haven't found a document like that for Hyman himself, but the identification doesn't need one.
 
 **Sam and Tillie Shore** were Shmaria and Taube, who had been living with his grandparents in 1897. They settled in Providence. I've written about [him](/post/the-80th-yahrtzeit-of-shmariahu-shore/), about [the spear in the closet](/post/sam-shores-82-yahrzeit-a-tale-of-a-spear-and-emigration/) that got his father onto the boat, and most recently about [her](/post/taube-shore/).
 

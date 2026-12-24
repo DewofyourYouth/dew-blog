@@ -2,7 +2,7 @@
 title: תולדות משפחת שור סרנדוק
 series:
   - shore-saranduk
-series_order: 12
+series_order: 9
 date: 2024-08-30T14:34:39+03:00
 lastmod: 2026-12-23T17:42:03+02:00
 draft: false

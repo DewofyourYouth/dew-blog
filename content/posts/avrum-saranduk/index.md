@@ -2,7 +2,7 @@
 title: "Avrum Saranduk: A Central Figure in the Shore–Saranduk Lineage"
 series:
   - shore-saranduk
-series_order: 15
+series_order: 11
 date: 2025-09-15T18:56:04+03:00
 tags:
   - genealogy

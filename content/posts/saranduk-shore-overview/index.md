@@ -4,7 +4,7 @@ aliases:
   - "/post/the-saranduk-/-shore-family-an-overview/"
 series:
   - shore-saranduk
-series_order: 1
+series_order: 12
 date: 2026-04-21T00:00:00+03:00
 lastmod: 2026-12-23T17:42:03+02:00
 draft: false

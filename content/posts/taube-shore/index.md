@@ -3,7 +3,7 @@ title: "Tree, Tree: Taube Beresovsky Saranduk/Shore's 73rd Yahrzeit"
 slug: "taube-shore"
 series:
   - shore-saranduk
-series_order: 13
+series_order: 14
 date: 2026-12-23T16:43:57+02:00
 lastmod: 2026-12-23T18:57:15+02:00
 draft: false

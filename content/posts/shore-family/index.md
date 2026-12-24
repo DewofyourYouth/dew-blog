@@ -5,7 +5,7 @@ aliases:
 url: "/post/-saranduk-family-part-i/"
 series:
   - shore-saranduk
-series_order: 5
+series_order: 1
 categories:
   - Heritage & Identity
 

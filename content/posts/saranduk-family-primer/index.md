@@ -3,7 +3,7 @@ title: "The Saranduk Family Deep Dive: What We Know and What We Don't Know"
 slug: "saranduk-family-primer"
 series:
   - shore-saranduk
-series_order: 14
+series_order: 15
 date: 2026-12-24T12:00:00+02:00
 draft: false
 featuredImage: saranduk-primer-cover.jpg

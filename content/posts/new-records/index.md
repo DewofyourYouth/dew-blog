@@ -2,7 +2,7 @@
 title: New Talne - Saranduk Records
 series:
   - shore-saranduk
-series_order: 4
+series_order: 5
 summary: New records added by JewishGen shed new light on the Saranduk's in Talne.
 description: "New Saranduk records in JewishGen's Talne database — what the newly added Ukrainian Revision List entries reveal about the Shore family's earlier generations."
 date: 2023-12-13T18:00:40+02:00

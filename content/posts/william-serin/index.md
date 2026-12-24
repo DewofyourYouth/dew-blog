@@ -2,7 +2,7 @@
 title: A Wolf Who Did Not Become Shore
 series:
   - shore-saranduk
-series_order: 11
+series_order: 6
 aliases:
   - "/post/a-tale-of-a-wolf-named-saranduk/"
   - "/post/william-serin/"

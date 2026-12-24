@@ -2,7 +2,7 @@
 title: "Sam Shore's 82 Yahrzeit: A Tale of a Spear and Emigration"
 series:
   - shore-saranduk
-series_order: 9
+series_order: 13
 date: 2026-04-23T20:11:34+03:00
 lastmod: 2026-12-23T17:42:03+02:00
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "The Saranduk Family: What We Know and How We Know It"
+title: "The Saranduk Family Deep Dive: What We Know and What We Don't Know"
 slug: "saranduk-family-primer"
 series:
   - shore-saranduk

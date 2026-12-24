@@ -125,7 +125,7 @@ There are more detailed trees at the end, for [Avrum's line](#avrums-line-branch
 
 ## Torgovitsa: Leyb and his grandchildren
 
-The oldest record we have is a tax census, a revision list, taken in Torgovitsa in 1818. I knew it from JewishGen's transcription, which I've [copied out in full here](/post/how-we-reconstructed-the-sarandukshore-family-line/), and I've now checked that against the original page.[^torgovitsa1818] The names, ages and relationships match. The surname is spelled **Srondik** (Срондикъ).
+The oldest record we have is a tax census, a revision list, taken in Torgovitsa in 1818. I knew it from JewishGen's transcription, which I've [copied out in full here](/post/how-we-reconstructed-the-sarandukshore-family-line/), and I've now checked that against the original page.[^torgovitsa1818] The names, ages and relationships match. The surname is spelled **Srondik** (Срондик).
 
 {{< image src="torgovitsa-1818-household-36.jpg" alt="Handwritten Russian entry for household 36: Mordko son of Leyb Srondik, 25, his son Gershko, 6, and his nephew Khaim Gersh son of Abram, 20." caption="The male side of household 36, Torgovitsa, 1818: Mordko, his son Gershko, and his nephew Khaim Gersh, son of Abram." >}}
 
@@ -600,7 +600,7 @@ If any of these is your grandfather or your great-aunt, please write to me.
 
 Nobody knows what Saranduk means. I've asked Russian and Ukrainian speakers, and it doesn't mean anything to them. My great-grandfather Asher said that it was "the name the damned Russians gave us." My father has a [theory](/post/תולדות-משפחת-שור-סרנדוק/) that it comes from a woman named Sarah. I don't have an etymology that I'd defend.
 
-What I can give you is spellings. The records are almost always in Cyrillic. In 1818 it's Срондик (*Srondik*). After that, the most common spelling is Сарандук (*Saranduk*), but I've also seen Сарандух (*Sarandukh*), Сорандук (*Soranduk*), Шарандук (*Sharanduk*), Шарандок (*Sharandok*) and Сариндук (*Sarinduk*). I've left off the silent ъ that the older records put at the end. On passenger lists, in Latin letters, it's Sarandok on the Rugia in 1890 and Saranduk on the Gerty in 1904. The Hebrew varies too: sometimes it's spelled with an aleph, סאראנדאק, and sometimes with a yud, סאראנדיק, and there are other variations. As far as I can tell, these are clerks writing down what they heard.
+What I can give you is spellings. The records are almost always in Cyrillic. In 1818 it's Срондик (*Srondik*). After that, the most common spelling is Сарандук (*Saranduk*), but I've also seen Сарандух (*Sarandukh*), Сорандук (*Soranduk*), Шарандук (*Sharanduk*), Шарандок (*Sharandok*) and Сариндук (*Sarinduk*). On passenger lists, in Latin letters, it's Sarandok on the Rugia in 1890 and Saranduk on the Gerty in 1904. The Hebrew varies too: sometimes it's spelled with an aleph, סאראנדאק, and sometimes with a yud, סאראנדיק, and there are other variations. As far as I can tell, these are clerks writing down what they heard.
 
 It's also a very rare name. The surname site Forebears estimates that 23 people in the world have it: 15 in Ukraine, 6 in Russia and 2 in Germany.[^forebears] For comparison:
 

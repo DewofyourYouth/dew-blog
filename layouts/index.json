@@ -14,11 +14,13 @@
             {{- end -}}
         {{- end -}}
     {{- end -}}
-    {{- /* The theme's Fuse search reads "content" and "uri"; without them it finds titles only and links to "undefined" */ -}}
+    {{- /* The theme's Fuse search reads "content" and "uri"; without them it finds titles only and links to "undefined".
+         The quotes inside "uri" are deliberate: the theme writes <a href=${uri}> unquoted, and autocomplete.js
+         takes a trailing "/>" for a self-closing tag, which leaves the link empty and unclickable */ -}}
     {{- $content := printf "%s %s" (.Description | default "") .Plain | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
     {{- $entry := dict
         "content" $content
-        "uri" .RelPermalink
+        "uri" (printf "\"%s\"" .RelPermalink)
         "date" (.Date.Format "2006-01-02T15:04:05Z07:00")
         "externalUrl" .Params.externalUrl
         "featured_image" $imageURL

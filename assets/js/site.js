@@ -154,3 +154,19 @@ document.addEventListener("DOMContentLoaded", () => {
       });
   });
 })();
+
+// Site search: the theme links only a result's title. Let a click anywhere on the
+// result, or Enter on the highlighted one, open the post too.
+(() => {
+  document.addEventListener("click", (e) => {
+    const row = e.target.closest?.(".search-dropdown .suggestion");
+    if (!row || e.target.closest("a")) return;
+    row.querySelector("a[href]")?.click();
+  }, true);
+
+  document.addEventListener("autocomplete:selected", (e) => {
+    const [result, , context] = e._args || [];
+    if (context?.selectionMethod !== "enterKey" || !result?.uri) return;
+    window.location.href = result.uri.replace(/"/g, "");
+  });
+})();

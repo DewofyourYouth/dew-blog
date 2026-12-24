@@ -701,7 +701,7 @@ Two marginal ones: a Leyb, son of Gershko, got married in Zyatkovtsy in 1857, an
 
 - Mordko was the son of Leyb, and Khaim Gersh, son of Abram, was listed as his nephew (1818).
 - Avrum of Talne, son of Khaim Gershko, was born in Torgovitsa, and his household moved its registration to Talne in 1847.
-- Avrum and Khaya of Talne had Rivka Malka and Khaim Gersh. Moshe Yankel was Avrum's son.
+- Avrum and Khaya of Talne had three children that we know of: Rivka Malka, Khaim Gersh and Moshe Yankel.
 - Nakhman, who died in 1873, was the son of Mordko, a colonist of Martinovka. Gershko and a Nakhman were brothers.
 - Duvid, son of Nakhman, married Sura in 1866.
 - Mendel, son of Duvid son of Nakhman, was born in 1899. A Mendel, son of Duvid, had a son David in 1921.

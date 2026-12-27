@@ -1,5 +1,6 @@
 ---
 title: A Wolf Who Did Not Become Shore
+seoTitle: 'Velvel (Wolf) Saranduk Serin: From Talne to Buffalo'
 series:
   - shore-saranduk
 series_order: 6

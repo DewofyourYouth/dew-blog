@@ -1,5 +1,6 @@
 ---
 title: "Zakho and Alqosh by Ear: Joseph and the Bad Son"
+seoTitle: 'Zakho & Alqosh Neo-Aramaic: Jewish and Chaldean Folktales'
 slug: "zakho-alqosh"
 date: 2026-12-08
 draft: false
@@ -24,7 +25,7 @@ series:
   - semitic-languages
 series_order: 11
 summary: "Two Aramaic folktales from northern Iraq, one Jewish and one Christian. Knowing the Joseph story got me the names; the Hebrew got me some free words; the Christian story's punchline got past me entirely."
-description: "A Talmud-trained Hebrew speaker listens to two North-Eastern Neo-Aramaic folktales from the Cambridge NENA project, Jewish Zakho's Joseph story and Chaldean Alqosh's The Bad Son, first by ear and then with a text, and checks both against the translations."
+description: 'Jewish Zakho and Chaldean Alqosh Neo-Aramaic: a Hebrew speaker who learns Talmud hears the Joseph story and The Bad Son, first by ear, then with text and translation.'
 featuredImage: "zakho-alqosh.jpg"
 featuredImageAlt: "At night by the roadside, a young man in a torn striped tunic and chains kneels with his head pressed to a small stone tomb as dust rises from it, while merchants with lanterns and laden camels stand behind him and a lit town sits on the hill beyond"
 seo:

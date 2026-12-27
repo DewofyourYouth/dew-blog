@@ -1,5 +1,6 @@
 ---
 title: "I Read Aramaic for Years. Then I Heard It Spoken."
+seoTitle: 'Talmudic Aramaic vs. Spoken Neo-Aramaic: What Carries Over'
 slug: "hearing-aramaic"
 date: 2026-11-03T12:00:00+02:00
 draft: false

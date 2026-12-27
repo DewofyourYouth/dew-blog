@@ -1,0 +1,22 @@
+{{- /* GA4, overriding DoIt's plugin/analytics.html (which also supports providers this site
+     doesn't use). Loads only when tracking-guard.html allowed it. When it's skipped,
+     window.gtag is never defined, so the custom events stay quiet too. */ -}}
+{{- $analytics := .Scratch.Get "analytics" | default dict -}}
+{{- if and hugo.IsProduction $analytics.enable -}}
+  {{- with $analytics.google.id -}}
+<script>
+  if (window.trackingAllowed) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag("js", new Date());
+    gtag("config", "{{ . }}"{{ if $analytics.google.anonymizeIP }}, { anonymize_ip: true }{{ end }});
+    (function () {
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id={{ . }}";
+      document.head.appendChild(s);
+    })();
+  }
+</script>
+  {{- end -}}
+{{- end -}}

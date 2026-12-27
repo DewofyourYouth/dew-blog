@@ -1,5 +1,6 @@
 ---
 title: "Lishana Didan and Neo-Mandaic by Ear: Six Fingers and a Baptism"
+seoTitle: 'Lishana Didan (לישנא דידן) & Neo-Mandaic: Aramaic of Iran'
 slug: "didan-mandaic"
 date: 2026-12-13
 draft: false
@@ -23,7 +24,7 @@ series:
   - semitic-languages
 series_order: 12
 summary: "A Jewish grandmother from Urmia and a Mandaean from southern Iran talk about their lives. No plot to lean on this time, and the Gemara helped more than I noticed."
-description: "A Talmud-trained Hebrew speaker listens to Lishana Didan, the Jewish Neo-Aramaic of Urmia, and Neo-Mandaic from Khuzestan, the last living language of the Talmud's branch of Aramaic, first by ear and then with a text and translation."
+description: 'Lishana Didan, the Jewish Neo-Aramaic of Urmia, and Neo-Mandaic from Khuzestan, Iran: how much can a Hebrew speaker who learns Talmud understand? With text and translation.'
 featuredImage: "didan-mandaic.jpg"
 featuredImageAlt: "Inside an old fabric shop at dusk, lit by an oil lamp: shelves of folded patterned cloth, an open book and old drawings on the wooden counter beside a heavy iron key, and the metal shutter half pulled down over a lamplit cobbled street"
 seo:

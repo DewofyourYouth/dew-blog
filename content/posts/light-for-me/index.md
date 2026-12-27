@@ -1,5 +1,6 @@
 ---
 title: "Light for Me: Pri Tzaddik on Hanukkah, Part I"
+seoTitle: 'Pri Tzaddik on Hanukkah (פרי צדיק): Rav Tzadok, Part I'
 slug: "light-for-me"
 date: 2026-12-09
 draft: false

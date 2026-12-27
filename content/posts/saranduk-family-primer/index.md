@@ -1,5 +1,6 @@
 ---
 title: "The Saranduk Family Deep Dive: What We Know and What We Don't Know"
+seoTitle: 'Saranduk Family Genealogy: Torgovitsa, Talne, Providence'
 slug: "saranduk-family-primer"
 series:
   - shore-saranduk
@@ -29,7 +30,7 @@ tags:
   - ukraine
   - providence
 summary: "Two centuries of Saranduks, from an 1818 tax list to Providence, Buffalo and Soviet Ukraine: what is documented, what I'm inferring, and what I got wrong."
-description: "How the Saranduk family of Torgovitsa and Talne became the Shores of Providence and the Serins of Buffalo, and what happened to the branch that stayed in Ukraine: records, maps, family trees and open questions."
+description: 'The Saranduk family of Torgovitsa and Talne, Ukraine, who became the Shores of Providence and the Serins of Buffalo: records, maps, family trees and open questions.'
 ---
 
 In 1847, a young man named Avrum Saranduk moved his official registration from the town of Torgovitsa to the town of {{< tooltip term="Talne" key="talne" >}}. A clerk wrote it down in two lines, in very small handwriting, and squeezed it under the name of Avrum's baby son.

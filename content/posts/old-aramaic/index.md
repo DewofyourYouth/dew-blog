@@ -1,5 +1,6 @@
 ---
 title: "Old Aramaic: A King, a Curse, and Some Familiar Territory"
+seoTitle: 'Old Aramaic: Reading the Zakkur Stele and Sefire Treaty'
 slug: "old-aramaic"
 date: 2026-11-05
 draft: false

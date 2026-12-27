@@ -19,7 +19,7 @@ series:
   - tzidkat-hatzaddik
 series_order: 14
 summary: "The Torah is the blueprint of the world, Rav Tzadok says, and so is every generation of Jews. So if the world is a mess, look in the mirror. And that Ferrari you once wanted? It's tied to your soul."
-description: "Learning Tzidkat HaTzaddik 90–91 with my father: the Torah as the world's blueprint, the Oral Torah renewing each generation, the world as a mirror for its Torah scholars, and how everything you own, borrow, see or merely want draws on your life force."
+description: 'Tzidkat HaTzaddik 90–91 (צדקת הצדיק), learned with my father: the Torah as the world’s blueprint, and how everything you own, borrow, see or want draws on your life force.'
 featuredImage: "torah-blueprint.jpg"
 featuredImageAlt: "A closed burgundy-and-gold copy of Tzidkat HaTzaddik beside a candle on a dark study table; through the window at dusk, a grand stone palace stands half-built in wooden scaffolding, with a red sports car parked on the cobbles in front of it"
 seo:

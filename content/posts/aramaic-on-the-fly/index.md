@@ -1,5 +1,6 @@
 ---
 title: "Can I Speak Aramaic on the Fly?"
+seoTitle: 'Translating Aesop into Aramaic: Onkelos vs. the Talmud'
 slug: "aramaic-on-the-fly"
 date: 2026-11-22
 draft: false

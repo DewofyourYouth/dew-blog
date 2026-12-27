@@ -1,5 +1,6 @@
 ---
 title: "Bread, Meat, or a Meal? Hebrew and Arabic as Cousins"
+seoTitle: 'Bread or Meat? Hebrew Lechem (לחם) and Arabic Laḥm (لحم)'
 slug: "bread-or-meat"
 date: 2026-10-20T01:00:00+03:00
 draft: false
@@ -22,7 +23,7 @@ series:
   - semitic-languages
 series_order: 1
 summary: "Hebrew לחם means bread. Arabic لحم means meat. Trying to understand how that happened sent me back to Daniel, the korbanos, and a disagreement between Ibn Ezra and the Ramban."
-description: "An Arabic learner's question about bread and meat leads to Rashi, Ibn Ezra and Ramban, with a detour through foot soldiers, sound changes, and misleadingly familiar words."
+description: 'Hebrew לחם (lechem) means bread; Arabic لحم (laḥm) means meat. How that happened, with Rashi, Ibn Ezra and Ramban, and other misleadingly familiar words.'
 featuredImage: "bread-or-meat.jpg"
 featuredImageAlt: "A dark study table by oil-lamp light: a torn round of flatbread on linen to the left, raw lamb on butcher's paper to the right, and between them a shared plate of bread wrapped around meat, with old Hebrew and Arabic books open behind"
 seo:

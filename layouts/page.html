@@ -1,4 +1,6 @@
-{{- define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end -}}
+{{- /* `seoTitle` (frontmatter) replaces the whole <title>, so the search result can be
+     specific while the H1 and the social card keep the real title. */ -}}
+{{- define "title" }}{{ with .Params.seoTitle }}{{ . }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}{{ end -}}
 
 {{- define "content" -}}
     {{- .Page.Scratch.Set "enableTablesort" true -}}

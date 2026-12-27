@@ -1,5 +1,6 @@
 ---
 title: "Christian Urmi by Ear: Three Sons and a Mystery Fruit"
+seoTitle: 'Christian Urmi Neo-Aramaic: A Folktale Heard Through Hebrew'
 slug: "christian-urmi"
 date: 2026-11-17
 draft: false
@@ -22,7 +23,7 @@ series:
   - semitic-languages
 series_order: 9
 summary: "A Christian Urmi folktale by ear, then with a text: Gemara Aramaic got me the king, his sons and the tree, but not what the apple was for."
-description: "A Talmud-trained Hebrew speaker listens to a Christian Urmi Neo-Aramaic folktale from the Cambridge NENA project, first by ear and then with a reconstructed Syriac-script text, and checks both against Geoffrey Khan’s translation."
+description: 'A Christian Urmi (Assyrian) Neo-Aramaic folktale, heard by a Hebrew speaker who learns Talmud, first by ear, then with the text and Geoffrey Khan’s translation.'
 featuredImage: "christian-urmi.jpg"
 featuredImageAlt: "A young man with a bow sits awake under an apple tree in a walled garden at night as a huge black winged creature reaches for the single red apple"
 seo:

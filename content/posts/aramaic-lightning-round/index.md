@@ -1,5 +1,6 @@
 ---
 title: "An Aramaic Lightning Round: Ten Texts from Elephantine to Mandaic"
+seoTitle: '10 Types of Aramaic: Imperial, Nabataean, Syriac, Mandaic'
 slug: "aramaic-lightning-round"
 date: 2026-11-15
 draft: false

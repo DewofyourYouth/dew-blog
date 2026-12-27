@@ -1,4 +1,6 @@
-{{- define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end -}}
+{{- /* `seoTitle` (frontmatter) replaces the whole <title>, so the search result can be
+     specific while the H1 and the social card keep the real title. */ -}}
+{{- define "title" }}{{ with .Params.seoTitle }}{{ . }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}{{ end -}}
 
 {{- define "content" -}}
     {{- .Page.Scratch.Set "enableTablesort" true -}}
@@ -191,7 +193,7 @@
                     {{- range $params.series -}}
                         {{- if . | urlize | eq ($key | urlize) -}}
                             {{- $term := $.Site.GetPage (printf "/series/%v" ($key | urlize)) -}}
-                            <div class="details series-nav open">
+                            <div class="details series-nav">
                                 <div class="details-summary series-title">
                                     <span>{{ T "series" }} - {{ $term.Title }}</span>
                                     <span class="details-icon">{{ partial "plugin/fontawesome.html" (dict "Style" "solid" "Icon" "angle-right") }}</span>

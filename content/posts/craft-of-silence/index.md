@@ -19,7 +19,7 @@ series:
   - tzidkat-hatzaddik
 series_order: 13
 summary: "Every road looks straight to the one walking it, Rav Tzadok says, because your desires bend it without your noticing. And the hard part of keeping quiet isn't never talking. It's stopping in the middle of a sentence."
-description: "Learning Tzidkat HaTzaddik 88–89 with my father: why every path looks straight from the inside, wine that makes the crooked look level, a God who doesn't set traps, and Chazal's reading of Psalm 58: a person's craft is to make himself mute, which takes real skill only when you stop mid-sentence."
+description: 'Tzidkat HaTzaddik 88–89 (צדקת הצדיק), learned with my father: why every path looks straight from the inside, and Psalm 58’s craft of making yourself mute.'
 featuredImage: "craft-of-silence.jpg"
 featuredImageAlt: "A closed burgundy-and-gold copy of Tzidkat HaTzaddik beside a candle on a dark study table; through the window at dusk, a lone traveler with a lantern walks a narrow dirt path that winds crookedly across a dark field around several deep pits"
 seo:

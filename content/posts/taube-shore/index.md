@@ -1,5 +1,6 @@
 ---
 title: "Tree, Tree: Taube Beresovsky Saranduk/Shore's 73rd Yahrzeit"
+seoTitle: 'Taube Beresovsky Saranduk Shore of Talne and Providence'
 slug: "taube-shore"
 series:
   - shore-saranduk
@@ -24,7 +25,7 @@ tags:
   - talne
   - providence
 summary: "My great-great-grandmother is remembered as quiet. For her 73rd yahrzeit: what the records say, what the family says, and 32 faces I need help naming."
-description: "The life of Taube (Tillie) Beresovsky Shore, from Mokra Kaligorka to Providence: marriage and ship records, a 1938 anniversary notice, family legends, and a numbered 1935 Seder photo to identify."
+description: 'Taube (Tillie) Beresovsky Saranduk Shore, from Mokra Kaligorka and Talne to Providence: marriage and ship records, family legends, and a 1935 Seder photo to identify.'
 ---
 
 {{< admonition type="note" title="A month early, on purpose" >}}

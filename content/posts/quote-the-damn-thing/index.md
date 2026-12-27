@@ -1,5 +1,6 @@
 ---
 title: "Just Quote the Damn Thing: The Talmud on MythVision"
+seoTitle: 'The Talmud on MythVision: Pruzbul (פרוזבול), Megillah, Rashbi'
 slug: "quote-the-damn-thing"
 date: 2026-12-22
 draft: false

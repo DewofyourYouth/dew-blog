@@ -41,6 +41,8 @@ If you read Hebrew, you can sound it out, and then you'll notice that it isn't H
 
 I found it while I was working on [the last post in my Semitic languages series](/post/maaloula/), where I listened to a story from Maaloula to see how much I'd understand. I kept coming back to the letters, because in 2010 somebody in Syria decided they had to go.
 
+{{< youtube SHaSDgn3tyI >}}
+
 ## A village that needed an alphabet
 
 Maaloula and its two neighbors, Bakhʿa and Jubbʿadin, are the last three places where people speak Western Aramaic. It was, to my knowledge, a spoken language and not really a written one.

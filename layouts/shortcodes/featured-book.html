@@ -1,0 +1,23 @@
+{{- /* A card for a book worth recommending: cover, title, author, a line or
+     two, and a link.
+     {{< featured-book title="God versus Gods" subtitle="Judaism in the Age of Idolatry"
+         author="Rabbi Reuven Chaim Klein" img="god-versus-gods.jpg"
+         url="https://…" cta="Buy it on Amazon →" >}}Why it's here, in markdown.{{< /featured-book >}}
+     `img` is a page resource (shown whole, never cropped). `title` and `url`
+     are required. Styles in overrides/_featured-book.scss. No indentation in
+     the output, so it also works inside an admonition. */ -}}
+{{- $title := .Get "title" -}}
+{{- $url := .Get "url" -}}
+{{- if not (and $title $url) -}}{{- errorf "featured-book: `title` and `url` are required (%s)" .Position -}}{{- end -}}
+<div class="featured-book">
+{{- with .Get "img" -}}
+{{- with $.Page.Resources.Get . -}}
+{{- $img := .Resize "320x q88" -}}
+<a class="featured-book-cover" href="{{ $url }}" target="_blank" rel="noopener noreferrer"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="Cover of {{ $title }}" loading="lazy"></a>
+{{- else -}}{{- errorf "featured-book: no image %q in the page bundle (%s)" . $.Position -}}{{- end -}}
+{{- end -}}
+<div class="featured-book-body"><span class="featured-book-label">Featured book</span><span class="featured-book-title">{{ $title }}</span>
+{{- with .Get "subtitle" }}<span class="featured-book-subtitle">{{ . }}</span>{{ end -}}
+{{- with .Get "author" }}<span class="featured-book-author">{{ . }}</span>{{ end -}}
+{{- with .Inner | strings.TrimSpace }}<span class="featured-book-text">{{ . | markdownify }}</span>{{ end -}}
+<a class="featured-book-link" href="{{ $url }}" target="_blank" rel="noopener noreferrer">{{ .Get "cta" | default "Get the book →" }}</a></div></div>

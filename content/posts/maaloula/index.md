@@ -88,6 +88,12 @@ Brom walks on by himself, tired and thirsty, until he meets a group with camels,
 | wōṯ ʕim sūsča | “I had a mare with me, | <span dir="rtl">עמי</span>, <span dir="rtl">סוסתא</span> |
 | bes nmaġlaṯ w mīṯaṯ ʕa tarba | but she fell ill and died on the road.” | <span dir="rtl">מיתת</span>; Arabic <span dir="rtl">بس</span>, <span dir="rtl">درب</span> |
 
+{{< admonition type="note" title="Added in December 2026: not a camel" open="true" >}}
+The end of that question is _billa zwōḏa aw slōḥa aw ġmīla_: with no provisions, no weapon and no companion. I took _ġmīla_ for a camel, גמלא. His mare had just been stolen, so I was thinking about means of transportation, not about what you'd want with you on the road.
+
+But this is one I could have figured out. The Gemara has a word, גומלין, for people who do each other favors. There's [a discussion](https://www.sefaria.org/Ketubot.24a.8) about two traders who come into a town, and one says that his own produce isn't tithed, but his friend's is. Do we believe him, or do they have a setup where they take turns vouching for each other? From there it's not so far to a companion on the road.
+{{< /admonition >}}
+
 _Tarba_. I know _tarba_ is fat, תרבא, but it doesn't make any sense here. The horse died on the fat?
 
 It's Arabic: درب, a road. I worked out from the context that it had to be something like “on the way,” but I kept hearing the Aramaic word. So there the Gemara actually got in the way.

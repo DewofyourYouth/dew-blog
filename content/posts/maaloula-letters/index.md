@@ -87,7 +87,11 @@ One professor challenged anybody to find these letters before the third century 
 
 Khalayli's challenge was harder: show me even one Aramaic text in Hebrew letters from Syria or anywhere near it.
 
-{{< image src="images/moses-inscription.jpg" alt="Black-and-white detail of a wall painting showing the legs of a striding man in high boots, with three short lines of square Aramaic letters between his feet" caption="Between Moses's feet, on the wall of the synagogue at Dura-Europos: Moses, when he went out from Egypt and split the sea. (Photo: [Yale University Art Gallery](https://commons.wikimedia.org/wiki/File:Dura-Europos_archival_photograph,_YUAG_negative_number_dura-fI40~01_-object-id-4417.jpg), CC0; cropped, contrast raised.)" >}}
+{{< image src="images/moses-inscription.jpg" alt="Black-and-white detail of a wall painting showing the legs of a striding man in high boots, with faint lines of square Aramaic letters between his feet" caption="Between Moses's feet, on the wall of the synagogue at Dura-Europos: Moses, when he went out from Egypt and split the sea. (Photo: [Yale University Art Gallery](https://commons.wikimedia.org/wiki/File:Dura-Europos_archival_photograph,_YUAG_negative_number_dura-fI40~01_-object-id-4417.jpg), CC0; cropped, contrast raised.)" >}}
+
+The paint is faint, so here are the same letters traced:
+
+{{< image src="images/moses-inscription-traced.jpg" alt="The same patch of wall, faded, with the four lines of square Aramaic letters traced over it in dark red" caption="משה כד / נפק מן / מן מצרים / ובזע יאמא. The painter seems to have written מן, “from,” twice. (Tracing: [Marsyas](https://commons.wikimedia.org/wiki/File:DuraSyn_Dipinto-3_Moses_cleaving_sea.jpg), after Du Mesnil du Buisson, 1937, public domain; laid over the Yale photo.)" >}}
 
 This is from the synagogue at {{< tooltip term="Dura-Europos" def="An ancient city on the Euphrates, in eastern Syria. Its synagogue, with painted walls, is dated to 244/245 CE." >}}, in Syria. It's Aramaic, in square letters, from the middle of the third century. And the painted walls are in the National Museum of Damascus.
 

@@ -28,7 +28,9 @@ seo:
 storyShare: true
 ---
 
-These are my notes from a {{< tooltip term="vaad" key="vaad" def="A small-group talk on character and conduct, usually given by a rabbi to a regular circle." >}} given by HaRav Gershon Meltzer Shlit"a on Motzei Shabbat Parshat Vayechi 5787 (December 26, 2026). The main subject was אונאת דברים, _onaat devarim_: hurting another person with words. He was summing up two earlier talks, so it covers a lot of ground quickly.
+These are my notes from a {{< tooltip term="vaad" key="vaad" def="A small-group talk on character and conduct, usually given by a rabbi to a regular circle." >}} given by HaRav Gershon Meltzer Shlit"a on Motzei Shabbat Parshat Vayechi 5787 (December 26, 2026). The main subject was אונאת דברים, _onaat devarim_: hurting another person with words.
+
+He has spoken about this extensively. This was the third vaad in a full halachic discourse on the subject, and a continuation of the first two. He summed up what he had already covered and went on from there, so it moves quickly and gets into the details. I only have notes from this one, so what's here is one part of what he taught, not all of it.
 
 This is a summary of what he taught, not my own ideas. The wording is mine, and so are any mistakes. I've also filled in more of the texts than he had time to quote. Where a source wasn't part of the vaad, I say so. The מראי מקומות, the sources, are [at the end](#sources).
 

@@ -1,6 +1,6 @@
 ---
-title: "Disagree Without the Insults: A Vaad on Onaat Devarim"
-seoTitle: "Onaat Devarim (אונאת דברים): Arguing Without Insults"
+title: "Disagree Without the Insults: HaRav Gershon Meltzer on Onaat Devarim"
+seoTitle: "HaRav Gershon Meltzer on Onaat Devarim (אונאת דברים)"
 slug: "onaat-devarim"
 date: 2026-12-28
 draft: false
@@ -30,7 +30,7 @@ storyShare: true
 
 These are my notes from a {{< tooltip term="vaad" key="vaad" def="A small-group talk on character and conduct, usually given by a rabbi to a regular circle." >}} given by HaRav Gershon Meltzer Shlit"a on Motzei Shabbat Parshat Vayechi 5787 (December 26, 2026). The main subject was אונאת דברים, _onaat devarim_: hurting another person with words. He was summing up two earlier talks, so it covers a lot of ground quickly.
 
-The wording is mine, and so are any mistakes. I've also filled in more of the texts than he had time to quote. Where a source wasn't part of the vaad, I say so. The מראי מקומות, the sources, are [at the end](#sources).
+This is a summary of what he taught, not my own ideas. The wording is mine, and so are any mistakes. I've also filled in more of the texts than he had time to quote. Where a source wasn't part of the vaad, I say so. The מראי מקומות, the sources, are [at the end](#sources).
 
 ## Is there anyone you're allowed to hate?
 
@@ -198,13 +198,13 @@ The {{< tooltip term="Rosh" key="rosh" def="Rabbi Asher ben Yechiel (c. 1250–1
 >
 > Any Torah scholar whose Torah is his craft, who makes his Torah fixed and his work secondary, who studies Torah constantly and doesn't set it aside to busy himself with idle things, but only to pursue his livelihood, for that is his duty… and when he finishes his work he returns at once to his study hall… he is counted among the rabbis.
 
-Working isn't a concession here. The Rosh calls it his duty. The Shulchan Aruch rules this way too: a person with a bit of a trade or business, enough to live on and not to get rich, who goes back to his learning whenever he's free, is still called someone whose Torah is his craft. And there are further conditions:
+The Shulchan Aruch rules this way too: a person with a bit of a trade or business, enough to live on and not to get rich, who goes back to his learning whenever he's free, is still called someone whose Torah is his craft. And there are further conditions:
 
 1. **He can hold his own.** The {{< tooltip term="Rema" key="rema" >}} requires that he can discuss most of the Talmud and the halachic rulings, and understand them with his own mind. On a bus, if a sugya comes up, he has something to add.
 2. **He fears Heaven.** There's a juicy piece of news and it's forbidden to repeat it, so he doesn't.
 3. **He's decent to people.** The Rashba says he has to deal gently with others and honestly in business. Someone who is always fighting, over the window in shul, or the air conditioner, or with the neighbors, is disgracing his own Torah, and nobody else is obligated to honor it.
 
-If you're thinking that nobody today meets the standard, so none of this applies, the Chafetz Chaim got there first. He calls that the evil inclination talking, and a complete mistake. A talmid chacham is measured by his generation.
+If you're thinking that nobody today meets the standard, so none of this applies, the Chafetz Chaim (not from the vaad) got there first. He calls that the evil inclination talking, and a complete mistake. A talmid chacham is measured by his generation.
 
 ## Sources (מראי מקומות) {#sources}
 

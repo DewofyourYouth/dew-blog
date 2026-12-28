@@ -98,7 +98,7 @@ This is from the synagogue at {{< tooltip term="Dura-Europos" def="An ancient ci
 They could have gotten on a bus.
 
 {{< admonition type="note" title="About that handwriting" open="true" >}}
-The kuf (ק) in נפק, “went out,” barely has a leg. My great-great-grandfather, Sam Shore, [painted the zodiac](https://docs.wixstatic.com/ugd/2cbe23_64e037711e4547d2b807af811832fa52.pdf) on the ceiling of the Sons of Jacob synagogue in Providence. This is his lettering, from [a papercut he made in memory of his parents](/post/the-80th-yahrtzeit-of-sam-shore/). I would have given him the wall.
+The painter wrote “from” twice, the kuf (ק) in נפק, “went out,” barely has a leg, and in general it's pretty weak. My great-great-grandfather, Sam Shore, [painted the zodiac](https://docs.wixstatic.com/ugd/2cbe23_64e037711e4547d2b807af811832fa52.pdf) on the ceiling of the Sons of Jacob synagogue in Providence. This is his lettering, from [a papercut he made in memory of his parents](/post/the-80th-yahrtzeit-of-sam-shore/). I would have given him the wall.
 
 {{< image src="images/sam-shore-papercut.jpg" alt="Close-up of a colored papercut: a curved banner with two lines of neat square Hebrew letters above a lit menorah, with grapes and golden horns on both sides" caption="An everlasting memorial, the handiwork of their son Shmaryahu, son of Reb Chaim Tzvi Shore, of blessed memory. (Museum of Fine Arts, Boston.)" >}}
 {{< /admonition >}}

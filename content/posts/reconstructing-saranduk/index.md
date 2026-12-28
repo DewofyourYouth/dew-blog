@@ -40,7 +40,7 @@ My great Aunt Ruth Mondlick OB"M and my cousin Rabbi Shmariya Shore יבלחט"�
 
 ## Handling Name Changes and Bad Leads
 
-“Saranduk” didn’t survive America. My great-grandfather Hyman (Chaim Zvi) Saranduk became Hyman Shore. Why? According to Ruth Mandelik, his son Asher Shore told her: “It’s the name the damned Russians gave us.” Fair enough.
+“Saranduk” didn’t survive America. My great-grandfather Hyman (Chaim Zvi) Saranduk became Hyman Shore. Why? According to Ruth Mandelik, his son Asher Shore told her: “It’s the name the damned Russians gave us.” Fair enough. (Added in December 2026: I've also heard it as "the name the damned Tsar gave us." He meant the Russia of the Tsars and the pogroms, not Russians today. [More about that here](/post/saranduk-family-primer/#the-name).)
 
 Most of the family changed their name to Shore - however - Shmariya Shore's brother [Mordekhai Ze'ev / William](/post/william-serin) - changed it to Serin
 

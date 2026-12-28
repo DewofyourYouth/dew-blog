@@ -39,7 +39,7 @@ I spent three years not knowing that. In December 2023 I [wrote that there were 
 
 The baby was Khaim Gersh. He died in Rhode Island as [Hyman Shore](/post/hyman-sarah/), and he was my great-great-great-grandfather.
 
-I started researching this family in earnest in 2023. After the massacre of October 7th, I needed a distraction, and I turned to genealogy. I wanted to know where the Shores came from. What the family remembered was mostly American: Providence, a synagogue, a man who [punched a horse](/post/the-80th-yahrtzeit-of-shmariahu-shore/), and a name ["the damned Russians gave us."](/post/how-we-reconstructed-the-sarandukshore-family-line/) Nobody remembered Torgovitsa. Nobody remembered Hyman's sister, or his father's sister, or that he had cousins who stayed behind. All of that came out of archives.
+I started researching this family in earnest in 2023. After the massacre of October 7th, I needed a distraction, and I turned to genealogy. I wanted to know where the Shores came from. What the family remembered was mostly American: Providence, a synagogue, a man who [punched a horse](/post/the-80th-yahrtzeit-of-shmariahu-shore/), and a name ["the damned Russians gave us."](/post/how-we-reconstructed-the-sarandukshore-family-line/) (In another version that I've heard, it was the damned Tsar.) Nobody remembered Torgovitsa. Nobody remembered Hyman's sister, or his father's sister, or that he had cousins who stayed behind. All of that came out of archives.
 
 This post is meant to be the place to start, whether you're a Shore, a Serin, or a Saranduk whose family never left. It covers what I think we know, how we know it, and what's still open. Where I've already written about somebody at length, I'll send you there.
 
@@ -599,7 +599,11 @@ If any of these is your grandfather or your great-aunt, please write to me.
 
 ## The name
 
-Nobody knows what Saranduk means. I've asked Russian and Ukrainian speakers, and it doesn't mean anything to them. My great-grandfather Asher said that it was "the name the damned Russians gave us." My father has a [theory](/post/תולדות-משפחת-שור-סרנדוק/) that it comes from a woman named Sarah. I don't have an etymology that I'd defend.
+Nobody knows what Saranduk means. I've asked Russian and Ukrainian speakers, and it doesn't mean anything to them. My great-grandfather Asher said that it was "the name the damned Russians gave us." I've also heard it as "the name the damned Tsar gave us." My father has a [theory](/post/תולדות-משפחת-שור-סרנדוק/) that it comes from a woman named Sarah. I don't have an etymology that I'd defend.
+
+{{< admonition type="note" title="About “the damned Russians”" >}}
+My great-grandfather's family left in 1904, in the time of the pogroms, and that's where the feeling behind this line came from. The Russia he meant was the Tsar's. I'm quoting it because it's what he said about the name. It isn't about Russians today. From what I can tell, they're fine people with a wonderful culture.
+{{< /admonition >}}
 
 What I can give you is spellings. The records are almost always in Cyrillic. In 1818 it's Срондик (*Srondik*). After that, the most common spelling is Сарандук (*Saranduk*), but I've also seen Сарандух (*Sarandukh*), Сорандук (*Soranduk*), Шарандук (*Sharanduk*), Шарандок (*Sharandok*) and Сариндук (*Sarinduk*). On passenger lists, in Latin letters, it's Sarandok on the Rugia in 1890 and Saranduk on the Gerty in 1904. The Hebrew varies too: sometimes it's spelled with an aleph, סאראנדאק, and sometimes with a yud, סאראנדיק, and there are other variations. As far as I can tell, these are clerks writing down what they heard.
 
@@ -619,6 +623,8 @@ Saranchuk is a different Ukrainian surname. It looks similar but, as far as I ca
 These are estimates, and I wouldn't lean on the exact number. But when two people named Saranduk turn up in the same small corner of Ukraine, it means a lot more than it would for two Smiths.
 
 In America, most of the family became Shore, and [nobody is certain why](/post/-saranduk-family-part-i/). William's children became Serin, or Serrin. [Philip and Netty's](/post/philip-netty-shore/) naturalization papers are among the few places where you can see the old name and the new one side by side.
+
+It didn't happen all at once. Sam was already Sam Shore when he [applied for citizenship](/post/taube-shore/) in November 1909, but relatives who came later were still using the old name in the 1920s and 1930s. The latest case that I've found in America is from September 1934: the death certificate of Essie "Saranduke" in Providence. The informant was her son, Max Shore.
 
 One caution. Although Saranduk is a rare name, I can't promise that every Saranduk is a relative. There were also Sarándoks in Hungary and Slovakia, in church books, going back to the 1700s, and a [Wilhelmus Sarendonc](https://www.familysearch.org/ark:/61903/1:1:QP4F-2XF3) in Leiden, in the Netherlands, in 1624. As far as I can tell, that isn't the same name. In our own corner of Ukraine I think that the odds are good. That isn't the same as knowing.
 

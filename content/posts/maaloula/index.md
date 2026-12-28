@@ -118,6 +118,10 @@ But was it the Aramaic or the Arabic? Mostly the Aramaic, I think. _Gabrona_, a 
 
 The Arabic I should have done a lot better with. The weather, _ṭaqsa_. Hot, _šawba_. Weapon, _slōḥa_, سلاح. I missed all of them by ear. A lot of it was that I didn't know when I was supposed to be listening for Arabic and when I wasn't. There's a lot of Aramaic and a lot of Arabic, but which is which? There's the rub.
 
+{{< admonition type="note" title="Added in December 2026: what I mean by “Arabic”" >}}
+When I call a word Aramaic or Arabic, I mean that's where I recognize it from, not that I'm claiming that's where it came from. @amadobravado9035 pointed out in the comments on the video that all three of these words may have a longer history. _Ṭaqsa_ goes back to the Greek _taxis_, order, which older Aramaic borrowed too. _Šawba_ is attested in Syriac, and the Levantine Arabic word is usually traced back to Aramaic. And _slōḥa_ has a relative in the Hebrew שלח, a weapon, in Divrei HaYamim (II Chronicles 23:10). I'm not coming down one way or the other, but it's interesting stuff.
+{{< /admonition >}}
+
 And having read a lot of the Jerusalem Talmud definitely helped. The Bavli usually says חזא for “saw.” The Yerushalmi says חמא, and here it's _iḥim_. “How” is היך, and here it's _eḫ_. I got both of those by ear.
 
 {{< intelligibility score="3" of="4" unit="hooves" icon="horseshoe" extra="the stranger got away with the other one" >}}

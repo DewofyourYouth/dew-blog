@@ -1,0 +1,12 @@
+{{- /* Standing notice for Rav Tzadok posts that touch on non-Jews (see CLAUDE.md).
+     Goes right after the opening paragraph: {{< rav-tzadok-note >}}
+     The wording lives only here, so an edit changes every post that uses it.
+     `added` ("December 2026") dates it when it's put on an already published post. */ -}}
+{{- $own := "/post/sins-not-yours/" -}}
+{{- $where := printf "[I've written about that here](%s)." $own -}}
+{{- if eq .Page.RelPermalink $own -}}{{- $where = "There's more about that further down." -}}{{- end -}}
+{{- $text := printf "Some of what Rav Tzadok says about non-Jews is hard to read, and so are some of the words he uses. I don't believe in censorship, so I haven't sanitized him, or anyone else I quote. But quoting something or explaining it doesn't mean I stand behind all of it.\n\nWhat I do believe is that all of humanity has strong pathways to God. %s" $where -}}
+{{- with .Get "added" -}}{{- $text = printf "%s\n\n_Added in %s._" $text . -}}{{- end -}}
+{{- partial "plugin/admonitionPre.html" (dict "Type" "note" "Title" "I don't sanitize Rav Tzadok" "Open" true) -}}
+{{- $text | .Page.RenderString (dict "display" "block") -}}
+{{- partial "plugin/admonitionPost.html" -}}

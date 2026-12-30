@@ -32,6 +32,8 @@ shareSummary: true
 
 My father and I learned paragraphs 79 and 80 of {{< tooltip term="Tzidkat HaTzaddik" key="tzidkat-hatzaddik" >}}. After the last few, these were oddly accessible.
 
+{{< rav-tzadok-note added="December 2026" >}}
+
 “It was interesting,” my father said.
 
 It was.

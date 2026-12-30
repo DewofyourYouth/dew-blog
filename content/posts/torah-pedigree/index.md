@@ -34,6 +34,8 @@ shareSummary: true
 
 My father and I learned paragraphs 77 and 78 of {{< tooltip term="Tzidkat HaTzaddik" key="tzidkat-hatzaddik" >}}. Both are about family. He's been on that theme for a while now.
 
+{{< rav-tzadok-note added="December 2026" >}}
+
 {{< tooltip term="Rav Tzadok" key="rav-tzadok" >}} starts 77 off by telling you who to stay away from:
 
 > אפילו אדם גדול ביותר אם יש בו פגם במשפחתו אין להתדבק בו, כי אם הוא מפני גדלו אין זה מזיק לו, יזיק לזרעו.

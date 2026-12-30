@@ -105,10 +105,6 @@ So it's not enough to be able to get there. You also need whatever lets you brea
 
 They tell a story about one of the Hasidic masters who prayed to have the fear of heaven of Avraham Avinu. He got it. And then he prayed for God to take it away.[^zusha]
 
-“He was like Kramer,” my father said.
-
-This is the first time I've considered Kramer and Avraham Avinu in the same sentence.
-
 {{< join-channels >}}
 
 ## The sins of youth

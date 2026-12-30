@@ -34,6 +34,8 @@ shareSummary: true
 
 My father and I learned paragraphs 75 and 76 of {{< tooltip term="Tzidkat HaTzaddik" key="tzidkat-hatzaddik" >}}. Paragraph 74 is marked חסר, missing, so we did that one too. That's all there is to do.
 
+{{< rav-tzadok-note added="December 2026" >}}
+
 {{< tooltip term="Rav Tzadok" key="rav-tzadok" >}} opens 75 with:
 
 > העבירות בנפש הישראלי אינם קנין עצמיי, רק מקריי. ולכך יש להם פדיה.

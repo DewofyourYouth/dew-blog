@@ -195,6 +195,44 @@ html.dark .single .content .admonition.mashal {
   }
 }
 
+// Custom "disclaimer" admonition type: quoting or explaining something isn't
+// endorsing it (the rav-tzadok-note shortcode). Same specificity rules as
+// reflection above.
+//
+// Palette: muted teal, apart from the slate digression and the sage reflection.
+
+$disclaimer-accent: #2f7672;
+$disclaimer-bg: rgba(47, 118, 114, 0.1);
+$disclaimer-bar: rgba(47, 118, 114, 0.25);
+
+.single .content .admonition.disclaimer {
+  border-left-color: $disclaimer-accent;
+  background-color: $disclaimer-bg;
+
+  span.icon > svg {
+    color: $disclaimer-accent;
+  }
+
+  .admonition-title {
+    border-bottom-color: $disclaimer-bg;
+    background-color: $disclaimer-bar;
+  }
+
+  &.open .admonition-title {
+    background-color: $disclaimer-bg;
+  }
+}
+
+html.dark .single .content .admonition.disclaimer {
+  $disclaimer-accent-dark: #7dbdb8;
+
+  border-left-color: $disclaimer-accent-dark;
+
+  span.icon > svg {
+    color: $disclaimer-accent-dark;
+  }
+}
+
 // RTL posts (frontmatter postLang: he): the theme pins the colored bar and the
 // icons to the left; mirror them so they sit on the reading-start side.
 .single[dir="rtl"] .content .admonition {
@@ -235,5 +273,9 @@ html.dark .single .content .admonition.mashal {
 
   &.mashal {
     border-right-color: $mashal-accent;
+  }
+
+  &.disclaimer {
+    border-right-color: $disclaimer-accent;
   }
 }

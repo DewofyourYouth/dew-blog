@@ -11,7 +11,7 @@ draft: false
 featuredImage: DSC_1772.JPG
 ---
 
-In {{< tooltip term="Parshas" key="parsha" >}} Eikev it says:
+In {{< tooltip term="Parshas" key="parsha" def="The weekly Torah portion read in synagogue; *Parshas* Eikev is the portion called Eikev." >}} Eikev it says:
 > ואכלת ושבעת וברכת את ה׳ א-לוהיך על הארץ הטובה אשר נתן לך
 
 from here we learn the concept of ברכות הנהנין.

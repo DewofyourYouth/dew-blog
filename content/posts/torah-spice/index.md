@@ -94,7 +94,21 @@ He was still Og, though. Rav Tzadok ends with a law about vows. If a man vows no
 >
 > For “uncircumcised” is only a name for them, even if they are circumcised and guard the covenant. And “your people are all righteous,” and guardians of the covenant, even if they ruined it.[^ned]
 
-In the Mishnah it's about how people talk. When a man says _arelim_, he means non-Jews. It isn't a word I use. _Goy_ is a perfectly legitimate word. _Orel_ is almost the epitome of a slur. But there's a story about the Satmar Rebbe that turns on it, and I'm not going to censor him either. It's in here:
+In the Mishnah it's about how people talk. When a man says _arelim_, he means non-Jews. It isn't a word I use. _Goy_ is a perfectly legitimate word. _Orel_, to my ear, is a slur. I wondered if a linguist would agree with me, and that turned out to be interesting enough for its own box:
+
+{{< admonition type="info" title="Is “orel” a slur?" open="false" >}}
+Mostly, yes. A slur is usually a word that goes after people for the group they belong to, when there's another word for the same group that doesn't carry the contempt. That's _orel_ and _goy_. The Jewish English Lexicon [marks _orel_ as pejorative](https://jel.jewish-languages.org/words/1804).
+
+And the contempt is old. When David wants to insult Goliath, he calls him “this uncircumcised Philistine” (I Samuel 17:26).
+
+But it isn't always an insult. In the Mishnah it's a category. The question there is only what a man means when he says it. And there are people who say it in Yiddish and just mean a non-Jew. The Satmar Rebbe may have been one of them.
+
+If you want the epitome of a slur, it's probably _sheygets_ and _shikse_. Those come from _sheketz_, a detestable thing.
+
+_Goy_ just means a nation. In the Torah, the Jews are a _goy kadosh_, a holy nation (Exodus 19:6). Some non-Jews do hear it as an insult, and some people do say it like one. You can do that with almost any word.
+{{< /admonition >}}
+
+There's also a story about the Satmar Rebbe that turns on this word, and I'm not going to censor him either. It's in here:
 
 {{< admonition type="digression" title="The Satmar Rebbe and the twenty-dollar bill" open="false" >}}
 They tell a story about Rabbi Yoel Teitelbaum, the Satmar Rebbe, when he went to become an American citizen. He didn't speak a word of English. How he got around the English exam, I don't know. He must have had connections. But they had to test him on American things, so they asked him, through a translator: who's on the twenty-dollar bill?
@@ -177,6 +191,28 @@ And the Shelah has a line about the _chasidim_, the pious ones, who go around te
 > ואינן נקראים חסידים כי אם חסרים.
 >
 > They aren't called _chasidim_, pious, but _chaseirim_, lacking.[^keter]
+
+But now I have to be careful that he isn't talking about me. If the way back is through Torah, what about someone who isn't Jewish? So far we've been _chaseirim_ for about 99% of humanity. I went looking for an answer, and what I found is in here:
+
+{{< admonition type="info" title="And what about everyone else?" open="false" >}}
+It's a real problem. If you put this together with [paragraph 75](/post/sins-not-yours/), it sounds like a non-Jew who did this specific sin is stuck. The sin is really his, and he doesn't have the Torah to fix it with. Rav Tzadok doesn't ask, so I don't know what he'd say.
+
+But who was the Flood for? They weren't Jews. Nobody even had the Torah yet. Rashi says that Noach spent 120 years building the ark so that people would ask him what it was for, and maybe they'd come back (Genesis 6:14). You don't give someone 120 years to do something that can't be done.
+
+The person I wanted to ask was Rabbi Eliyahu Benamozegh of Livorno. He was a kabbalist too, and he lived in exactly the same years as Rav Tzadok, 1823 to 1900. I didn't find him talking about this specific sin. But in [_Israël et l'Humanité_](https://archive.org/details/israel-et-lhumanite-by-elie-benamozegh-z-lib.org) he does talk about teshuva for non-Jews, and his example is the Canaanites, who don't exactly get good press in the Torah. For them, he says, teshuva doesn't mean becoming Jewish:
+
+> Il s'agit seulement pour ces peuples de revenir à la religion qu'ils n'auraient jamais dû abandonner, c'est-à-dire au Noachisme.
+>
+> These peoples only have to return to the religion they should never have abandoned, that is, to Noachism. (p. 467)
+
+Noachism is what he calls the religion of Noach. It was theirs to begin with.
+
+The {{< tooltip term="Ramban" key="ramban" >}} had already said it. The teshuva is that they accept the seven commandments of the children of Noach, “not that they convert” (on Deuteronomy 20:10).
+
+And Benamozegh doesn't think that they have no Torah. The commandments are Israel's, but the stories in it, and what it says about God, belong to everyone (p. 471). The Gemara says that a non-Jew who learns the Torah of his own commandments is like a High Priest (Sanhedrin 59a).
+
+So if Torah is what fixes this, I think he has some too. That last step is mine, not Benamozegh's. But I'd rather take it than lock the door on almost everybody.
+{{< /admonition >}}
 
 ## The fire
 

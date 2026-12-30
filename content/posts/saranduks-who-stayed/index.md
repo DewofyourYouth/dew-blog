@@ -6,7 +6,7 @@ series:
   - shore-saranduk
 series_order: 16
 date: 2026-12-28T07:00:00+02:00
-draft: true
+draft: false
 featuredImage: saranduks-stayed-cover.jpg
 featuredImageAlt: "A creased studio photograph of four people: a young man in a white shirt, a woman in a patterned dress, a younger woman in black, and a young man in an embroidered shirt."
 seo:
@@ -43,6 +43,10 @@ At that point "cousin" was a joke, or a hope. I had no idea whether we were rela
 ## Moscow
 
 Kate is an interior designer in Moscow. Until last week, she thought that I lived in New York and was only in Israel for the holidays. I told her that I live here, and that she's always welcome. "You're always welcome in Moscow too," she wrote, "whenever you feel like coming!"
+
+{{< admonition type="note" title="I'm not a professional genealogist" >}}
+I'm a software developer by trade. I live in Israel, and after the massacre of October 7th, 2023, I needed something to take my mind off current events. I turned to genealogy as a distraction.
+{{< /admonition >}}
 
 She also had a family history, two pages long, with photographs. It went back as far as her great-grandparents, Mikhail Saranduk and Maria Abramovna Oifan, and "some settlement in Poltava province." Then it stopped.
 
@@ -173,9 +177,13 @@ I heard from Uncle Rick that some of [the Serins](/post/a-wolf-who-did-not-becom
 
 Most of what I've written about this family is about the ones who left. They got on a boat, and they became Shores and Serins.
 
-But somebody stayed. In 1921, when my great-grandfather was a young man in Providence, Mendel was pressing oil in Yelisavetgrad. Both sides picked up new first names along the way. Khaim Gersh became Hyman and Shmaria became Sam, and Mendel became Mikhail. My side changed the last name too. Kate's side still has it.
+But somebody stayed. In 1921, when my great-grandfather was a young man in Providence, Mendel was pressing oil in Yelisavetgrad. Both sides picked up new first names along the way. Khaim Gersh became Hyman and Shmaria became Sam, and Mendel became Mikhail. My side changed the last name too. My great-grandfather said that Saranduk was "the name the damned Russians gave us." I've also heard it as "the name the damned Tsar gave us."
 
-That's how we found each other. As I said to Kate, our name is strange enough that it's easy to find things.
+{{< admonition type="note" title="About “the damned Russians”" >}}
+My great-grandfather's family left in 1904, in the time of the pogroms, and that's where the feeling behind this line came from. The Russia he meant was the Tsar's. I'm quoting it because it's what he said about the name. It isn't about Russians today. From what I can tell, they're fine people with a wonderful culture.
+{{< /admonition >}}
+
+Kate's side still has the name. That's how we found each other. As I said to Kate, our name is strange enough that it's easy to find things.
 
 {{< family-call badge="?" >}}
 If you recognize any of the faces here, I'd love to hear from you. I'm looking for:

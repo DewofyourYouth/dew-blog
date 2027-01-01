@@ -86,7 +86,7 @@ _Recording: Rahel Gadi, interviewed by Samuel Miller, “Rahel speaking Jewish N
 
 On the first listen I said, she seems to say _shiva_, but she's only holding up six fingers, so I don't know what that's supposed to be.
 
-She was saying {{< tooltip term="shiva" key="shiva" >}}. _Shiva_ is Hebrew for seven, שבעה, and it's also the name of the traditional mourning period of seven days. She was talking about the mourning, for her husband. Menashe was in the army, six days short of finishing, and his father died, so he came home and sat for him: _ytəwle ba-dadew_, he sat for his father, _taazya dwəqle_, he kept the mourning. Six days, six fingers. After that he went, got his discharge, and opened up his father's store.
+What I heard was probably _pišwa_, "were left": _išta yome pišwa_, six days were left. {{< tooltip term="Shiva" key="shiva" >}} is Hebrew for seven, שבעה, and it's also the name of the traditional mourning period of seven days. And she does go on to talk about the mourning, for her husband. Menashe was in the army, six days short of finishing, and his father died, so he came home and sat for him: _ytəwle ba-dadew_, he sat for his father, _taazya dwəqle_, he kept the mourning. Six days, six fingers. After that he went, got his discharge, and opened up his father's store.
 
 This one really annoys me. I was aware her husband had died, and I should have put it together. I think if it had come around where they talked about the husband's death, I would have gotten it. It was more about where it was in the conversation.
 
@@ -169,7 +169,7 @@ So it being the Talmud's branch did help. It was much closer once I looked at it
 Could I carry on a conversation in either of these? No, I don't think so.
 
 {{< intelligibility score="6" of="7" unit="fingers" counting="hands" extra="one day of shiva lost somewhere in Urmia" >}}
-Lishana Didan: I got that she was forty, that her husband died, that she had two sons, that one went to Israel and that they all ended up in America by way of Vienna. I didn't get the mullahs, and I heard the shiva but didn't put it together with her husband's death.
+Lishana Didan: I got that she was forty, that her husband died, that she had two sons, that one went to Israel and that they all ended up in America by way of Vienna. I didn't get the mullahs, and I thought I heard shiva but didn't put it together with her husband's death.
 {{< /intelligibility >}}
 
 {{< intelligibility score="1" of="2" unit="baptisms" icon="baptism" extra="but there's always next Sunday" >}}

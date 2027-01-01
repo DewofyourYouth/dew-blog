@@ -97,6 +97,14 @@ params:
     BuyMeaCoffee: "dewofyouryouth"
     youtubechannel: "UC-rJLeLJVWLKQKnXyLkw3bw"
     instagram: "yaakshore"
+    tiktok:
+      url: "https://www.tiktok.com/@dewofyouryouth"
+      title: "TikTok"
+      weight: 5
+      icon:
+        Fontawesome:
+          Style: brands
+          Icon: tiktok
     substack:
       url: "https://dailyderja.substack.com/"
       title: "Substack"

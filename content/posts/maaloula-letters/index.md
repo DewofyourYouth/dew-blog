@@ -1,6 +1,6 @@
 ---
 title: "The Forbidden Letters of Maaloula"
-seoTitle: "Maaloula's Forbidden Letters: The Aramaic That Looked Too Hebrew"
+seoTitle: "Maaloula's Forbidden Letters: Aramaic Script and a Free Font"
 slug: "maaloula-letters"
 date: 2026-12-28
 draft: false
@@ -14,11 +14,12 @@ tags:
   - "syria"
   - "writing-systems"
   - "ktav-ashuri"
+  - "fonts"
   - "dura-europos"
   - "hebrew"
   - "talmud"
 summary: "In 2010, a Syrian village reportedly had to take its own Aramaic off the shelves, because the letters looked too Hebrew. The letters were Aramaic first."
-description: "Why Maaloula's square Aramaic script was pulled in 2010 for looking like Hebrew, and where the letters really come from."
+description: "Why Maaloula's square Aramaic script was pulled in 2010 for looking like Hebrew, where the letters really come from, and a free font you can download."
 featuredImage: "maaloula-letters.jpg"
 featuredImageAlt: "Black-and-white photo of the front of a stone building in Maaloula, with signs in Arabic, in English reading Aramaic Language Institute, and in square Aramaic letters"
 seo:
@@ -26,6 +27,11 @@ seo:
     - maaloula-letters.jpg
 storyShare: true
 ---
+
+<style>
+@font-face { font-family: "Forbidden Letters Maaloula"; src: url("ForbiddenLettersMaaloula-Regular.ttf") format("truetype"); font-display: swap; }
+.maal { font-family: "Forbidden Letters Maaloula", serif; direction: rtl; text-align: center; line-height: 1.6; margin: 1.5rem 0; }
+</style>
 
 Can you read this?
 
@@ -117,8 +123,21 @@ That's seven years after the ban, in the middle of a war.
 
 ## The font
 
-I had these letters made into a font, so that I could type in them, and when this post first went up you could download it here. I've taken it down for now. It was made from letter images on Wikimedia Commons, where they're marked as free to use. But the person who posted them, AntonSamuel, [wrote there](https://commons.wikimedia.org/wiki/User_talk:AntonSamuel) that he'd extracted the letters from PDFs of Damascus University's Aramaic course. So I don't know whether they were his to give away, or mine to pass on. If you know, please tell me.
+I wanted to be able to type in these letters, so now there's a font.
 
-There's one letter in it that you won't have seen in a {{< tooltip term="siddur" key="siddur" >}}. In Maaloula the hard _t_ became a _ch_, which Hebrew has no letter for, so they put a small arrow under a tav.
+<p class="maal" lang="amw" style="font-size:clamp(2rem,7vw,3.4rem)">אבגדהוזחטיכלמנסעפצקרשת</p>
+<p class="maal" lang="amw" style="font-size:clamp(3rem,13vw,6rem)">מַעְלוּלָא</p>
+
+**[Download Forbidden Letters Maaloula (TTF, 14 KB)](ForbiddenLettersMaaloula-Regular.ttf)**
+
+If you have a Hebrew keyboard, you can already type in it, nikud included. It doesn't have numbers or English letters.
+
+There's one letter in it that you won't have seen in a {{< tooltip term="siddur" key="siddur" >}}. In Maaloula the hard _t_ became a _ch_, which Hebrew has no letter for, so they put a small arrow under a tav. To get it, type a tav and then a {{< tooltip term="geresh" def="The Hebrew punctuation mark ׳, which looks like a small apostrophe." >}}:
+
+<p class="maal" lang="amw" style="font-size:clamp(3rem,13vw,6rem)">ת׳</p>
+
+{{< admonition type="info" title="Credit and license" >}}
+AntonSamuel posted the letters on Wikimedia Commons, where they're marked as free to use, and I had them made into a font. He [wrote there](https://commons.wikimedia.org/wiki/User_talk:AntonSamuel) that he'd extracted them from PDFs of Damascus University's Aramaic course. It's a reconstruction, not the institute's own font, and this is version 0.1, so tell me if something looks off. The license is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): you can do what you want with it, as long as you credit AntonSamuel and share whatever you make from it under the same license.
+{{< /admonition >}}
 
 _Cover photo: the Aramaic Language Institute in Maaloula, by AntonSamuel, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maaloula_5.jpg). Cropped, with my seal added; this version is under the same license._
